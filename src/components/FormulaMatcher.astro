@@ -1,0 +1,50 @@
+---
+---
+
+<section class="matcher" data-matcher>
+  <div>
+    <p class="kicker" style="color: var(--red);">Find your formula</p>
+    <h2 class="display" style="font-size: clamp(1.8rem, 4vw, 2.6rem);">Three taps to a real combo</h2>
+    <p class="sub">Every recommendation comes from the public Breaking Bun menu, with a live AUD total.</p>
+  </div>
+
+  <div class="step active" data-step="1">
+    <strong>1. Pick a base</strong>
+    <div class="choice-grid">
+      <button class="choice" type="button" data-base="beef">Beef smash</button>
+      <button class="choice" type="button" data-base="chicken">Crispy chicken</button>
+      <button class="choice" type="button" data-base="vegan">Vegan</button>
+      <button class="choice" type="button" data-base="loaded">Loaded fries</button>
+    </div>
+  </div>
+
+  <div class="step" data-step="2">
+    <strong>2. Pick a flavour profile</strong>
+    <div class="choice-grid">
+      <button class="choice" type="button" data-flavour="classic">Classic smash</button>
+      <button class="choice" type="button" data-flavour="bold">Bold and saucy</button>
+      <button class="choice" type="button" data-flavour="spicy">Spicy</button>
+      <button class="choice" type="button" data-flavour="heavy">Heavyweight</button>
+    </div>
+  </div>
+
+  <div class="step" data-step="3">
+    <strong>3. Add a side and drink?</strong>
+    <div class="choice-grid">
+      <button class="choice" type="button" data-sides="yes">Yes, make it a combo</button>
+      <button class="choice" type="button" data-sides="no">No, just the main formula</button>
+    </div>
+  </div>
+
+  <div class="result-box" data-match-result>
+    <p class="lab-pill" data-match-kicker>Matched formula</p>
+    <h3 data-match-title></h3>
+    <p data-match-copy></p>
+    <p class="price" data-match-total></p>
+    <div class="cluster">
+      <button class="btn btn-navy" type="button" data-match-add>Add combo to tray</button>
+      <a class="btn btn-primary" data-match-square href="https://breakingbun.square.site/">Order on Square</a>
+      <button class="btn btn-outline" type="button" data-match-reset>Start again</button>
+    </div>
+  </div>
+</section>

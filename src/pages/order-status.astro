@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+---
+
+<Base
+  title="Kitchen ticket | Breaking Bun"
+  description="Track a Breaking Bun pickup ticket from received through to ready at 2853 Albany Hwy, Kelmscott."
+  path="/order-status"
+  crumbs={[
+    { name: 'Home', url: site.url },
+    { name: 'Order status', url: `${site.url}/order-status` },
+  ]}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">Live kitchen ticket</p>
+      <h1>Pickup tracker</h1>
+      <p>Follow the lab ticket from received to ready for pickup at 2853 Albany Hwy.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap" data-order-status>
+      <p class="note">No ticket found yet. Place a demo or live order from checkout.</p>
+    </div>
+  </section>
+</Base>

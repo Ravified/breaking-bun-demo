@@ -1,0 +1,97 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import MobileBar from '../components/MobileBar.astro';
+import Overlays from '../components/Overlays.astro';
+import StatusBanner from '../components/StatusBanner.astro';
+import { menuItems } from '../data/menu';
+import { site } from '../data/site';
+import { restaurantGraph } from '../lib/schema';
+
+interface Props {
+  title: string;
+  description: string;
+  path?: string;
+  crumbs?: { name: string; url: string }[];
+  includeFaq?: boolean;
+}
+
+const {
+  title,
+  description,
+  path = '/',
+  crumbs = [{ name: 'Home', url: site.url }],
+  includeFaq = false,
+} = Astro.props;
+
+const canonical = new URL(path === '/' ? '/' : path, site.url).href;
+const graph = restaurantGraph(canonical, crumbs);
+if (!includeFaq) {
+  graph['@graph'] = graph['@graph'].filter((node) => node['@type'] !== 'FAQPage');
+}
+
+const menuPayload = menuItems.map((item) => ({
+  slug: item.slug,
+  title: item.title,
+  price: item.price,
+  priceFormatted: item.priceFormatted,
+  description: item.description,
+  squareUrl: item.squareUrl,
+  image: item.image,
+  hasPhoto: item.hasPhoto,
+  category: item.category,
+  element: item.element,
+  specimen: item.specimen,
+  modifiers: item.modifiers,
+}));
+---
+
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={`${site.url}/images/logo/breaking-bun-logo-navy.png`} />
+    <meta property="og:locale" content="en_AU" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`${site.url}/images/logo/breaking-bun-logo-navy.png`} />
+    <meta name="theme-color" content="#092143" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Breaking Bun" />
+    <link rel="icon" href="/images/logo/breaking-bun-logo-navy.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Outfit:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json" set:html={JSON.stringify(graph)} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <Header current={path} />
+    <StatusBanner />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+    <MobileBar />
+    <Overlays />
+    <script type="application/json" id="menu-data" set:html={JSON.stringify(menuPayload)} />
+    <script>
+      import '../scripts/app.ts';
+    </script>
+  </body>
+</html>

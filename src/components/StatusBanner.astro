@@ -1,0 +1,18 @@
+---
+import { siteStatus } from '../data/site-status';
+---
+
+<div class="status-banner" data-site-banner data-sold-out={siteStatus.soldOutTonight ? 'true' : 'false'}>
+  {
+    siteStatus.soldOutTonight ? (
+      <p>{siteStatus.soldOutMessage}</p>
+    ) : (
+      <p>
+        <span data-opening-label>
+          {siteStatus.grandOpeningAt ? siteStatus.grandOpeningLabel : 'Next pickup window'}
+        </span>
+        <strong data-opening-countdown>Checking Perth time</strong>
+      </p>
+    )
+  }
+</div>

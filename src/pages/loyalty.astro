@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+---
+
+<Base
+  title="Lab Pass loyalty | Breaking Bun"
+  description="Digital Breaking Bun Lab Pass punch card. Collect 10 stamps on your phone and skip the paper card."
+  path="/loyalty"
+  crumbs={[
+    { name: 'Home', url: site.url },
+    { name: 'Lab Pass', url: `${site.url}/loyalty` },
+  ]}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">Digital punch card</p>
+      <h1>Lab Pass</h1>
+      <p>A 10-stamp burger card saved on this phone. Show the member QR at pickup.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap grid-2">
+      <div class="panel loyalty-card" data-loyalty>
+        <p class="lab-pill">Member pass</p>
+        <h2 style="font-size:1.6rem;" data-loyalty-id>LAB-0000</h2>
+        <div class="stamp-grid" data-stamp-grid></div>
+        <div class="progress"><span data-loyalty-bar></span></div>
+        <p data-loyalty-copy>0 of 10 stamps</p>
+        <div class="cluster">
+          <button class="btn btn-navy" type="button" data-add-stamp>Add a demo stamp</button>
+          <button class="btn btn-outline" type="button" data-reset-loyalty>Reset card</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h2 style="font-size:1.4rem;">Member QR</h2>
+        <div data-loyalty-qr></div>
+        <p class="note">This demo pass lives in localStorage so the pitch works without a backend. A live rollout can sync stamps to Square loyalty later.</p>
+      </div>
+    </div>
+  </section>
+</Base>

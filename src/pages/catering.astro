@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+---
+
+<Base
+  title="Catering and private drops | Breaking Bun"
+  description="Estimate a Breaking Bun catering pack from real Kelmscott menu prices, then send an enquiry to info@breakingbun.com.au."
+  path="/catering"
+  crumbs={[
+    { name: 'Home', url: site.url },
+    { name: 'Catering', url: `${site.url}/catering` },
+  ]}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">Group drops</p>
+      <h1>Catering and private orders</h1>
+      <p>Estimate a pack from current public menu prices, then send the lab a clean enquiry.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap grid-2">
+      <div class="panel" data-estimator>
+        <h2 style="font-size:1.5rem;">Headcount estimator</h2>
+        <p class="note">
+          Ranges use real menu prices: B01 Original A$18.00, C-12 Carbon A$21.00, chicken and vegan formulas
+          A$22.00 to A$25.00, Potato Fries A$10.00, Sweet Potato Fries A$14.00, loaded fries A$16.00 to A$21.00,
+          Coke A$3.50 and Shake A$7.00.
+        </p>
+        <label>
+          Guest count
+          <input data-headcount type="number" min="1" value="12" />
+        </label>
+        <label>
+          Pack style
+          <select data-pack>
+            <option value="classic">Classic formula, fries and drink</option>
+            <option value="lab">Lab burger, loaded fries and drink</option>
+            <option value="vegan">Vegan formula, fries and drink</option>
+          </select>
+        </label>
+        <p class="price" data-estimate></p>
+      </div>
+      <form class="form-card" data-catering-form>
+        <h2 style="font-size:1.5rem;">Enquiry form</h2>
+        <div class="form-grid two">
+          <label>Name <input name="name" required autocomplete="name" /></label>
+          <label>Email <input name="email" type="email" required autocomplete="email" /></label>
+        </div>
+        <div class="form-grid two">
+          <label>Phone <input name="phone" type="tel" required autocomplete="tel" /></label>
+          <label>Event date <input name="date" type="date" required /></label>
+        </div>
+        <input type="hidden" name="headcount" value="12" />
+        <input type="hidden" name="pack" value="Classic formula, fries and drink" />
+        <label>
+          Notes
+          <textarea name="notes" placeholder="Pickup time, dietary notes, or tray mix"></textarea>
+        </label>
+        <button class="btn btn-primary" type="submit">Send enquiry</button>
+        <p class="success" data-catering-success></p>
+        <p class="note">
+          The form copies a clean summary and opens email to {site.email}. If a form endpoint is configured,
+          the same details are posted there as well.
+        </p>
+      </form>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,77 @@
+---
+import Base from '../layouts/Base.astro';
+import MenuCard from '../components/MenuCard.astro';
+import FormulaMatcher from '../components/FormulaMatcher.astro';
+import { filterOptions, menuCategories, menuItems } from '../data/menu';
+import { site } from '../data/site';
+---
+
+<Base
+  title="Lab menu | Breaking Bun Kelmscott"
+  description="Full Breaking Bun menu: 60 public items across beef, chicken, vegan, loaded fries, kids, drinks and extras. Prices in AUD."
+  path="/menu"
+  crumbs={[
+    { name: 'Home', url: site.url },
+    { name: 'Lab menu', url: `${site.url}/menu` },
+  ]}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">Online menu · {menuItems.length} formulas</p>
+      <h1>Lab menu</h1>
+      <p>Every public Square item is listed here in static HTML, with AUD prices and direct order links.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap" style="display:grid;gap:16px;">
+      <input class="search" data-menu-search type="search" placeholder="Search formulas, ingredients or codes" />
+      <div class="tabs" role="tablist" aria-label="Menu categories">
+        <button class="chip active" type="button" data-category-tab="all">All categories</button>
+        {
+          menuCategories.map((category) => (
+            <button class="chip" type="button" data-category-tab={category.slug}>
+              {category.name}
+            </button>
+          ))
+        }
+      </div>
+      <div class="filters" aria-label="Dietary and type filters">
+        {
+          filterOptions.map((filter, index) => (
+            <button class:list={['chip', index === 0 && 'active']} type="button" data-filter-chip={filter.id}>
+              {filter.label}
+            </button>
+          ))
+        }
+      </div>
+
+      {
+        menuCategories.map((category) => (
+          <section data-category-section={category.slug} id={category.slug}>
+            <div class="section-head">
+              <div>
+                <p class="kicker" style="color:var(--red);">Category {category.order}</p>
+                <h2>{category.name}</h2>
+              </div>
+              <a class="btn btn-outline" href={category.squareUrl}>
+                Order this category
+              </a>
+            </div>
+            <div class="menu-grid">
+              {category.items.map((item) => (
+                <MenuCard item={item} />
+              ))}
+            </div>
+          </section>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <FormulaMatcher />
+    </div>
+  </section>
+</Base>

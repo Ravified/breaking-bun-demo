@@ -1,0 +1,25 @@
+{
+  "name": "Breaking Bun",
+  "short_name": "Breaking Bun",
+  "description": "Kelmscott burger lab. Order pickup, track a kitchen ticket, and keep a Lab Pass on your phone.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#06152B",
+  "theme_color": "#092143",
+  "lang": "en-AU",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+---
+
+<Base
+  title="Checkout | Breaking Bun"
+  description="Pay for a Breaking Bun pickup with Square or Stripe, or continue on Square Online. Demo mode works before live keys are added."
+  path="/checkout"
+  crumbs={[
+    { name: 'Home', url: site.url },
+    { name: 'Checkout', url: `${site.url}/checkout` },
+  ]}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">Lab Tray checkout</p>
+      <h1>Pay and pick a slot</h1>
+      <p>Choose Square or Stripe. If live keys are not configured, checkout runs in labelled demo mode.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap grid-2">
+      <div class="panel">
+        <h2 style="font-size:1.4rem;">Your tray</h2>
+        <div data-checkout-lines></div>
+        <p class="price" data-checkout-total>A$0.00</p>
+        <div data-checkout-upsells></div>
+        <p class="note">Prefer the existing Square storefront? <a href={site.square}>Order on Square Online</a>.</p>
+      </div>
+      <form class="form-card" data-checkout-form>
+        <p class="lab-pill" data-pay-mode>Checking payment mode</p>
+        <div class="form-grid two">
+          <label>Name <input name="name" required autocomplete="name" /></label>
+          <label>Phone <input name="phone" type="tel" required autocomplete="tel" /></label>
+        </div>
+        <label>Email <input name="email" type="email" required autocomplete="email" /></label>
+        <label>
+          Pickup slot (AWST)
+          <select name="pickupSlot" data-slot-select required></select>
+        </label>
+        <fieldset class="pay-choices">
+          <legend>Payment method</legend>
+          <label class="choice"><input type="radio" name="provider" value="square" checked /> Pay with Square</label>
+          <label class="choice"><input type="radio" name="provider" value="stripe" /> Pay with Stripe (Card / Apple Pay / Google Pay)</label>
+        </fieldset>
+        <div data-demo-card class="panel" hidden>
+          <p class="note">Demo card only. No real charge is made.</p>
+          <label>Card number <input name="demoCard" inputmode="numeric" placeholder="4242 4242 4242 4242" /></label>
+        </div>
+        <button class="btn btn-primary" type="submit">Complete checkout</button>
+        <p class="success" data-checkout-error></p>
+      </form>
+    </div>
+  </section>
+</Base>

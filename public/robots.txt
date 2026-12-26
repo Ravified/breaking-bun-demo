@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://breakingbun.com.au/sitemap.xml
+Sitemap: https://breakingbun.com.au/sitemap-index.xml

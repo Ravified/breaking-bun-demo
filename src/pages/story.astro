@@ -1,0 +1,61 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+---
+
+<Base
+  title="Comeback story | Breaking Bun Kelmscott"
+  description="The Brookton Burger Co crew returns to Kelmscott as Breaking Bun at 2853 Albany Hwy, with a 4.6 Google rating across 395 reviews."
+  path="/story"
+  crumbs={[
+    { name: 'Home', url: site.url },
+    { name: 'Story', url: `${site.url}/story` },
+  ]}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">By Brookton Burger Co</p>
+      <h1>The Kelmscott comeback</h1>
+      <p>Same crew. New lab name. Back on Albany Highway.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap grid-2">
+      <div>
+        <h2>From Brookton Burger Co to Breaking Bun</h2>
+        <p>
+          Breaking Bun is the Brookton Burger Co team returning to Kelmscott. The Facebook page still says
+          By Brookton burger Co, and the Square storefront title still reads Brookton burger. The new public
+          name is Breaking Bun: Perth's underground burger lab.
+        </p>
+        <p>
+          The lab sits at 2853 Albany Hwy, Kelmscott WA 6111. The menu is built like a chemistry set:
+          beef lab production, chicken lab production, vegan lab production, classified reactions, catalysts,
+          mini formula, neutralisers and level up extras.
+        </p>
+        <p>
+          Guests already know the crew through a {site.reputation.rating} star Google rating across
+          {site.reputation.reviewCount} reviews. Follow the new chapter on Instagram and Facebook.
+        </p>
+        <div class="cluster">
+          <a class="btn btn-navy" href={site.social.instagram}>Instagram {site.social.instagramHandle}</a>
+          <a class="btn btn-outline" href={site.social.facebook}>Facebook</a>
+        </div>
+      </div>
+      <div class="stat-row">
+        <div class="stat" style="background:var(--navy);color:white;">
+          <strong>{site.reputation.rating}★</strong>
+          Google rating
+        </div>
+        <div class="stat" style="background:var(--navy);color:white;">
+          <strong>{site.reputation.reviewCount}</strong>
+          Google reviews
+        </div>
+        <div class="stat" style="background:var(--navy);color:white;">
+          <strong>{site.reputation.facebookFollowers}</strong>
+          Facebook followers at last check
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

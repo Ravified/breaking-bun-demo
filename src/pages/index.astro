@@ -1,0 +1,147 @@
+---
+import Base from '../layouts/Base.astro';
+import LabStatus from '../components/LabStatus.astro';
+import MenuCard from '../components/MenuCard.astro';
+import FormulaMatcher from '../components/FormulaMatcher.astro';
+import Faq from '../components/Faq.astro';
+import HoursTable from '../components/HoursTable.astro';
+import VipForm from '../components/VipForm.astro';
+import { featuredSlugs, getItem, menuItems } from '../data/menu';
+import { site } from '../data/site';
+
+const featured = featuredSlugs.map((slug) => getItem(slug)).filter(Boolean);
+---
+
+<Base
+  title="Breaking Bun | Kelmscott burger lab"
+  description={site.description}
+  path="/"
+  includeFaq={true}
+>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Kelmscott · 2853 Albany Hwy</p>
+        <h1>Perth's underground <em>burger lab</em></h1>
+        <p class="lede">
+          Same crew as Brookton Burger Co, back in Kelmscott as Breaking Bun. Smash burgers, crispy chicken,
+          vegan formulas and classified reactions. Order pickup on Square.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/checkout">Checkout tray</a>
+          <a class="btn btn-ghost" href="/menu">Open the lab menu</a>
+          <a class="btn btn-ghost" href={site.square}>Order on Square Online</a>
+        </div>
+      </div>
+      <div>
+        <img
+          class="hero-logo"
+          src="/images/logo/breaking-bun-logo-navy.webp"
+          alt="Breaking Bun logo"
+          width="280"
+          height="280"
+        />
+        <div style="margin-top:16px;">
+          <LabStatus />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="kicker" style="color:var(--red);">Featured formulas</p>
+          <h2>From the current lab menu</h2>
+          <p class="sub">Real Square photos and prices. {menuItems.length} public items, nothing invented.</p>
+        </div>
+        <a class="btn btn-outline" href="/menu">See all 60 formulas</a>
+      </div>
+      <div class="menu-grid">
+        {featured.map((item) => item && <MenuCard item={item} />)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <FormulaMatcher />
+    </div>
+  </section>
+
+  <section class="section story-band">
+    <div class="wrap grid-2">
+      <div>
+        <p class="kicker">Comeback story</p>
+        <h2>Brookton Burger Co returns as Breaking Bun</h2>
+        <p class="sub">
+          The same Kelmscott crew is back at 2853 Albany Hwy. Facebook still reads By Brookton burger Co.
+          The menu now runs as a lab: beef production, chicken production, vegan formulas, catalysts and neutralisers.
+        </p>
+        <a class="btn btn-gold" href="/story">Read the story</a>
+      </div>
+      <div class="stat-row">
+        <div class="stat">
+          <strong>{site.reputation.rating}★</strong>
+          Google rating across {site.reputation.reviewCount} reviews
+        </div>
+        <div class="stat">
+          <strong>60</strong>
+          public menu items across 8 lab categories
+        </div>
+        <div class="stat">
+          <strong>15 min</strong>
+          typical Square pickup prep time
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap grid-2">
+      <div>
+        <p class="kicker" style="color:var(--red);">Find the lab</p>
+        <h2>Pickup in Kelmscott</h2>
+        <p class="sub">{site.address.full}. Guests from Armadale, Gosnells, Roleystone and the Perth Hills can order ahead and collect.</p>
+        <div class="cluster">
+          <a class="btn btn-navy" href={site.maps.google}>Google Maps</a>
+          <a class="btn btn-outline" href={`tel:${site.phoneTel}`}>Call {site.phoneDisplay}</a>
+          <a class="btn btn-outline" href="/local/kelmscott">Kelmscott</a>
+          <a class="btn btn-outline" href="/local/armadale">Armadale</a>
+          <a class="btn btn-outline" href="/local/gosnells">Gosnells</a>
+          <a class="btn btn-outline" href="/local/roleystone">Roleystone</a>
+          <a class="btn btn-outline" href="/local/perth-hills">Perth Hills</a>
+        </div>
+      </div>
+      <HoursTable />
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="kicker" style="color:var(--red);">Local FAQ</p>
+          <h2>Kelmscott and Perth Hills questions</h2>
+        </div>
+      </div>
+      <Faq />
+    </div>
+  </section>
+
+  <section class="section vip-band">
+    <div class="wrap grid-2">
+      <div>
+        <p class="kicker">Social</p>
+        <h2>As seen on Instagram and Facebook</h2>
+        <p class="sub">Follow the lab for drops, hours and the Kelmscott comeback.</p>
+        <div class="cluster">
+          <a class="btn btn-ghost" href={site.social.instagram}>Instagram {site.social.instagramHandle}</a>
+          <a class="btn btn-ghost" href={site.social.facebook}>Facebook</a>
+        </div>
+      </div>
+      <VipForm />
+    </div>
+  </section>
+</Base>

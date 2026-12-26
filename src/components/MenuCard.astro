@@ -1,0 +1,57 @@
+---
+import PeriodicTile from './PeriodicTile.astro';
+import type { MenuItem } from '../data/menu';
+
+interface Props {
+  item: MenuItem;
+  interactive?: boolean;
+}
+
+const { item, interactive = true } = Astro.props;
+---
+
+<article
+  class="menu-card"
+  data-item-card
+  data-slug={item.slug}
+  data-category={item.categorySlug}
+  data-filters={item.filters.join(' ')}
+  data-title={item.title.toLowerCase()}
+  data-description={item.description.toLowerCase()}
+>
+  <a href={`/menu/${item.slug}`} class="media" tabindex={interactive ? 0 : undefined}>
+    {
+      item.hasPhoto && item.image ? (
+        <img src={item.image} alt={item.title} width="640" height="640" loading="lazy" />
+      ) : (
+        <PeriodicTile
+          element={item.element}
+          specimen={item.specimen}
+          category={item.category}
+          title={item.title}
+          description={item.description}
+        />
+      )
+    }
+  </a>
+  <div class="card-body">
+    <span class="lab-pill">{item.element} · {item.category}</span>
+    <h3>
+      <a href={`/menu/${item.slug}`}>{item.title}</a>
+    </h3>
+    {item.description && <p>{item.description}</p>}
+    <div class="price">{item.priceFormatted}</div>
+    {
+      interactive && (
+        <div class="cluster">
+          <button class="btn btn-outline" type="button" data-open-item={item.slug}>
+            Formula details
+          </button>
+          <button class="btn btn-navy" type="button" data-add-item={item.slug}>
+            Add to tray
+          </button>
+        </div>
+      )
+    }
+  </div>
+</article>

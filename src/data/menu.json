@@ -1,0 +1,6245 @@
+{
+  "currency": "AUD",
+  "itemCount": 60,
+  "categoryCount": 8,
+  "categories": [
+    {
+      "order": 1,
+      "name": "Beef lab production",
+      "slug": "beef-lab-production",
+      "squareUrl": "https://breakingbun.square.site/shop/beef-lab-production/44EKRW7WXZVLQTVEWQQR4N2Z",
+      "itemCount": 6,
+      "items": [
+        {
+          "id": "17",
+          "slug": "c-12-carbon",
+          "order": 1,
+          "specimen": "01",
+          "title": "C-12 Carbon",
+          "titleExact": "C-12 Carbon",
+          "price": 21,
+          "priceFormatted": "A$21.00",
+          "description": "Beef patty, cheese, jalapeño, lettuce, tomato, caramelised onion, chipotle BBQ, aioli.",
+          "squareUrl": "https://breakingbun.square.site/product/c-12-carbon/17",
+          "image": "/images/products/beef-lab-production--c-12-carbon.webp",
+          "hasPhoto": true,
+          "category": "Beef lab production",
+          "categorySlug": "beef-lab-production",
+          "element": "C-12",
+          "filters": [
+            "beef"
+          ],
+          "modifiers": [
+            {
+              "name": "C-12 Carbon Removals",
+              "choices": [
+                {
+                  "name": "No Cheese",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Chipotle BBQ",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No caramelised  Onion",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Jalapeno",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Lettuce",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No aioli",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Tomato",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No beef",
+                  "price_aud": 0
+                }
+              ]
+            },
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "33",
+          "slug": "b01-original",
+          "order": 2,
+          "specimen": "02",
+          "title": "B01 Original",
+          "titleExact": "B01 Orginal",
+          "price": 18,
+          "priceFormatted": "A$18.00",
+          "description": "Beef patty, cheese, pickles, onion, mustard, ketchup, aioli.",
+          "squareUrl": "https://breakingbun.square.site/product/b01-orginal/33",
+          "image": "/images/products/beef-lab-production--b01-orginal.webp",
+          "hasPhoto": true,
+          "category": "Beef lab production",
+          "categorySlug": "beef-lab-production",
+          "element": "B01",
+          "filters": [
+            "beef"
+          ],
+          "modifiers": [
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            },
+            {
+              "name": "B01 orginal Removals",
+              "choices": [
+                {
+                  "name": "No Aioli",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Ketchup",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Mustard",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Onion",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Pickles",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No beef",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No cheese",
+                  "price_aud": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "28",
+          "slug": "b3-formula",
+          "order": 3,
+          "specimen": "03",
+          "title": "B3 Formula",
+          "titleExact": "B3 Formula",
+          "price": 24,
+          "priceFormatted": "A$24.00",
+          "description": "Triple Oklahoma smash beef patties & cheese, grilled onion, with our BB sauce in a potato bun.",
+          "squareUrl": "https://breakingbun.square.site/product/b3-formula/28",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Beef lab production",
+          "categorySlug": "beef-lab-production",
+          "element": "B3",
+          "filters": [
+            "beef"
+          ],
+          "modifiers": [
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            },
+            {
+              "name": "B3 formula Removals",
+              "choices": [
+                {
+                  "name": "No  Sauce",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Cheese",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Grilled Onion",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No beef",
+                  "price_aud": 0
+                }
+              ]
+            },
+            {
+              "name": "Gravy pot",
+              "choices": [
+                {
+                  "name": "Gravy pot",
+                  "price_aud": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "24",
+          "slug": "m8",
+          "order": 4,
+          "specimen": "04",
+          "title": "M8",
+          "titleExact": "M8",
+          "price": 25,
+          "priceFormatted": "A$25.00",
+          "description": "Beef patty, cheese, bacon, egg, beetroot, pineapple relish, lettuce, BBQ & chipotle mayo.",
+          "squareUrl": "https://breakingbun.square.site/product/m8/24",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Beef lab production",
+          "categorySlug": "beef-lab-production",
+          "element": "M8",
+          "filters": [
+            "beef"
+          ],
+          "modifiers": [
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            },
+            {
+              "name": "M8 Removals",
+              "choices": [
+                {
+                  "name": "No Bacon",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No BBQ",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Beetroot",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Cheese",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Chipotle Mayo",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Egg",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Pineapple",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Ketchup",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No beef",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No caramelised  onion",
+                  "price_aud": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "35",
+          "slug": "u-uranium",
+          "order": 5,
+          "specimen": "05",
+          "title": "U (Uranium)",
+          "titleExact": "U (Uranium)",
+          "price": 24,
+          "priceFormatted": "A$24.00",
+          "description": "Double beef patty & cheese, our Korean mayo, jalapeño, Kimchi and gochujang sauce in a potato bun.",
+          "squareUrl": "https://breakingbun.square.site/product/u-uranium-/35",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Beef lab production",
+          "categorySlug": "beef-lab-production",
+          "element": "U",
+          "filters": [
+            "beef"
+          ],
+          "modifiers": [
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            },
+            {
+              "name": "U uranium Removals",
+              "choices": [
+                {
+                  "name": "No Cheese",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Korean Mayo",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Jalapeno",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No gochujang sauce",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No beef",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Kimchi",
+                  "price_aud": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "47",
+          "slug": "b01-prime",
+          "order": 6,
+          "specimen": "06",
+          "title": "B01 Prime",
+          "titleExact": "B01 Prime",
+          "price": 20,
+          "priceFormatted": "A$20.00",
+          "description": "Beef patty, cheese, pickles, lettuce, onion, mustard, ketchup, aioli.",
+          "squareUrl": "https://breakingbun.square.site/product/b01-prime/47",
+          "image": "/images/products/beef-lab-production--b01-prime.webp",
+          "hasPhoto": true,
+          "category": "Beef lab production",
+          "categorySlug": "beef-lab-production",
+          "element": "B01",
+          "filters": [
+            "beef"
+          ],
+          "modifiers": [
+            {
+              "name": "B01 Prime Removals",
+              "choices": [
+                {
+                  "name": "No Aioli",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Ketchup",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Lettuce",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Mustard",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Onion",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Pickles",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Tomato",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No beef",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No cheese",
+                  "price_aud": 0
+                }
+              ]
+            },
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "name": "Chicken lab production",
+      "slug": "chicken-lab-production",
+      "squareUrl": "https://breakingbun.square.site/shop/chicken-lab-production/FDA2UN5MXC3OB2TWNUIJC63U",
+      "itemCount": 4,
+      "items": [
+        {
+          "id": "18",
+          "slug": "ga-gallium-chix",
+          "order": 1,
+          "specimen": "07",
+          "title": "GA (GALLIUM) CHIX",
+          "titleExact": "GA (GALLIUM) CHIX",
+          "price": 22,
+          "priceFormatted": "A$22.00",
+          "description": "Grilled chicken thigh, lettuce, beetroot relish, onion, tomato and chipotle mayo sauce in a potato bun.",
+          "squareUrl": "https://breakingbun.square.site/product/ga-gallium-chix/18",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Chicken lab production",
+          "categorySlug": "chicken-lab-production",
+          "element": "GA",
+          "filters": [
+            "chicken"
+          ],
+          "modifiers": [
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            },
+            {
+              "name": "GA (GALLIUM) CHIX Removal",
+              "choices": [
+                {
+                  "name": "No tomato",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Chipotle Mayo",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Lettuce",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No beetroot relish",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Onion",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No chipotle mayo",
+                  "price_aud": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "25",
+          "slug": "ti-titanium-chix",
+          "order": 2,
+          "specimen": "08",
+          "title": "TI (TITANIUM) CHIX",
+          "titleExact": "TI (TITANIUM) CHIX",
+          "price": 22,
+          "priceFormatted": "A$22.00",
+          "description": "Crispy fried chicken thigh, pickles, onion, tomato, lettuce and ranch dressing in a potato bun.",
+          "squareUrl": "https://breakingbun.square.site/product/ti-titanium-chix/25",
+          "image": "/images/products/chicken-lab-production--ti-titanium-chix.webp",
+          "hasPhoto": true,
+          "category": "Chicken lab production",
+          "categorySlug": "chicken-lab-production",
+          "element": "TI",
+          "filters": [
+            "chicken"
+          ],
+          "modifiers": [
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            },
+            {
+              "name": "TI (Titanium) CHIX Removals",
+              "choices": [
+                {
+                  "name": "No  ranch sauce",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Lettuce",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Pickles",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Red Onion",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Tomato",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No chicken",
+                  "price_aud": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "31",
+          "slug": "zn-zinc-chix",
+          "order": 3,
+          "specimen": "09",
+          "title": "ZN (ZINC) CHIX",
+          "titleExact": "ZN (ZINC) CHIX",
+          "price": 22,
+          "priceFormatted": "A$22.00",
+          "description": "Crispy fried chicken thigh, jalapeños, Asian slaw, onion, chipotle mayo.",
+          "squareUrl": "https://breakingbun.square.site/product/zn-zinc-chix/31",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Chicken lab production",
+          "categorySlug": "chicken-lab-production",
+          "element": "ZN",
+          "filters": [
+            "chicken"
+          ],
+          "modifiers": [
+            {
+              "name": "ZN (ZINCY) CHIX Removals",
+              "choices": [
+                {
+                  "name": "No Asian Slaw",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Chipotle Mayo",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Jalapeno",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Onion",
+                  "price_aud": 0
+                }
+              ]
+            },
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "YA37TJQOO2V2G4GYMRXZZQAA",
+          "slug": "al-flame-chix",
+          "order": 4,
+          "specimen": "10",
+          "title": "AL (FLAME) CHIX",
+          "titleExact": "AL (FLAME) CHIX",
+          "price": 22,
+          "priceFormatted": "A$22.00",
+          "description": "Crispy chicken thighs, Asian slaw, Korean mayo, Gochujang sauce, jalapeño & kimchi in potato bun.",
+          "squareUrl": "https://breakingbun.square.site/product/al-flame-chix/YA37TJQOO2V2G4GYMRXZZQAA",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Chicken lab production",
+          "categorySlug": "chicken-lab-production",
+          "element": "AL",
+          "filters": [
+            "chicken"
+          ],
+          "modifiers": [
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            },
+            {
+              "name": "AL (FLAME) CHIX Removal",
+              "choices": [
+                {
+                  "name": "No chicken",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No asian slaw",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Korean mayo",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No gochujang sauce",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No jalapeño",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Kimchi",
+                  "price_aud": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "name": "Vegan lab production",
+      "slug": "vegan-lab-production",
+      "squareUrl": "https://breakingbun.square.site/shop/vegan-lab-production/ECPNS7PFS6RQQA762PRVM5AS",
+      "itemCount": 2,
+      "items": [
+        {
+          "id": "34",
+          "slug": "f-fluorine",
+          "order": 1,
+          "specimen": "11",
+          "title": "F (FLUORINE)",
+          "titleExact": "F (FLUORINE)",
+          "price": 25,
+          "priceFormatted": "A$25.00",
+          "description": "Plant-based patty, vegan cheddar, jalapeños, lettuce, & beetroot relish vegan chipotle in a brioche bun.",
+          "squareUrl": "https://breakingbun.square.site/product/f-fluorine-/34",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Vegan lab production",
+          "categorySlug": "vegan-lab-production",
+          "element": "F",
+          "filters": [
+            "vegan"
+          ],
+          "modifiers": [
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            },
+            {
+              "name": "F( FLUORINE) Removals",
+              "choices": [
+                {
+                  "name": "No jalapeño",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No chipotle mayo",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No beetroot relish",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No cheese",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No patty",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No cheese",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No lettuce",
+                  "price_aud": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "42",
+          "slug": "o2-oxygen",
+          "order": 2,
+          "specimen": "12",
+          "title": "O2 (OXYGEN)",
+          "titleExact": "O2 (OXYGEN)",
+          "price": 25,
+          "priceFormatted": "A$25.00",
+          "description": "Plant-based patty, vegan cheddar, pickles, onion, lettuce, tomato mustard, ketchup, vegan aioli.",
+          "squareUrl": "https://breakingbun.square.site/product/o2-oxygen-/42",
+          "image": "/images/products/vegan-lab-production--o2-oxygen.webp",
+          "hasPhoto": true,
+          "category": "Vegan lab production",
+          "categorySlug": "vegan-lab-production",
+          "element": "O2",
+          "filters": [
+            "vegan"
+          ],
+          "modifiers": [
+            {
+              "name": "O2 (OXYGEN) Removals",
+              "choices": [
+                {
+                  "name": "No Ketchup",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Lettuce",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Onion",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Pickles",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No  Mustard",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No aioli",
+                  "price_aud": 0
+                },
+                {
+                  "name": "no tomato",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No lettuce",
+                  "price_aud": 0
+                }
+              ]
+            },
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "name": "Classified reaction",
+      "slug": "classified-reaction",
+      "squareUrl": "https://breakingbun.square.site/shop/classified-reaction/DBVS4CBSVWLXMKLH36NACCZE",
+      "itemCount": 8,
+      "items": [
+        {
+          "id": "21",
+          "slug": "potato-fries",
+          "order": 1,
+          "specimen": "13",
+          "title": "Potato Fries",
+          "titleExact": "Potato Fries",
+          "price": 10,
+          "priceFormatted": "A$10.00",
+          "description": "Salt or chilli salt.",
+          "squareUrl": "https://breakingbun.square.site/product/potato-fries/21",
+          "image": "/images/products/classified-reaction--potato-fries.webp",
+          "hasPhoto": true,
+          "category": "Classified reaction",
+          "categorySlug": "classified-reaction",
+          "element": "PF",
+          "filters": [
+            "sides"
+          ],
+          "modifiers": [
+            {
+              "name": "Salt or Chilli Salt Choice",
+              "choices": [
+                {
+                  "name": "Chilli Salt",
+                  "price_aud": 0
+                },
+                {
+                  "name": "Salt",
+                  "price_aud": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "20",
+          "slug": "sweet-potato-fries",
+          "order": 2,
+          "specimen": "14",
+          "title": "Sweet Potato Fries",
+          "titleExact": "Sweet Potato Fries",
+          "price": 14,
+          "priceFormatted": "A$14.00",
+          "description": "Salt or chilli salt.",
+          "squareUrl": "https://breakingbun.square.site/product/sweet-potato-fries/20",
+          "image": "/images/products/classified-reaction--sweet-potato-fries.webp",
+          "hasPhoto": true,
+          "category": "Classified reaction",
+          "categorySlug": "classified-reaction",
+          "element": "SP",
+          "filters": [
+            "sides"
+          ],
+          "modifiers": [
+            {
+              "name": "Salt or Chilli Salt Choice",
+              "choices": [
+                {
+                  "name": "Chilli Salt",
+                  "price_aud": 0
+                },
+                {
+                  "name": "Salt",
+                  "price_aud": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "29",
+          "slug": "loaded-reactor",
+          "order": 3,
+          "specimen": "15",
+          "title": "LOADED REACTOR",
+          "titleExact": "LOADED REACTOR",
+          "price": 16,
+          "priceFormatted": "A$16.00",
+          "description": "potato fries, shredded cheese, Gravy sauce, spring onion & sour cream",
+          "squareUrl": "https://breakingbun.square.site/product/loaded-reactor/29",
+          "image": "/images/products/classified-reaction--loaded-reactor.webp",
+          "hasPhoto": true,
+          "category": "Classified reaction",
+          "categorySlug": "classified-reaction",
+          "element": "RX",
+          "filters": [
+            "loaded-fries"
+          ],
+          "modifiers": [
+            {
+              "name": "Loaded reactor  Removals",
+              "choices": [
+                {
+                  "name": "No Spring Onion",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Sour Cream",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No cheese",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No gravy",
+                  "price_aud": 0
+                }
+              ]
+            },
+            {
+              "name": "Maple Bacon Add-on",
+              "choices": [
+                {
+                  "name": "Add Maple Bacon",
+                  "price_aud": 3.5
+                }
+              ]
+            },
+            {
+              "name": "Salt or Chilli Salt Choice",
+              "choices": [
+                {
+                  "name": "Chilli Salt",
+                  "price_aud": 0
+                },
+                {
+                  "name": "Salt",
+                  "price_aud": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "32",
+          "slug": "loaded-uranium",
+          "order": 4,
+          "specimen": "16",
+          "title": "LOADED URANIUM",
+          "titleExact": "LOADED URANIUM",
+          "price": 21,
+          "priceFormatted": "A$21.00",
+          "description": "potato fries, smash patty, liquid cheese, Korean mayo & gochujang, spring mayo.",
+          "squareUrl": "https://breakingbun.square.site/product/loaded-uranium/32",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Classified reaction",
+          "categorySlug": "classified-reaction",
+          "element": "U",
+          "filters": [
+            "loaded-fries"
+          ],
+          "modifiers": [
+            {
+              "name": "LOADED URANIUM Removals",
+              "choices": [
+                {
+                  "name": "No Korean mayo",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No gochujang",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Spring Onion",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No beef",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No cheese",
+                  "price_aud": 0
+                }
+              ]
+            },
+            {
+              "name": "Salt or Chilli Salt Choice",
+              "choices": [
+                {
+                  "name": "Chilli Salt",
+                  "price_aud": 0
+                },
+                {
+                  "name": "Salt",
+                  "price_aud": 0
+                }
+              ]
+            },
+            {
+              "name": "Add Kimchi",
+              "choices": [
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "37",
+          "slug": "loaded-vx",
+          "order": 5,
+          "specimen": "17",
+          "title": "LOADED VX",
+          "titleExact": "LOADED VX",
+          "price": 21,
+          "priceFormatted": "A$21.00",
+          "description": "Potato fries, maple bacon, liquid cheese, chipotle BBQ & mayo, spring onion.",
+          "squareUrl": "https://breakingbun.square.site/product/loaded-vx/37",
+          "image": "/images/products/classified-reaction--loaded-vx.webp",
+          "hasPhoto": true,
+          "category": "Classified reaction",
+          "categorySlug": "classified-reaction",
+          "element": "VX",
+          "filters": [
+            "loaded-fries"
+          ],
+          "modifiers": [
+            {
+              "name": "Loaded VX Removals",
+              "choices": [
+                {
+                  "name": "No BBQ",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Chipotle",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Mayo",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Spring Onion",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No liquid cheese",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No bacon",
+                  "price_aud": 0
+                }
+              ]
+            },
+            {
+              "name": "Salt or Chilli Salt Choice",
+              "choices": [
+                {
+                  "name": "Chilli Salt",
+                  "price_aud": 0
+                },
+                {
+                  "name": "Salt",
+                  "price_aud": 0
+                }
+              ]
+            },
+            {
+              "name": "Add jalapeños",
+              "choices": [
+                {
+                  "name": "Add jalapeños",
+                  "price_aud": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "39",
+          "slug": "chilli-reactor",
+          "order": 6,
+          "specimen": "18",
+          "title": "CHILLI REACTOR",
+          "titleExact": "CHILLI REACTOR",
+          "price": 20,
+          "priceFormatted": "A$20.00",
+          "description": "chilli beef, shredded cheese, jalapeño , sour cream, spring onion.",
+          "squareUrl": "https://breakingbun.square.site/product/chilli-reactor/39",
+          "image": "/images/products/classified-reaction--chilli-reactor.webp",
+          "hasPhoto": true,
+          "category": "Classified reaction",
+          "categorySlug": "classified-reaction",
+          "element": "CR",
+          "filters": [
+            "loaded-fries"
+          ],
+          "modifiers": [
+            {
+              "name": "Chilli reactor Removals",
+              "choices": [
+                {
+                  "name": "No Cheese",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Jalapeno",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Sour Cream",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Spring Onion",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No beef",
+                  "price_aud": 0
+                }
+              ]
+            },
+            {
+              "name": "Salt or Chilli Salt Choice",
+              "choices": [
+                {
+                  "name": "Chilli Salt",
+                  "price_aud": 0
+                },
+                {
+                  "name": "Salt",
+                  "price_aud": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "41",
+          "slug": "lab-wings",
+          "order": 7,
+          "specimen": "19",
+          "title": "LAB Wings",
+          "titleExact": "LAB Wings",
+          "price": 20,
+          "priceFormatted": "A$20.00",
+          "description": "Half KG chicken wings with our Korean gochujang sauce, spring onion & sesame seed.",
+          "squareUrl": "https://breakingbun.square.site/product/lab-wings/41",
+          "image": "/images/products/classified-reaction--lab-wings.webp",
+          "hasPhoto": true,
+          "category": "Classified reaction",
+          "categorySlug": "classified-reaction",
+          "element": "LW",
+          "filters": [
+            "sides"
+          ],
+          "modifiers": [
+            {
+              "name": "LAB Wings Removals",
+              "choices": [
+                {
+                  "name": "No Sesame Seeds",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No Spring Onions",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No sauce",
+                  "price_aud": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "43",
+          "slug": "atomic-rings",
+          "order": 8,
+          "specimen": "20",
+          "title": "ATOMIC RINGS",
+          "titleExact": "ATOMIC RINGS",
+          "price": 13,
+          "priceFormatted": "A$13.00",
+          "description": "Crispy onion rings",
+          "squareUrl": "https://breakingbun.square.site/product/atomic-rings/43",
+          "image": "/images/products/classified-reaction--atomic-rings.webp",
+          "hasPhoto": true,
+          "category": "Classified reaction",
+          "categorySlug": "classified-reaction",
+          "element": "AR",
+          "filters": [
+            "sides"
+          ],
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "name": "Catalysts",
+      "slug": "catalysts",
+      "squareUrl": "https://breakingbun.square.site/shop/catalysts/WQPXR525JKKRLLQCWQPMT32T",
+      "itemCount": 9,
+      "items": [
+        {
+          "id": "16",
+          "slug": "chipotle-bbq",
+          "order": 1,
+          "specimen": "21",
+          "title": "Chipotle BBQ",
+          "titleExact": "Chipotle BBQ",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/chipotle-bbq/16",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Catalysts",
+          "categorySlug": "catalysts",
+          "element": "CB",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "22",
+          "slug": "korean-mayo",
+          "order": 2,
+          "specimen": "22",
+          "title": "Korean mayo",
+          "titleExact": "Koarean mayo",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/koarean-mayo/22",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Catalysts",
+          "categorySlug": "catalysts",
+          "element": "KM",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "23",
+          "slug": "ketchup",
+          "order": 3,
+          "specimen": "23",
+          "title": "Ketchup",
+          "titleExact": "Ketchup",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/ketchup/23",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Catalysts",
+          "categorySlug": "catalysts",
+          "element": "KET",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "30",
+          "slug": "gochujang",
+          "order": 4,
+          "specimen": "24",
+          "title": "Gochujang",
+          "titleExact": "Gochujang",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/gochujang/30",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Catalysts",
+          "categorySlug": "catalysts",
+          "element": "GOC",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "40",
+          "slug": "aioli",
+          "order": 5,
+          "specimen": "25",
+          "title": "Aioli",
+          "titleExact": "Aioli",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/aioli/40",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Catalysts",
+          "categorySlug": "catalysts",
+          "element": "AIO",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "44",
+          "slug": "ranch",
+          "order": 6,
+          "specimen": "26",
+          "title": "Ranch",
+          "titleExact": "Ranch",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/ranch/44",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Catalysts",
+          "categorySlug": "catalysts",
+          "element": "RAN",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "45",
+          "slug": "b-and-b-sauce",
+          "order": 7,
+          "specimen": "27",
+          "title": "B&B sauce",
+          "titleExact": "B&B sauce",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/b-b-sauce/45",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Catalysts",
+          "categorySlug": "catalysts",
+          "element": "BBS",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "46",
+          "slug": "chipotle-mayo",
+          "order": 8,
+          "specimen": "28",
+          "title": "Chipotle Mayo",
+          "titleExact": "Chipotle Mayo",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/chipotle-mayo/46",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Catalysts",
+          "categorySlug": "catalysts",
+          "element": "CM",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "50",
+          "slug": "vegan-aioli",
+          "order": 9,
+          "specimen": "29",
+          "title": "vegan aioli",
+          "titleExact": "vegan aioli",
+          "price": 2.5,
+          "priceFormatted": "A$2.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/vegan-aioli/50",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Catalysts",
+          "categorySlug": "catalysts",
+          "element": "VA",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "name": "Mini formula",
+      "slug": "mini-formula",
+      "squareUrl": "https://breakingbun.square.site/shop/mini-formula/TESK554QFUUGKDN3UQ5WGQ23",
+      "itemCount": 3,
+      "items": [
+        {
+          "id": "19",
+          "slug": "kids-chicken-nuggets-and-fries",
+          "order": 1,
+          "specimen": "30",
+          "title": "Kid's Chicken Nuggets & Fries",
+          "titleExact": "Kid's Chicken Nuggets & Fries",
+          "price": 12.5,
+          "priceFormatted": "A$12.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/kid-s-chicken-nuggets-fries/19",
+          "image": "/images/products/mini-formula--kids-chicken-nuggets-and-fries.webp",
+          "hasPhoto": true,
+          "category": "Mini formula",
+          "categorySlug": "mini-formula",
+          "element": "KSC",
+          "filters": [
+            "kids"
+          ],
+          "modifiers": [
+            {
+              "name": "nuggets",
+              "choices": [
+                {
+                  "name": "nuggets",
+                  "price_aud": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "36",
+          "slug": "kids-beef-formula",
+          "order": 2,
+          "specimen": "31",
+          "title": "Kid's beef formula",
+          "titleExact": "Kid's beef formula",
+          "price": 12.5,
+          "priceFormatted": "A$12.50",
+          "description": "Beef patty, cheddar, ketchup and chips",
+          "squareUrl": "https://breakingbun.square.site/product/kid-s-beef-formula/36",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Mini formula",
+          "categorySlug": "mini-formula",
+          "element": "KSB",
+          "filters": [
+            "kids"
+          ],
+          "modifiers": [
+            {
+              "name": "Kid's Burger Removals",
+              "choices": [
+                {
+                  "name": "No Ketchup",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No cheese",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No beef",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No chicken",
+                  "price_aud": 0
+                }
+              ]
+            },
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "38",
+          "slug": "kids-chicken-formula",
+          "order": 3,
+          "specimen": "32",
+          "title": "Kid's chicken formula",
+          "titleExact": "Kid's chicken formula",
+          "price": 12.5,
+          "priceFormatted": "A$12.50",
+          "description": "Crispy fried chicken thigh, ketchup and chips.",
+          "squareUrl": "https://breakingbun.square.site/product/kid-s-chicken-formula/38",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Mini formula",
+          "categorySlug": "mini-formula",
+          "element": "KSC",
+          "filters": [
+            "kids"
+          ],
+          "modifiers": [
+            {
+              "name": "Kid's Burger Removals",
+              "choices": [
+                {
+                  "name": "No Ketchup",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No cheese",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No beef",
+                  "price_aud": 0
+                },
+                {
+                  "name": "No chicken",
+                  "price_aud": 0
+                }
+              ]
+            },
+            {
+              "name": "Level up",
+              "choices": [
+                {
+                  "name": "Add Avocado",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add Bacon",
+                  "price_aud": 5
+                },
+                {
+                  "name": "Add Cheese",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Beetroot relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Crispy Fried Chicken",
+                  "price_aud": 7.5
+                },
+                {
+                  "name": "Add Egg",
+                  "price_aud": 3
+                },
+                {
+                  "name": "Add GF Bun",
+                  "price_aud": 3.5
+                },
+                {
+                  "name": "Add kimchi",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Jalapeno",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Lettuce",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Lettuce Bun",
+                  "price_aud": 2.5
+                },
+                {
+                  "name": "Add Onion",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Patty & Cheese",
+                  "price_aud": 6.5
+                },
+                {
+                  "name": "Add Pickles",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Slaw",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add Tomato",
+                  "price_aud": 1
+                },
+                {
+                  "name": "Add Beetroot",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add pineapple relish",
+                  "price_aud": 2
+                },
+                {
+                  "name": "Add caramelised onion",
+                  "price_aud": 2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "name": "Neutralisers",
+      "slug": "neutralisers",
+      "squareUrl": "https://breakingbun.square.site/shop/neutralisers/MY3WLTLFZBD7EYLUQ5NI4CIP",
+      "itemCount": 13,
+      "items": [
+        {
+          "id": "2",
+          "slug": "coke",
+          "order": 1,
+          "specimen": "33",
+          "title": "Coke",
+          "titleExact": "Coke",
+          "price": 3.5,
+          "priceFormatted": "A$3.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/coke/2",
+          "image": "/images/products/neutralisers--coke.webp",
+          "hasPhoto": true,
+          "category": "Neutralisers",
+          "categorySlug": "neutralisers",
+          "element": "COK",
+          "filters": [
+            "drinks"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "1",
+          "slug": "coke-zero",
+          "order": 2,
+          "specimen": "34",
+          "title": "Coke Zero",
+          "titleExact": "Coke Zero",
+          "price": 3.5,
+          "priceFormatted": "A$3.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/coke-zero/1",
+          "image": "/images/products/neutralisers--coke-zero.webp",
+          "hasPhoto": true,
+          "category": "Neutralisers",
+          "categorySlug": "neutralisers",
+          "element": "CZ",
+          "filters": [
+            "drinks"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "3",
+          "slug": "fanta",
+          "order": 3,
+          "specimen": "35",
+          "title": "Fanta",
+          "titleExact": "Fanta",
+          "price": 3.5,
+          "priceFormatted": "A$3.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/fanta/3",
+          "image": "/images/products/neutralisers--fanta.webp",
+          "hasPhoto": true,
+          "category": "Neutralisers",
+          "categorySlug": "neutralisers",
+          "element": "FAN",
+          "filters": [
+            "drinks"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "6",
+          "slug": "sprite",
+          "order": 4,
+          "specimen": "36",
+          "title": "Sprite",
+          "titleExact": "Sprite",
+          "price": 3.5,
+          "priceFormatted": "A$3.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/sprite/6",
+          "image": "/images/products/neutralisers--sprite.webp",
+          "hasPhoto": true,
+          "category": "Neutralisers",
+          "categorySlug": "neutralisers",
+          "element": "SPR",
+          "filters": [
+            "drinks"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "4",
+          "slug": "pepsi",
+          "order": 5,
+          "specimen": "37",
+          "title": "Pepsi",
+          "titleExact": "Pepsi",
+          "price": 3.5,
+          "priceFormatted": "A$3.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/pepsi/4",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Neutralisers",
+          "categorySlug": "neutralisers",
+          "element": "PEP",
+          "filters": [
+            "drinks"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "5",
+          "slug": "pepsi-max",
+          "order": 6,
+          "specimen": "38",
+          "title": "Pepsi Max",
+          "titleExact": "Pepsi Max",
+          "price": 3.5,
+          "priceFormatted": "A$3.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/pepsi-max/5",
+          "image": null,
+          "hasPhoto": false,
+          "category": "Neutralisers",
+          "categorySlug": "neutralisers",
+          "element": "PM",
+          "filters": [
+            "drinks"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "7",
+          "slug": "peach-iced-tea",
+          "order": 7,
+          "specimen": "39",
+          "title": "Peach Iced Tea",
+          "titleExact": "Peach Iced Tea",
+          "price": 4.5,
+          "priceFormatted": "A$4.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/peach-iced-tea/7",
+          "image": "/images/products/neutralisers--peach-iced-tea.webp",
+          "hasPhoto": true,
+          "category": "Neutralisers",
+          "categorySlug": "neutralisers",
+          "element": "PIT",
+          "filters": [
+            "drinks"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "9",
+          "slug": "lemon-iced-tea",
+          "order": 8,
+          "specimen": "40",
+          "title": "Lemon Iced Tea",
+          "titleExact": "Lemon Iced Tea",
+          "price": 4.5,
+          "priceFormatted": "A$4.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/lemon-iced-tea/9",
+          "image": "/images/products/neutralisers--lemon-iced-tea.webp",
+          "hasPhoto": true,
+          "category": "Neutralisers",
+          "categorySlug": "neutralisers",
+          "element": "LIT",
+          "filters": [
+            "drinks"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "13",
+          "slug": "boylan",
+          "order": 9,
+          "specimen": "41",
+          "title": "Boylan",
+          "titleExact": "Boylan",
+          "price": 6.5,
+          "priceFormatted": "A$6.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/boylan/13",
+          "image": "/images/products/neutralisers--boylan.webp",
+          "hasPhoto": true,
+          "category": "Neutralisers",
+          "categorySlug": "neutralisers",
+          "element": "BOY",
+          "filters": [
+            "drinks"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "11",
+          "slug": "bundaberg",
+          "order": 10,
+          "specimen": "42",
+          "title": "Bundaberg",
+          "titleExact": "Bundaberg",
+          "price": 5,
+          "priceFormatted": "A$5.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/bundaberg/11",
+          "image": "/images/products/neutralisers--bundaberg.webp",
+          "hasPhoto": true,
+          "category": "Neutralisers",
+          "categorySlug": "neutralisers",
+          "element": "BUN",
+          "filters": [
+            "drinks"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "12",
+          "slug": "water",
+          "order": 11,
+          "specimen": "43",
+          "title": "Water",
+          "titleExact": "Water",
+          "price": 3.5,
+          "priceFormatted": "A$3.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/water/12",
+          "image": "/images/products/neutralisers--water.webp",
+          "hasPhoto": true,
+          "category": "Neutralisers",
+          "categorySlug": "neutralisers",
+          "element": "WAT",
+          "filters": [
+            "drinks"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "14",
+          "slug": "sparkling-water",
+          "order": 12,
+          "specimen": "44",
+          "title": "Sparkling Water",
+          "titleExact": "Sparkling Water",
+          "price": 5,
+          "priceFormatted": "A$5.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/sparkling-water/14",
+          "image": "/images/products/neutralisers--sparkling-water.webp",
+          "hasPhoto": true,
+          "category": "Neutralisers",
+          "categorySlug": "neutralisers",
+          "element": "SW",
+          "filters": [
+            "drinks"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "15",
+          "slug": "shake",
+          "order": 13,
+          "specimen": "45",
+          "title": "Shake",
+          "titleExact": "Shake",
+          "price": 7,
+          "priceFormatted": "A$7.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/shake/15",
+          "image": "/images/products/neutralisers--shake.webp",
+          "hasPhoto": true,
+          "category": "Neutralisers",
+          "categorySlug": "neutralisers",
+          "element": "SHA",
+          "filters": [
+            "drinks"
+          ],
+          "modifiers": []
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "name": "Level up",
+      "slug": "level-up",
+      "squareUrl": "https://breakingbun.square.site/shop/level-up/L75DYLGNRVHHWBIP6SKX4N3O",
+      "itemCount": 15,
+      "items": [
+        {
+          "id": "60",
+          "slug": "patty-and-cheese",
+          "order": 1,
+          "specimen": "46",
+          "title": "Patty & cheese",
+          "titleExact": "Patty & cheese",
+          "price": 6.5,
+          "priceFormatted": "A$6.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/patty-cheese/60",
+          "image": "/images/products/level-up--patty-and-cheese.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "PC",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "61",
+          "slug": "crispy-fried-chicken",
+          "order": 2,
+          "specimen": "47",
+          "title": "Crispy fried chicken",
+          "titleExact": "Crispy fried chicken",
+          "price": 7.5,
+          "priceFormatted": "A$7.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/crispy-fried-chicken/61",
+          "image": "/images/products/level-up--crispy-fried-chicken.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "CFC",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "63",
+          "slug": "avocado",
+          "order": 3,
+          "specimen": "48",
+          "title": "Avocado",
+          "titleExact": "Avocado",
+          "price": 3,
+          "priceFormatted": "A$3.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/avocado/63",
+          "image": "/images/products/level-up--avocado.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "AVO",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "64",
+          "slug": "egg",
+          "order": 4,
+          "specimen": "49",
+          "title": "Egg",
+          "titleExact": "Egg",
+          "price": 3,
+          "priceFormatted": "A$3.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/egg/64",
+          "image": "/images/products/level-up--egg.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "EGG",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "72",
+          "slug": "jalapeno",
+          "order": 5,
+          "specimen": "50",
+          "title": "jalapeno",
+          "titleExact": "jalapeno",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/jalapeno/72",
+          "image": "/images/products/level-up--jalapeno.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "JAL",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "74",
+          "slug": "onion",
+          "order": 6,
+          "specimen": "51",
+          "title": "Onion",
+          "titleExact": "Onion",
+          "price": 1,
+          "priceFormatted": "A$1.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/onion/74",
+          "image": "/images/products/level-up--onion.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "ONI",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "67",
+          "slug": "lettuce-bun",
+          "order": 7,
+          "specimen": "52",
+          "title": "lettuce bun",
+          "titleExact": "lettuce bun",
+          "price": 2.5,
+          "priceFormatted": "A$2.50",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/lettuce-bun/67",
+          "image": "/images/products/level-up--lettuce-bun.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "LB",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "WQNEKWVL7AKNTBYOW63XPDW2",
+          "slug": "beetroot-relish",
+          "order": 8,
+          "specimen": "53",
+          "title": "beetroot relish",
+          "titleExact": "beetroot relish",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/beetroot-relish/WQNEKWVL7AKNTBYOW63XPDW2",
+          "image": "/images/products/level-up--beetroot-relish.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "BR",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "66",
+          "slug": "beetroot",
+          "order": 9,
+          "specimen": "54",
+          "title": "beetroot",
+          "titleExact": "beetroot",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/beetroot/66",
+          "image": "/images/products/level-up--beetroot.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "BEE",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "71",
+          "slug": "bacon",
+          "order": 10,
+          "specimen": "55",
+          "title": "Bacon",
+          "titleExact": "Bacon",
+          "price": 4,
+          "priceFormatted": "A$4.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/bacon/71",
+          "image": "/images/products/level-up--bacon.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "BAC",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "70",
+          "slug": "cheese",
+          "order": 11,
+          "specimen": "56",
+          "title": "cheese",
+          "titleExact": "cheese",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/cheese/70",
+          "image": "/images/products/level-up--cheese.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "CHE",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "6U5YSS2ETYL2EKO3QZ4TQS27",
+          "slug": "kimchi",
+          "order": 12,
+          "specimen": "57",
+          "title": "kimchi",
+          "titleExact": "kimchi",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/kimchi/6U5YSS2ETYL2EKO3QZ4TQS27",
+          "image": "/images/products/level-up--kimchi.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "KIM",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "SWWFE7NJC5JVMVE4Z2IKJK4H",
+          "slug": "lettuce",
+          "order": 13,
+          "specimen": "58",
+          "title": "lettuce",
+          "titleExact": "lettuce",
+          "price": 1,
+          "priceFormatted": "A$1.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/lettuce/SWWFE7NJC5JVMVE4Z2IKJK4H",
+          "image": "/images/products/level-up--lettuce.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "LET",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "3GMBAMPOQI54T2NSHXJ2REBV",
+          "slug": "caramelised-onion",
+          "order": 14,
+          "specimen": "59",
+          "title": "Caramelised onion",
+          "titleExact": "Caramelised onion",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/caramelised-onion/3GMBAMPOQI54T2NSHXJ2REBV",
+          "image": "/images/products/level-up--caramelised-onion.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "CO",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        },
+        {
+          "id": "XVC2ZMM5LMAN7T5RQ2MXTYER",
+          "slug": "pineapple-relish",
+          "order": 15,
+          "specimen": "60",
+          "title": "pineapple relish",
+          "titleExact": "pineapple relish",
+          "price": 2,
+          "priceFormatted": "A$2.00",
+          "description": "",
+          "squareUrl": "https://breakingbun.square.site/product/pineapple-relish/XVC2ZMM5LMAN7T5RQ2MXTYER",
+          "image": "/images/products/level-up--pineapple-relish.webp",
+          "hasPhoto": true,
+          "category": "Level up",
+          "categorySlug": "level-up",
+          "element": "PR",
+          "filters": [
+            "extras"
+          ],
+          "modifiers": []
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "17",
+      "slug": "c-12-carbon",
+      "order": 1,
+      "specimen": "01",
+      "title": "C-12 Carbon",
+      "titleExact": "C-12 Carbon",
+      "price": 21,
+      "priceFormatted": "A$21.00",
+      "description": "Beef patty, cheese, jalapeño, lettuce, tomato, caramelised onion, chipotle BBQ, aioli.",
+      "squareUrl": "https://breakingbun.square.site/product/c-12-carbon/17",
+      "image": "/images/products/beef-lab-production--c-12-carbon.webp",
+      "hasPhoto": true,
+      "category": "Beef lab production",
+      "categorySlug": "beef-lab-production",
+      "element": "C-12",
+      "filters": [
+        "beef"
+      ],
+      "modifiers": [
+        {
+          "name": "C-12 Carbon Removals",
+          "choices": [
+            {
+              "name": "No Cheese",
+              "price_aud": 0
+            },
+            {
+              "name": "No Chipotle BBQ",
+              "price_aud": 0
+            },
+            {
+              "name": "No caramelised  Onion",
+              "price_aud": 0
+            },
+            {
+              "name": "No Jalapeno",
+              "price_aud": 0
+            },
+            {
+              "name": "No Lettuce",
+              "price_aud": 0
+            },
+            {
+              "name": "No aioli",
+              "price_aud": 0
+            },
+            {
+              "name": "No Tomato",
+              "price_aud": 0
+            },
+            {
+              "name": "No beef",
+              "price_aud": 0
+            }
+          ]
+        },
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "slug": "b01-original",
+      "order": 2,
+      "specimen": "02",
+      "title": "B01 Original",
+      "titleExact": "B01 Orginal",
+      "price": 18,
+      "priceFormatted": "A$18.00",
+      "description": "Beef patty, cheese, pickles, onion, mustard, ketchup, aioli.",
+      "squareUrl": "https://breakingbun.square.site/product/b01-orginal/33",
+      "image": "/images/products/beef-lab-production--b01-orginal.webp",
+      "hasPhoto": true,
+      "category": "Beef lab production",
+      "categorySlug": "beef-lab-production",
+      "element": "B01",
+      "filters": [
+        "beef"
+      ],
+      "modifiers": [
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        },
+        {
+          "name": "B01 orginal Removals",
+          "choices": [
+            {
+              "name": "No Aioli",
+              "price_aud": 0
+            },
+            {
+              "name": "No Ketchup",
+              "price_aud": 0
+            },
+            {
+              "name": "No Mustard",
+              "price_aud": 0
+            },
+            {
+              "name": "No Onion",
+              "price_aud": 0
+            },
+            {
+              "name": "No Pickles",
+              "price_aud": 0
+            },
+            {
+              "name": "No beef",
+              "price_aud": 0
+            },
+            {
+              "name": "No cheese",
+              "price_aud": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "slug": "b3-formula",
+      "order": 3,
+      "specimen": "03",
+      "title": "B3 Formula",
+      "titleExact": "B3 Formula",
+      "price": 24,
+      "priceFormatted": "A$24.00",
+      "description": "Triple Oklahoma smash beef patties & cheese, grilled onion, with our BB sauce in a potato bun.",
+      "squareUrl": "https://breakingbun.square.site/product/b3-formula/28",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Beef lab production",
+      "categorySlug": "beef-lab-production",
+      "element": "B3",
+      "filters": [
+        "beef"
+      ],
+      "modifiers": [
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        },
+        {
+          "name": "B3 formula Removals",
+          "choices": [
+            {
+              "name": "No  Sauce",
+              "price_aud": 0
+            },
+            {
+              "name": "No Cheese",
+              "price_aud": 0
+            },
+            {
+              "name": "No Grilled Onion",
+              "price_aud": 0
+            },
+            {
+              "name": "No beef",
+              "price_aud": 0
+            }
+          ]
+        },
+        {
+          "name": "Gravy pot",
+          "choices": [
+            {
+              "name": "Gravy pot",
+              "price_aud": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "slug": "m8",
+      "order": 4,
+      "specimen": "04",
+      "title": "M8",
+      "titleExact": "M8",
+      "price": 25,
+      "priceFormatted": "A$25.00",
+      "description": "Beef patty, cheese, bacon, egg, beetroot, pineapple relish, lettuce, BBQ & chipotle mayo.",
+      "squareUrl": "https://breakingbun.square.site/product/m8/24",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Beef lab production",
+      "categorySlug": "beef-lab-production",
+      "element": "M8",
+      "filters": [
+        "beef"
+      ],
+      "modifiers": [
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        },
+        {
+          "name": "M8 Removals",
+          "choices": [
+            {
+              "name": "No Bacon",
+              "price_aud": 0
+            },
+            {
+              "name": "No BBQ",
+              "price_aud": 0
+            },
+            {
+              "name": "No Beetroot",
+              "price_aud": 0
+            },
+            {
+              "name": "No Cheese",
+              "price_aud": 0
+            },
+            {
+              "name": "No Chipotle Mayo",
+              "price_aud": 0
+            },
+            {
+              "name": "No Egg",
+              "price_aud": 0
+            },
+            {
+              "name": "No Pineapple",
+              "price_aud": 0
+            },
+            {
+              "name": "No Ketchup",
+              "price_aud": 0
+            },
+            {
+              "name": "No beef",
+              "price_aud": 0
+            },
+            {
+              "name": "No caramelised  onion",
+              "price_aud": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "slug": "u-uranium",
+      "order": 5,
+      "specimen": "05",
+      "title": "U (Uranium)",
+      "titleExact": "U (Uranium)",
+      "price": 24,
+      "priceFormatted": "A$24.00",
+      "description": "Double beef patty & cheese, our Korean mayo, jalapeño, Kimchi and gochujang sauce in a potato bun.",
+      "squareUrl": "https://breakingbun.square.site/product/u-uranium-/35",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Beef lab production",
+      "categorySlug": "beef-lab-production",
+      "element": "U",
+      "filters": [
+        "beef"
+      ],
+      "modifiers": [
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        },
+        {
+          "name": "U uranium Removals",
+          "choices": [
+            {
+              "name": "No Cheese",
+              "price_aud": 0
+            },
+            {
+              "name": "No Korean Mayo",
+              "price_aud": 0
+            },
+            {
+              "name": "No Jalapeno",
+              "price_aud": 0
+            },
+            {
+              "name": "No gochujang sauce",
+              "price_aud": 0
+            },
+            {
+              "name": "No beef",
+              "price_aud": 0
+            },
+            {
+              "name": "No Kimchi",
+              "price_aud": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "slug": "b01-prime",
+      "order": 6,
+      "specimen": "06",
+      "title": "B01 Prime",
+      "titleExact": "B01 Prime",
+      "price": 20,
+      "priceFormatted": "A$20.00",
+      "description": "Beef patty, cheese, pickles, lettuce, onion, mustard, ketchup, aioli.",
+      "squareUrl": "https://breakingbun.square.site/product/b01-prime/47",
+      "image": "/images/products/beef-lab-production--b01-prime.webp",
+      "hasPhoto": true,
+      "category": "Beef lab production",
+      "categorySlug": "beef-lab-production",
+      "element": "B01",
+      "filters": [
+        "beef"
+      ],
+      "modifiers": [
+        {
+          "name": "B01 Prime Removals",
+          "choices": [
+            {
+              "name": "No Aioli",
+              "price_aud": 0
+            },
+            {
+              "name": "No Ketchup",
+              "price_aud": 0
+            },
+            {
+              "name": "No Lettuce",
+              "price_aud": 0
+            },
+            {
+              "name": "No Mustard",
+              "price_aud": 0
+            },
+            {
+              "name": "No Onion",
+              "price_aud": 0
+            },
+            {
+              "name": "No Pickles",
+              "price_aud": 0
+            },
+            {
+              "name": "No Tomato",
+              "price_aud": 0
+            },
+            {
+              "name": "No beef",
+              "price_aud": 0
+            },
+            {
+              "name": "No cheese",
+              "price_aud": 0
+            }
+          ]
+        },
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "slug": "ga-gallium-chix",
+      "order": 1,
+      "specimen": "07",
+      "title": "GA (GALLIUM) CHIX",
+      "titleExact": "GA (GALLIUM) CHIX",
+      "price": 22,
+      "priceFormatted": "A$22.00",
+      "description": "Grilled chicken thigh, lettuce, beetroot relish, onion, tomato and chipotle mayo sauce in a potato bun.",
+      "squareUrl": "https://breakingbun.square.site/product/ga-gallium-chix/18",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Chicken lab production",
+      "categorySlug": "chicken-lab-production",
+      "element": "GA",
+      "filters": [
+        "chicken"
+      ],
+      "modifiers": [
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        },
+        {
+          "name": "GA (GALLIUM) CHIX Removal",
+          "choices": [
+            {
+              "name": "No tomato",
+              "price_aud": 0
+            },
+            {
+              "name": "No Chipotle Mayo",
+              "price_aud": 0
+            },
+            {
+              "name": "No Lettuce",
+              "price_aud": 0
+            },
+            {
+              "name": "No beetroot relish",
+              "price_aud": 0
+            },
+            {
+              "name": "No Onion",
+              "price_aud": 0
+            },
+            {
+              "name": "No chipotle mayo",
+              "price_aud": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "slug": "ti-titanium-chix",
+      "order": 2,
+      "specimen": "08",
+      "title": "TI (TITANIUM) CHIX",
+      "titleExact": "TI (TITANIUM) CHIX",
+      "price": 22,
+      "priceFormatted": "A$22.00",
+      "description": "Crispy fried chicken thigh, pickles, onion, tomato, lettuce and ranch dressing in a potato bun.",
+      "squareUrl": "https://breakingbun.square.site/product/ti-titanium-chix/25",
+      "image": "/images/products/chicken-lab-production--ti-titanium-chix.webp",
+      "hasPhoto": true,
+      "category": "Chicken lab production",
+      "categorySlug": "chicken-lab-production",
+      "element": "TI",
+      "filters": [
+        "chicken"
+      ],
+      "modifiers": [
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        },
+        {
+          "name": "TI (Titanium) CHIX Removals",
+          "choices": [
+            {
+              "name": "No  ranch sauce",
+              "price_aud": 0
+            },
+            {
+              "name": "No Lettuce",
+              "price_aud": 0
+            },
+            {
+              "name": "No Pickles",
+              "price_aud": 0
+            },
+            {
+              "name": "No Red Onion",
+              "price_aud": 0
+            },
+            {
+              "name": "No Tomato",
+              "price_aud": 0
+            },
+            {
+              "name": "No chicken",
+              "price_aud": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "slug": "zn-zinc-chix",
+      "order": 3,
+      "specimen": "09",
+      "title": "ZN (ZINC) CHIX",
+      "titleExact": "ZN (ZINC) CHIX",
+      "price": 22,
+      "priceFormatted": "A$22.00",
+      "description": "Crispy fried chicken thigh, jalapeños, Asian slaw, onion, chipotle mayo.",
+      "squareUrl": "https://breakingbun.square.site/product/zn-zinc-chix/31",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Chicken lab production",
+      "categorySlug": "chicken-lab-production",
+      "element": "ZN",
+      "filters": [
+        "chicken"
+      ],
+      "modifiers": [
+        {
+          "name": "ZN (ZINCY) CHIX Removals",
+          "choices": [
+            {
+              "name": "No Asian Slaw",
+              "price_aud": 0
+            },
+            {
+              "name": "No Chipotle Mayo",
+              "price_aud": 0
+            },
+            {
+              "name": "No Jalapeno",
+              "price_aud": 0
+            },
+            {
+              "name": "No Onion",
+              "price_aud": 0
+            }
+          ]
+        },
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "YA37TJQOO2V2G4GYMRXZZQAA",
+      "slug": "al-flame-chix",
+      "order": 4,
+      "specimen": "10",
+      "title": "AL (FLAME) CHIX",
+      "titleExact": "AL (FLAME) CHIX",
+      "price": 22,
+      "priceFormatted": "A$22.00",
+      "description": "Crispy chicken thighs, Asian slaw, Korean mayo, Gochujang sauce, jalapeño & kimchi in potato bun.",
+      "squareUrl": "https://breakingbun.square.site/product/al-flame-chix/YA37TJQOO2V2G4GYMRXZZQAA",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Chicken lab production",
+      "categorySlug": "chicken-lab-production",
+      "element": "AL",
+      "filters": [
+        "chicken"
+      ],
+      "modifiers": [
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        },
+        {
+          "name": "AL (FLAME) CHIX Removal",
+          "choices": [
+            {
+              "name": "No chicken",
+              "price_aud": 0
+            },
+            {
+              "name": "No asian slaw",
+              "price_aud": 0
+            },
+            {
+              "name": "No Korean mayo",
+              "price_aud": 0
+            },
+            {
+              "name": "No gochujang sauce",
+              "price_aud": 0
+            },
+            {
+              "name": "No jalapeño",
+              "price_aud": 0
+            },
+            {
+              "name": "No Kimchi",
+              "price_aud": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "slug": "f-fluorine",
+      "order": 1,
+      "specimen": "11",
+      "title": "F (FLUORINE)",
+      "titleExact": "F (FLUORINE)",
+      "price": 25,
+      "priceFormatted": "A$25.00",
+      "description": "Plant-based patty, vegan cheddar, jalapeños, lettuce, & beetroot relish vegan chipotle in a brioche bun.",
+      "squareUrl": "https://breakingbun.square.site/product/f-fluorine-/34",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Vegan lab production",
+      "categorySlug": "vegan-lab-production",
+      "element": "F",
+      "filters": [
+        "vegan"
+      ],
+      "modifiers": [
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        },
+        {
+          "name": "F( FLUORINE) Removals",
+          "choices": [
+            {
+              "name": "No jalapeño",
+              "price_aud": 0
+            },
+            {
+              "name": "No chipotle mayo",
+              "price_aud": 0
+            },
+            {
+              "name": "No beetroot relish",
+              "price_aud": 0
+            },
+            {
+              "name": "No cheese",
+              "price_aud": 0
+            },
+            {
+              "name": "No patty",
+              "price_aud": 0
+            },
+            {
+              "name": "No cheese",
+              "price_aud": 0
+            },
+            {
+              "name": "No lettuce",
+              "price_aud": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "slug": "o2-oxygen",
+      "order": 2,
+      "specimen": "12",
+      "title": "O2 (OXYGEN)",
+      "titleExact": "O2 (OXYGEN)",
+      "price": 25,
+      "priceFormatted": "A$25.00",
+      "description": "Plant-based patty, vegan cheddar, pickles, onion, lettuce, tomato mustard, ketchup, vegan aioli.",
+      "squareUrl": "https://breakingbun.square.site/product/o2-oxygen-/42",
+      "image": "/images/products/vegan-lab-production--o2-oxygen.webp",
+      "hasPhoto": true,
+      "category": "Vegan lab production",
+      "categorySlug": "vegan-lab-production",
+      "element": "O2",
+      "filters": [
+        "vegan"
+      ],
+      "modifiers": [
+        {
+          "name": "O2 (OXYGEN) Removals",
+          "choices": [
+            {
+              "name": "No Ketchup",
+              "price_aud": 0
+            },
+            {
+              "name": "No Lettuce",
+              "price_aud": 0
+            },
+            {
+              "name": "No Onion",
+              "price_aud": 0
+            },
+            {
+              "name": "No Pickles",
+              "price_aud": 0
+            },
+            {
+              "name": "No  Mustard",
+              "price_aud": 0
+            },
+            {
+              "name": "No aioli",
+              "price_aud": 0
+            },
+            {
+              "name": "no tomato",
+              "price_aud": 0
+            },
+            {
+              "name": "No lettuce",
+              "price_aud": 0
+            }
+          ]
+        },
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "slug": "potato-fries",
+      "order": 1,
+      "specimen": "13",
+      "title": "Potato Fries",
+      "titleExact": "Potato Fries",
+      "price": 10,
+      "priceFormatted": "A$10.00",
+      "description": "Salt or chilli salt.",
+      "squareUrl": "https://breakingbun.square.site/product/potato-fries/21",
+      "image": "/images/products/classified-reaction--potato-fries.webp",
+      "hasPhoto": true,
+      "category": "Classified reaction",
+      "categorySlug": "classified-reaction",
+      "element": "PF",
+      "filters": [
+        "sides"
+      ],
+      "modifiers": [
+        {
+          "name": "Salt or Chilli Salt Choice",
+          "choices": [
+            {
+              "name": "Chilli Salt",
+              "price_aud": 0
+            },
+            {
+              "name": "Salt",
+              "price_aud": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "slug": "sweet-potato-fries",
+      "order": 2,
+      "specimen": "14",
+      "title": "Sweet Potato Fries",
+      "titleExact": "Sweet Potato Fries",
+      "price": 14,
+      "priceFormatted": "A$14.00",
+      "description": "Salt or chilli salt.",
+      "squareUrl": "https://breakingbun.square.site/product/sweet-potato-fries/20",
+      "image": "/images/products/classified-reaction--sweet-potato-fries.webp",
+      "hasPhoto": true,
+      "category": "Classified reaction",
+      "categorySlug": "classified-reaction",
+      "element": "SP",
+      "filters": [
+        "sides"
+      ],
+      "modifiers": [
+        {
+          "name": "Salt or Chilli Salt Choice",
+          "choices": [
+            {
+              "name": "Chilli Salt",
+              "price_aud": 0
+            },
+            {
+              "name": "Salt",
+              "price_aud": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "slug": "loaded-reactor",
+      "order": 3,
+      "specimen": "15",
+      "title": "LOADED REACTOR",
+      "titleExact": "LOADED REACTOR",
+      "price": 16,
+      "priceFormatted": "A$16.00",
+      "description": "potato fries, shredded cheese, Gravy sauce, spring onion & sour cream",
+      "squareUrl": "https://breakingbun.square.site/product/loaded-reactor/29",
+      "image": "/images/products/classified-reaction--loaded-reactor.webp",
+      "hasPhoto": true,
+      "category": "Classified reaction",
+      "categorySlug": "classified-reaction",
+      "element": "RX",
+      "filters": [
+        "loaded-fries"
+      ],
+      "modifiers": [
+        {
+          "name": "Loaded reactor  Removals",
+          "choices": [
+            {
+              "name": "No Spring Onion",
+              "price_aud": 0
+            },
+            {
+              "name": "No Sour Cream",
+              "price_aud": 0
+            },
+            {
+              "name": "No cheese",
+              "price_aud": 0
+            },
+            {
+              "name": "No gravy",
+              "price_aud": 0
+            }
+          ]
+        },
+        {
+          "name": "Maple Bacon Add-on",
+          "choices": [
+            {
+              "name": "Add Maple Bacon",
+              "price_aud": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Salt or Chilli Salt Choice",
+          "choices": [
+            {
+              "name": "Chilli Salt",
+              "price_aud": 0
+            },
+            {
+              "name": "Salt",
+              "price_aud": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "slug": "loaded-uranium",
+      "order": 4,
+      "specimen": "16",
+      "title": "LOADED URANIUM",
+      "titleExact": "LOADED URANIUM",
+      "price": 21,
+      "priceFormatted": "A$21.00",
+      "description": "potato fries, smash patty, liquid cheese, Korean mayo & gochujang, spring mayo.",
+      "squareUrl": "https://breakingbun.square.site/product/loaded-uranium/32",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Classified reaction",
+      "categorySlug": "classified-reaction",
+      "element": "U",
+      "filters": [
+        "loaded-fries"
+      ],
+      "modifiers": [
+        {
+          "name": "LOADED URANIUM Removals",
+          "choices": [
+            {
+              "name": "No Korean mayo",
+              "price_aud": 0
+            },
+            {
+              "name": "No gochujang",
+              "price_aud": 0
+            },
+            {
+              "name": "No Spring Onion",
+              "price_aud": 0
+            },
+            {
+              "name": "No beef",
+              "price_aud": 0
+            },
+            {
+              "name": "No cheese",
+              "price_aud": 0
+            }
+          ]
+        },
+        {
+          "name": "Salt or Chilli Salt Choice",
+          "choices": [
+            {
+              "name": "Chilli Salt",
+              "price_aud": 0
+            },
+            {
+              "name": "Salt",
+              "price_aud": 0
+            }
+          ]
+        },
+        {
+          "name": "Add Kimchi",
+          "choices": [
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "slug": "loaded-vx",
+      "order": 5,
+      "specimen": "17",
+      "title": "LOADED VX",
+      "titleExact": "LOADED VX",
+      "price": 21,
+      "priceFormatted": "A$21.00",
+      "description": "Potato fries, maple bacon, liquid cheese, chipotle BBQ & mayo, spring onion.",
+      "squareUrl": "https://breakingbun.square.site/product/loaded-vx/37",
+      "image": "/images/products/classified-reaction--loaded-vx.webp",
+      "hasPhoto": true,
+      "category": "Classified reaction",
+      "categorySlug": "classified-reaction",
+      "element": "VX",
+      "filters": [
+        "loaded-fries"
+      ],
+      "modifiers": [
+        {
+          "name": "Loaded VX Removals",
+          "choices": [
+            {
+              "name": "No BBQ",
+              "price_aud": 0
+            },
+            {
+              "name": "No Chipotle",
+              "price_aud": 0
+            },
+            {
+              "name": "No Mayo",
+              "price_aud": 0
+            },
+            {
+              "name": "No Spring Onion",
+              "price_aud": 0
+            },
+            {
+              "name": "No liquid cheese",
+              "price_aud": 0
+            },
+            {
+              "name": "No bacon",
+              "price_aud": 0
+            }
+          ]
+        },
+        {
+          "name": "Salt or Chilli Salt Choice",
+          "choices": [
+            {
+              "name": "Chilli Salt",
+              "price_aud": 0
+            },
+            {
+              "name": "Salt",
+              "price_aud": 0
+            }
+          ]
+        },
+        {
+          "name": "Add jalapeños",
+          "choices": [
+            {
+              "name": "Add jalapeños",
+              "price_aud": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "slug": "chilli-reactor",
+      "order": 6,
+      "specimen": "18",
+      "title": "CHILLI REACTOR",
+      "titleExact": "CHILLI REACTOR",
+      "price": 20,
+      "priceFormatted": "A$20.00",
+      "description": "chilli beef, shredded cheese, jalapeño , sour cream, spring onion.",
+      "squareUrl": "https://breakingbun.square.site/product/chilli-reactor/39",
+      "image": "/images/products/classified-reaction--chilli-reactor.webp",
+      "hasPhoto": true,
+      "category": "Classified reaction",
+      "categorySlug": "classified-reaction",
+      "element": "CR",
+      "filters": [
+        "loaded-fries"
+      ],
+      "modifiers": [
+        {
+          "name": "Chilli reactor Removals",
+          "choices": [
+            {
+              "name": "No Cheese",
+              "price_aud": 0
+            },
+            {
+              "name": "No Jalapeno",
+              "price_aud": 0
+            },
+            {
+              "name": "No Sour Cream",
+              "price_aud": 0
+            },
+            {
+              "name": "No Spring Onion",
+              "price_aud": 0
+            },
+            {
+              "name": "No beef",
+              "price_aud": 0
+            }
+          ]
+        },
+        {
+          "name": "Salt or Chilli Salt Choice",
+          "choices": [
+            {
+              "name": "Chilli Salt",
+              "price_aud": 0
+            },
+            {
+              "name": "Salt",
+              "price_aud": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "slug": "lab-wings",
+      "order": 7,
+      "specimen": "19",
+      "title": "LAB Wings",
+      "titleExact": "LAB Wings",
+      "price": 20,
+      "priceFormatted": "A$20.00",
+      "description": "Half KG chicken wings with our Korean gochujang sauce, spring onion & sesame seed.",
+      "squareUrl": "https://breakingbun.square.site/product/lab-wings/41",
+      "image": "/images/products/classified-reaction--lab-wings.webp",
+      "hasPhoto": true,
+      "category": "Classified reaction",
+      "categorySlug": "classified-reaction",
+      "element": "LW",
+      "filters": [
+        "sides"
+      ],
+      "modifiers": [
+        {
+          "name": "LAB Wings Removals",
+          "choices": [
+            {
+              "name": "No Sesame Seeds",
+              "price_aud": 0
+            },
+            {
+              "name": "No Spring Onions",
+              "price_aud": 0
+            },
+            {
+              "name": "No sauce",
+              "price_aud": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "slug": "atomic-rings",
+      "order": 8,
+      "specimen": "20",
+      "title": "ATOMIC RINGS",
+      "titleExact": "ATOMIC RINGS",
+      "price": 13,
+      "priceFormatted": "A$13.00",
+      "description": "Crispy onion rings",
+      "squareUrl": "https://breakingbun.square.site/product/atomic-rings/43",
+      "image": "/images/products/classified-reaction--atomic-rings.webp",
+      "hasPhoto": true,
+      "category": "Classified reaction",
+      "categorySlug": "classified-reaction",
+      "element": "AR",
+      "filters": [
+        "sides"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "16",
+      "slug": "chipotle-bbq",
+      "order": 1,
+      "specimen": "21",
+      "title": "Chipotle BBQ",
+      "titleExact": "Chipotle BBQ",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/chipotle-bbq/16",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Catalysts",
+      "categorySlug": "catalysts",
+      "element": "CB",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "22",
+      "slug": "korean-mayo",
+      "order": 2,
+      "specimen": "22",
+      "title": "Korean mayo",
+      "titleExact": "Koarean mayo",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/koarean-mayo/22",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Catalysts",
+      "categorySlug": "catalysts",
+      "element": "KM",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "23",
+      "slug": "ketchup",
+      "order": 3,
+      "specimen": "23",
+      "title": "Ketchup",
+      "titleExact": "Ketchup",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/ketchup/23",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Catalysts",
+      "categorySlug": "catalysts",
+      "element": "KET",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "30",
+      "slug": "gochujang",
+      "order": 4,
+      "specimen": "24",
+      "title": "Gochujang",
+      "titleExact": "Gochujang",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/gochujang/30",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Catalysts",
+      "categorySlug": "catalysts",
+      "element": "GOC",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "40",
+      "slug": "aioli",
+      "order": 5,
+      "specimen": "25",
+      "title": "Aioli",
+      "titleExact": "Aioli",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/aioli/40",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Catalysts",
+      "categorySlug": "catalysts",
+      "element": "AIO",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "44",
+      "slug": "ranch",
+      "order": 6,
+      "specimen": "26",
+      "title": "Ranch",
+      "titleExact": "Ranch",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/ranch/44",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Catalysts",
+      "categorySlug": "catalysts",
+      "element": "RAN",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "45",
+      "slug": "b-and-b-sauce",
+      "order": 7,
+      "specimen": "27",
+      "title": "B&B sauce",
+      "titleExact": "B&B sauce",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/b-b-sauce/45",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Catalysts",
+      "categorySlug": "catalysts",
+      "element": "BBS",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "46",
+      "slug": "chipotle-mayo",
+      "order": 8,
+      "specimen": "28",
+      "title": "Chipotle Mayo",
+      "titleExact": "Chipotle Mayo",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/chipotle-mayo/46",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Catalysts",
+      "categorySlug": "catalysts",
+      "element": "CM",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "50",
+      "slug": "vegan-aioli",
+      "order": 9,
+      "specimen": "29",
+      "title": "vegan aioli",
+      "titleExact": "vegan aioli",
+      "price": 2.5,
+      "priceFormatted": "A$2.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/vegan-aioli/50",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Catalysts",
+      "categorySlug": "catalysts",
+      "element": "VA",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "19",
+      "slug": "kids-chicken-nuggets-and-fries",
+      "order": 1,
+      "specimen": "30",
+      "title": "Kid's Chicken Nuggets & Fries",
+      "titleExact": "Kid's Chicken Nuggets & Fries",
+      "price": 12.5,
+      "priceFormatted": "A$12.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/kid-s-chicken-nuggets-fries/19",
+      "image": "/images/products/mini-formula--kids-chicken-nuggets-and-fries.webp",
+      "hasPhoto": true,
+      "category": "Mini formula",
+      "categorySlug": "mini-formula",
+      "element": "KSC",
+      "filters": [
+        "kids"
+      ],
+      "modifiers": [
+        {
+          "name": "nuggets",
+          "choices": [
+            {
+              "name": "nuggets",
+              "price_aud": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "slug": "kids-beef-formula",
+      "order": 2,
+      "specimen": "31",
+      "title": "Kid's beef formula",
+      "titleExact": "Kid's beef formula",
+      "price": 12.5,
+      "priceFormatted": "A$12.50",
+      "description": "Beef patty, cheddar, ketchup and chips",
+      "squareUrl": "https://breakingbun.square.site/product/kid-s-beef-formula/36",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Mini formula",
+      "categorySlug": "mini-formula",
+      "element": "KSB",
+      "filters": [
+        "kids"
+      ],
+      "modifiers": [
+        {
+          "name": "Kid's Burger Removals",
+          "choices": [
+            {
+              "name": "No Ketchup",
+              "price_aud": 0
+            },
+            {
+              "name": "No cheese",
+              "price_aud": 0
+            },
+            {
+              "name": "No beef",
+              "price_aud": 0
+            },
+            {
+              "name": "No chicken",
+              "price_aud": 0
+            }
+          ]
+        },
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "slug": "kids-chicken-formula",
+      "order": 3,
+      "specimen": "32",
+      "title": "Kid's chicken formula",
+      "titleExact": "Kid's chicken formula",
+      "price": 12.5,
+      "priceFormatted": "A$12.50",
+      "description": "Crispy fried chicken thigh, ketchup and chips.",
+      "squareUrl": "https://breakingbun.square.site/product/kid-s-chicken-formula/38",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Mini formula",
+      "categorySlug": "mini-formula",
+      "element": "KSC",
+      "filters": [
+        "kids"
+      ],
+      "modifiers": [
+        {
+          "name": "Kid's Burger Removals",
+          "choices": [
+            {
+              "name": "No Ketchup",
+              "price_aud": 0
+            },
+            {
+              "name": "No cheese",
+              "price_aud": 0
+            },
+            {
+              "name": "No beef",
+              "price_aud": 0
+            },
+            {
+              "name": "No chicken",
+              "price_aud": 0
+            }
+          ]
+        },
+        {
+          "name": "Level up",
+          "choices": [
+            {
+              "name": "Add Avocado",
+              "price_aud": 3
+            },
+            {
+              "name": "Add Bacon",
+              "price_aud": 5
+            },
+            {
+              "name": "Add Cheese",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Beetroot relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Crispy Fried Chicken",
+              "price_aud": 7.5
+            },
+            {
+              "name": "Add Egg",
+              "price_aud": 3
+            },
+            {
+              "name": "Add GF Bun",
+              "price_aud": 3.5
+            },
+            {
+              "name": "Add kimchi",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Jalapeno",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Lettuce",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Lettuce Bun",
+              "price_aud": 2.5
+            },
+            {
+              "name": "Add Onion",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Patty & Cheese",
+              "price_aud": 6.5
+            },
+            {
+              "name": "Add Pickles",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Slaw",
+              "price_aud": 2
+            },
+            {
+              "name": "Add Tomato",
+              "price_aud": 1
+            },
+            {
+              "name": "Add Beetroot",
+              "price_aud": 2
+            },
+            {
+              "name": "Add pineapple relish",
+              "price_aud": 2
+            },
+            {
+              "name": "Add caramelised onion",
+              "price_aud": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "slug": "coke",
+      "order": 1,
+      "specimen": "33",
+      "title": "Coke",
+      "titleExact": "Coke",
+      "price": 3.5,
+      "priceFormatted": "A$3.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/coke/2",
+      "image": "/images/products/neutralisers--coke.webp",
+      "hasPhoto": true,
+      "category": "Neutralisers",
+      "categorySlug": "neutralisers",
+      "element": "COK",
+      "filters": [
+        "drinks"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "1",
+      "slug": "coke-zero",
+      "order": 2,
+      "specimen": "34",
+      "title": "Coke Zero",
+      "titleExact": "Coke Zero",
+      "price": 3.5,
+      "priceFormatted": "A$3.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/coke-zero/1",
+      "image": "/images/products/neutralisers--coke-zero.webp",
+      "hasPhoto": true,
+      "category": "Neutralisers",
+      "categorySlug": "neutralisers",
+      "element": "CZ",
+      "filters": [
+        "drinks"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "3",
+      "slug": "fanta",
+      "order": 3,
+      "specimen": "35",
+      "title": "Fanta",
+      "titleExact": "Fanta",
+      "price": 3.5,
+      "priceFormatted": "A$3.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/fanta/3",
+      "image": "/images/products/neutralisers--fanta.webp",
+      "hasPhoto": true,
+      "category": "Neutralisers",
+      "categorySlug": "neutralisers",
+      "element": "FAN",
+      "filters": [
+        "drinks"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "6",
+      "slug": "sprite",
+      "order": 4,
+      "specimen": "36",
+      "title": "Sprite",
+      "titleExact": "Sprite",
+      "price": 3.5,
+      "priceFormatted": "A$3.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/sprite/6",
+      "image": "/images/products/neutralisers--sprite.webp",
+      "hasPhoto": true,
+      "category": "Neutralisers",
+      "categorySlug": "neutralisers",
+      "element": "SPR",
+      "filters": [
+        "drinks"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "4",
+      "slug": "pepsi",
+      "order": 5,
+      "specimen": "37",
+      "title": "Pepsi",
+      "titleExact": "Pepsi",
+      "price": 3.5,
+      "priceFormatted": "A$3.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/pepsi/4",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Neutralisers",
+      "categorySlug": "neutralisers",
+      "element": "PEP",
+      "filters": [
+        "drinks"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "5",
+      "slug": "pepsi-max",
+      "order": 6,
+      "specimen": "38",
+      "title": "Pepsi Max",
+      "titleExact": "Pepsi Max",
+      "price": 3.5,
+      "priceFormatted": "A$3.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/pepsi-max/5",
+      "image": null,
+      "hasPhoto": false,
+      "category": "Neutralisers",
+      "categorySlug": "neutralisers",
+      "element": "PM",
+      "filters": [
+        "drinks"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "7",
+      "slug": "peach-iced-tea",
+      "order": 7,
+      "specimen": "39",
+      "title": "Peach Iced Tea",
+      "titleExact": "Peach Iced Tea",
+      "price": 4.5,
+      "priceFormatted": "A$4.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/peach-iced-tea/7",
+      "image": "/images/products/neutralisers--peach-iced-tea.webp",
+      "hasPhoto": true,
+      "category": "Neutralisers",
+      "categorySlug": "neutralisers",
+      "element": "PIT",
+      "filters": [
+        "drinks"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "9",
+      "slug": "lemon-iced-tea",
+      "order": 8,
+      "specimen": "40",
+      "title": "Lemon Iced Tea",
+      "titleExact": "Lemon Iced Tea",
+      "price": 4.5,
+      "priceFormatted": "A$4.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/lemon-iced-tea/9",
+      "image": "/images/products/neutralisers--lemon-iced-tea.webp",
+      "hasPhoto": true,
+      "category": "Neutralisers",
+      "categorySlug": "neutralisers",
+      "element": "LIT",
+      "filters": [
+        "drinks"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "13",
+      "slug": "boylan",
+      "order": 9,
+      "specimen": "41",
+      "title": "Boylan",
+      "titleExact": "Boylan",
+      "price": 6.5,
+      "priceFormatted": "A$6.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/boylan/13",
+      "image": "/images/products/neutralisers--boylan.webp",
+      "hasPhoto": true,
+      "category": "Neutralisers",
+      "categorySlug": "neutralisers",
+      "element": "BOY",
+      "filters": [
+        "drinks"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "11",
+      "slug": "bundaberg",
+      "order": 10,
+      "specimen": "42",
+      "title": "Bundaberg",
+      "titleExact": "Bundaberg",
+      "price": 5,
+      "priceFormatted": "A$5.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/bundaberg/11",
+      "image": "/images/products/neutralisers--bundaberg.webp",
+      "hasPhoto": true,
+      "category": "Neutralisers",
+      "categorySlug": "neutralisers",
+      "element": "BUN",
+      "filters": [
+        "drinks"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "12",
+      "slug": "water",
+      "order": 11,
+      "specimen": "43",
+      "title": "Water",
+      "titleExact": "Water",
+      "price": 3.5,
+      "priceFormatted": "A$3.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/water/12",
+      "image": "/images/products/neutralisers--water.webp",
+      "hasPhoto": true,
+      "category": "Neutralisers",
+      "categorySlug": "neutralisers",
+      "element": "WAT",
+      "filters": [
+        "drinks"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "14",
+      "slug": "sparkling-water",
+      "order": 12,
+      "specimen": "44",
+      "title": "Sparkling Water",
+      "titleExact": "Sparkling Water",
+      "price": 5,
+      "priceFormatted": "A$5.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/sparkling-water/14",
+      "image": "/images/products/neutralisers--sparkling-water.webp",
+      "hasPhoto": true,
+      "category": "Neutralisers",
+      "categorySlug": "neutralisers",
+      "element": "SW",
+      "filters": [
+        "drinks"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "15",
+      "slug": "shake",
+      "order": 13,
+      "specimen": "45",
+      "title": "Shake",
+      "titleExact": "Shake",
+      "price": 7,
+      "priceFormatted": "A$7.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/shake/15",
+      "image": "/images/products/neutralisers--shake.webp",
+      "hasPhoto": true,
+      "category": "Neutralisers",
+      "categorySlug": "neutralisers",
+      "element": "SHA",
+      "filters": [
+        "drinks"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "60",
+      "slug": "patty-and-cheese",
+      "order": 1,
+      "specimen": "46",
+      "title": "Patty & cheese",
+      "titleExact": "Patty & cheese",
+      "price": 6.5,
+      "priceFormatted": "A$6.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/patty-cheese/60",
+      "image": "/images/products/level-up--patty-and-cheese.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "PC",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "61",
+      "slug": "crispy-fried-chicken",
+      "order": 2,
+      "specimen": "47",
+      "title": "Crispy fried chicken",
+      "titleExact": "Crispy fried chicken",
+      "price": 7.5,
+      "priceFormatted": "A$7.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/crispy-fried-chicken/61",
+      "image": "/images/products/level-up--crispy-fried-chicken.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "CFC",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "63",
+      "slug": "avocado",
+      "order": 3,
+      "specimen": "48",
+      "title": "Avocado",
+      "titleExact": "Avocado",
+      "price": 3,
+      "priceFormatted": "A$3.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/avocado/63",
+      "image": "/images/products/level-up--avocado.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "AVO",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "64",
+      "slug": "egg",
+      "order": 4,
+      "specimen": "49",
+      "title": "Egg",
+      "titleExact": "Egg",
+      "price": 3,
+      "priceFormatted": "A$3.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/egg/64",
+      "image": "/images/products/level-up--egg.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "EGG",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "72",
+      "slug": "jalapeno",
+      "order": 5,
+      "specimen": "50",
+      "title": "jalapeno",
+      "titleExact": "jalapeno",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/jalapeno/72",
+      "image": "/images/products/level-up--jalapeno.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "JAL",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "74",
+      "slug": "onion",
+      "order": 6,
+      "specimen": "51",
+      "title": "Onion",
+      "titleExact": "Onion",
+      "price": 1,
+      "priceFormatted": "A$1.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/onion/74",
+      "image": "/images/products/level-up--onion.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "ONI",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "67",
+      "slug": "lettuce-bun",
+      "order": 7,
+      "specimen": "52",
+      "title": "lettuce bun",
+      "titleExact": "lettuce bun",
+      "price": 2.5,
+      "priceFormatted": "A$2.50",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/lettuce-bun/67",
+      "image": "/images/products/level-up--lettuce-bun.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "LB",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "WQNEKWVL7AKNTBYOW63XPDW2",
+      "slug": "beetroot-relish",
+      "order": 8,
+      "specimen": "53",
+      "title": "beetroot relish",
+      "titleExact": "beetroot relish",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/beetroot-relish/WQNEKWVL7AKNTBYOW63XPDW2",
+      "image": "/images/products/level-up--beetroot-relish.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "BR",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "66",
+      "slug": "beetroot",
+      "order": 9,
+      "specimen": "54",
+      "title": "beetroot",
+      "titleExact": "beetroot",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/beetroot/66",
+      "image": "/images/products/level-up--beetroot.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "BEE",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "71",
+      "slug": "bacon",
+      "order": 10,
+      "specimen": "55",
+      "title": "Bacon",
+      "titleExact": "Bacon",
+      "price": 4,
+      "priceFormatted": "A$4.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/bacon/71",
+      "image": "/images/products/level-up--bacon.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "BAC",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "70",
+      "slug": "cheese",
+      "order": 11,
+      "specimen": "56",
+      "title": "cheese",
+      "titleExact": "cheese",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/cheese/70",
+      "image": "/images/products/level-up--cheese.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "CHE",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "6U5YSS2ETYL2EKO3QZ4TQS27",
+      "slug": "kimchi",
+      "order": 12,
+      "specimen": "57",
+      "title": "kimchi",
+      "titleExact": "kimchi",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/kimchi/6U5YSS2ETYL2EKO3QZ4TQS27",
+      "image": "/images/products/level-up--kimchi.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "KIM",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "SWWFE7NJC5JVMVE4Z2IKJK4H",
+      "slug": "lettuce",
+      "order": 13,
+      "specimen": "58",
+      "title": "lettuce",
+      "titleExact": "lettuce",
+      "price": 1,
+      "priceFormatted": "A$1.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/lettuce/SWWFE7NJC5JVMVE4Z2IKJK4H",
+      "image": "/images/products/level-up--lettuce.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "LET",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "3GMBAMPOQI54T2NSHXJ2REBV",
+      "slug": "caramelised-onion",
+      "order": 14,
+      "specimen": "59",
+      "title": "Caramelised onion",
+      "titleExact": "Caramelised onion",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/caramelised-onion/3GMBAMPOQI54T2NSHXJ2REBV",
+      "image": "/images/products/level-up--caramelised-onion.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "CO",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    },
+    {
+      "id": "XVC2ZMM5LMAN7T5RQ2MXTYER",
+      "slug": "pineapple-relish",
+      "order": 15,
+      "specimen": "60",
+      "title": "pineapple relish",
+      "titleExact": "pineapple relish",
+      "price": 2,
+      "priceFormatted": "A$2.00",
+      "description": "",
+      "squareUrl": "https://breakingbun.square.site/product/pineapple-relish/XVC2ZMM5LMAN7T5RQ2MXTYER",
+      "image": "/images/products/level-up--pineapple-relish.webp",
+      "hasPhoto": true,
+      "category": "Level up",
+      "categorySlug": "level-up",
+      "element": "PR",
+      "filters": [
+        "extras"
+      ],
+      "modifiers": []
+    }
+  ]
+}

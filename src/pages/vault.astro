@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import VipForm from '../components/VipForm.astro';
+import { menuCategories } from '../data/menu';
+import { site } from '../data/site';
+
+const classified = menuCategories.find((category) => category.slug === 'classified-reaction');
+---
+
+<Base
+  title="Classified Vault | Breaking Bun"
+  description="Unlock the Breaking Bun Classified Vault for VIP drop alerts. Preview uses the public classified reaction list, with no invented secret dishes."
+  path="/vault"
+  crumbs={[
+    { name: 'Home', url: site.url },
+    { name: 'Vault', url: `${site.url}/vault` },
+  ]}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">VIP access</p>
+      <h1>Classified Vault</h1>
+      <p>Limited-run drops are announced to the VIP list first. This vault does not invent unpublished dishes.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap grid-2">
+      <form class="form-card" data-vault-form>
+        <h2 style="font-size:1.4rem;">Enter the lab code</h2>
+        <p class="note">Hint: the classic smash formula code on the public menu.</p>
+        <label>Passcode <input name="code" autocomplete="off" /></label>
+        <div class="cluster">
+          <button class="btn btn-navy" type="submit">Unlock vault</button>
+          <button class="btn btn-gold" type="button" data-vault-demo>Preview Vault (Demo)</button>
+        </div>
+        <p class="success" data-vault-status></p>
+      </form>
+      <div class="panel" data-vault-panel hidden>
+        <h2 style="font-size:1.4rem;">Public classified reactions</h2>
+        <p>These are real menu items already on the public lab menu. Join VIP for the next limited drop alert.</p>
+        <ul>
+          {classified?.items.map((item) => <li>{item.title} · {item.priceFormatted}</li>)}
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="section vip-band">
+    <div class="wrap">
+      <VipForm />
+    </div>
+  </section>
+</Base>

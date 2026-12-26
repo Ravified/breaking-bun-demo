@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import HoursTable from '../components/HoursTable.astro';
+import LabStatus from '../components/LabStatus.astro';
+import Faq from '../components/Faq.astro';
+import { site } from '../data/site';
+---
+
+<Base
+  title="Find the lab | Breaking Bun Kelmscott"
+  description="Visit Breaking Bun at 2853 Albany Hwy, Kelmscott WA 6111. Pickup hours, map, phone 0423 347 459, and directions from Armadale, Gosnells and the Perth Hills."
+  path="/visit"
+  includeFaq={true}
+  crumbs={[
+    { name: 'Home', url: site.url },
+    { name: 'Find the lab', url: `${site.url}/visit` },
+  ]}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">2853 Albany Hwy</p>
+      <h1>Find the lab</h1>
+      <p>Kelmscott WA 6111. Pickup ordering through Square. Call {site.phoneDisplay}.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap grid-2">
+      <div>
+        <LabStatus />
+        <div class="panel" style="margin-top:16px;">
+          <h2 style="font-size:1.4rem;">Address and contact</h2>
+          <p>{site.address.full}</p>
+          <p>
+            <a href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a><br />
+            <a href={`mailto:${site.email}`}>{site.email}</a>
+          </p>
+          <div class="cluster">
+            <a class="btn btn-navy" href={site.maps.google}>Google Maps directions</a>
+            <a class="btn btn-outline" href={site.maps.apple}>Apple Maps directions</a>
+            <a class="btn btn-primary" href={site.square}>Order on Square</a>
+          </div>
+        </div>
+        <p class="note">{site.hoursNote} Prep time is about 15 minutes. Delivery is switched off.</p>
+        <p>
+          Pickup is from Kelmscott. Guests coming from Armadale, Gosnells, Roleystone and the Perth Hills can order ahead
+          and collect at the lab.
+        </p>
+        <div class="cluster">
+          <a class="btn btn-outline" href="/local/kelmscott">Kelmscott guide</a>
+          <a class="btn btn-outline" href="/local/armadale">Armadale guide</a>
+          <a class="btn btn-outline" href="/local/gosnells">Gosnells guide</a>
+          <a class="btn btn-outline" href="/local/roleystone">Roleystone guide</a>
+          <a class="btn btn-outline" href="/local/perth-hills">Perth Hills guide</a>
+        </div>
+      </div>
+      <div>
+        <HoursTable />
+        <iframe
+          class="map-frame"
+          title="Map of Breaking Bun at 2853 Albany Hwy, Kelmscott"
+          src={site.maps.embed}
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <h2>Local FAQ</h2>
+      <Faq />
+    </div>
+  </section>
+</Base>

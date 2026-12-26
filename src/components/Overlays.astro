@@ -1,0 +1,33 @@
+---
+---
+
+<div class="drawer-backdrop" data-tray-backdrop></div>
+<aside class="drawer" data-tray-drawer aria-hidden="true" aria-label="Lab Tray">
+  <header>
+    <strong>Lab Tray</strong>
+    <p class="note">Build a group order, share the tray, split the bill, then check out or jump to Square Online.</p>
+  </header>
+  <div class="drawer-body" data-tray-body>
+    <p class="note">Your tray is empty. Add formulas from the lab menu.</p>
+  </div>
+  <div data-tray-extras></div>
+  <footer>
+    <div class="price" data-tray-total>A$0.00</div>
+    <button class="btn btn-navy" type="button" data-copy-tray>Copy order for WhatsApp / SMS</button>
+    <a class="btn btn-outline" href="https://breakingbun.square.site/">Order on Square Online</a>
+    <button class="btn btn-outline" type="button" data-close-tray>Close tray</button>
+  </footer>
+</aside>
+
+<div class="modal-backdrop" data-item-backdrop></div>
+<div class="modal" data-item-modal aria-hidden="true" role="dialog" aria-labelledby="item-modal-title">
+  <header>
+    <strong id="item-modal-title" data-modal-title>Formula</strong>
+  </header>
+  <div class="modal-body" data-modal-body></div>
+  <footer>
+    <button class="btn btn-navy" type="button" data-modal-add>Add to Group Order Tray</button>
+    <a class="btn btn-primary" data-modal-square href="https://breakingbun.square.site/">Order This Item on Square</a>
+    <button class="btn btn-outline" type="button" data-close-item>Close</button>
+  </footer>
+</div>

@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+---
+
+<Base
+  title="Owner pitch hub | Breaking Bun"
+  description="Breaking Bun owner hub: QR kit, Square and Stripe readiness, Cloudflare Pages hosting notes, and setup checklist."
+  path="/owner-hub"
+  crumbs={[
+    { name: 'Home', url: site.url },
+    { name: 'Owner hub', url: `${site.url}/owner-hub` },
+  ]}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">Pitch kit</p>
+      <h1>Owner hub</h1>
+      <p>Everything needed to review the site, print table cards, and switch on live payments.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap grid-2">
+      <div class="panel">
+        <h2 style="font-size:1.4rem;">Payment readiness</h2>
+        <p data-owner-pay-status>Checking Square and Stripe configuration.</p>
+        <ul>
+          <li>Square Checkout: `SQUARE_ACCESS_TOKEN`, `SQUARE_LOCATION_ID`, `SQUARE_ENVIRONMENT`</li>
+          <li>Square webhook: `/api/webhooks/square`</li>
+          <li>Stripe Checkout: `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, AUD</li>
+          <li>Stripe webhook: `/api/webhooks/stripe`</li>
+        </ul>
+        <p class="note">Until those keys are set on breaking-bun.pages.dev, checkout stays in labelled demo mode.</p>
+        <p class="note">Copy `.env.example` into the Cloudflare Pages environment. Square webhooks post to `/api/webhooks/square`. Stripe webhooks post to `/api/webhooks/stripe`.</p>
+      </div>
+      <div class="panel">
+        <h2 style="font-size:1.4rem;">Hosting upgrade</h2>
+        <p>This site is a static Cloudflare Pages build with optional Functions. Hosting can sit at $0 per month on the Pages free tier, while the current public domain is still a GoDaddy launching-soon page and the live menu is on Square Online.</p>
+        <div class="cluster">
+          <a class="btn btn-navy" href="/qr-kit">Open QR kit</a>
+          <a class="btn btn-outline" href="/checkout">Open checkout</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
