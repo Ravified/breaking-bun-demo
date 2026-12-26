@@ -4,6 +4,7 @@ import PeriodicTile from '../../components/PeriodicTile.astro';
 import { menuItems, productMetaDescription } from '../../data/menu';
 import { site } from '../../data/site';
 import { menuItemNode } from '../../lib/schema';
+import { productSrcset, productVariant } from '../../lib/images';
 
 export function getStaticPaths() {
   return menuItems.map((item) => ({
@@ -43,7 +44,17 @@ const description = productMetaDescription(item);
       <div class="media" style="border-radius:20px;">
         {
           item.hasPhoto && item.image ? (
-            <img src={item.image} alt={item.title} width="900" height="900" loading="eager" decoding="async" />
+            <img
+              src={productVariant(item.image, 780)}
+              srcset={productSrcset(item.image)}
+              sizes="(max-width: 759px) 92vw, 480px"
+              alt={item.title}
+              width="900"
+              height="900"
+              loading="eager"
+              fetchpriority="high"
+              decoding="async"
+            />
           ) : (
             <PeriodicTile
               element={item.element}

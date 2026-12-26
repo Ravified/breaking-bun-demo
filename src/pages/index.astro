@@ -8,6 +8,7 @@ import HoursTable from '../components/HoursTable.astro';
 import VipForm from '../components/VipForm.astro';
 import { bentoLayout, featuredSlugs, getItem } from '../data/menu';
 import { site } from '../data/site';
+import { productSrcset, productVariant } from '../lib/images';
 
 const featured = featuredSlugs.map((slug) => getItem(slug)).filter(Boolean);
 const description =
@@ -20,8 +21,9 @@ const description =
   path="/"
   includeFaq={true}
   includeFullMenu={true}
-  preloadImage="/images/products/beef-lab-production--b01-orginal-640.webp"
-  preloadSrcset="/images/products/beef-lab-production--b01-orginal-640.webp 640w, /images/products/beef-lab-production--b01-orginal-780.webp 780w, /images/products/beef-lab-production--b01-orginal.webp 1000w"
+  includeModifiers={false}
+  preloadImage="/images/products/beef-lab-production--b01-orginal-780.webp"
+  preloadSrcset="/images/products/beef-lab-production--b01-orginal-480.webp 480w, /images/products/beef-lab-production--b01-orginal-780.webp 780w, /images/products/beef-lab-production--b01-orginal.webp 1000w"
   preloadSizes="(max-width: 759px) 92vw, 48vw"
 >
   <section class="hero hero-food">
@@ -43,8 +45,8 @@ const description =
       <div class="hero-showcase">
         <figure class="hero-plate">
           <img
-            src="/images/products/beef-lab-production--b01-orginal.webp"
-            srcset="/images/products/beef-lab-production--b01-orginal-640.webp 640w, /images/products/beef-lab-production--b01-orginal-780.webp 780w, /images/products/beef-lab-production--b01-orginal.webp 1000w"
+            src="/images/products/beef-lab-production--b01-orginal-780.webp"
+            srcset="/images/products/beef-lab-production--b01-orginal-480.webp 480w, /images/products/beef-lab-production--b01-orginal-780.webp 780w, /images/products/beef-lab-production--b01-orginal.webp 1000w"
             sizes="(max-width: 759px) 92vw, 48vw"
             alt="B01 Original smash burger with cheddar, pickles, onion and sauces"
             width="1000"
@@ -57,7 +59,7 @@ const description =
         </figure>
         <a class="hero-float hero-float-chix" href="/menu/ti-titanium-chix">
           <picture>
-            <source media="(min-width: 760px)" srcset="/images/products/chicken-lab-production--ti-titanium-chix.webp" />
+            <source media="(min-width: 760px)" srcset="/images/products/chicken-lab-production--ti-titanium-chix-480.webp" />
             <img
               src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
               alt="TI TITANIUM crispy chicken burger"
@@ -70,7 +72,7 @@ const description =
         </a>
         <a class="hero-float hero-float-fries" href="/menu/chilli-reactor">
           <picture>
-            <source media="(min-width: 760px)" srcset="/images/products/classified-reaction--chilli-reactor.webp" />
+            <source media="(min-width: 760px)" srcset="/images/products/classified-reaction--chilli-reactor-480.webp" />
             <img
               src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
               alt="CHILLI REACTOR loaded fries"
@@ -112,7 +114,9 @@ const description =
               <a href={`/menu/${item.slug}`} class="bento-media" aria-label={`View ${item.title} formula`}>
                 {item.hasPhoto && item.image && (
                   <img
-                    src={item.image}
+                    src={productVariant(item.image, 480)}
+                    srcset={productSrcset(item.image)}
+                    sizes={bentoLayout[item.slug] === 'hero' ? '(max-width: 759px) 92vw, 46vw' : '(max-width: 759px) 46vw, 24vw'}
                     alt=""
                     width={item.slug === 'shake' ? 1400 : 1200}
                     height={item.slug === 'shake' ? 788 : 960}
@@ -140,7 +144,7 @@ const description =
     </div>
   </section>
 
-  <section class="section story-band magazine-band">
+  <section class="section story-band magazine-band below-fold">
     <div class="wrap magazine-grid">
       <div class="magazine-score">
         <p class="kicker">Google reputation</p>
@@ -167,7 +171,7 @@ const description =
     </div>
   </section>
 
-  <section class="section">
+  <section class="section below-fold">
     <div class="wrap grid-2">
       <div>
         <p class="kicker" style="color:var(--red);">Find the lab</p>
@@ -187,7 +191,7 @@ const description =
     </div>
   </section>
 
-  <section class="section" style="padding-top:0;">
+  <section class="section below-fold" style="padding-top:0;">
     <div class="wrap">
       <div class="section-head">
         <div>
@@ -199,7 +203,7 @@ const description =
     </div>
   </section>
 
-  <section class="section vip-band">
+  <section class="section vip-band below-fold">
     <div class="wrap grid-2">
       <div>
         <p class="kicker">Social</p>

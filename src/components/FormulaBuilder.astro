@@ -1,5 +1,6 @@
 ---
 import { getItem } from '../data/menu';
+import { productVariant } from '../lib/images';
 
 const bases = ['b01-original', 'b01-prime', 'c-12-carbon', 'ti-titanium-chix', 'o2-oxygen']
   .map((slug) => getItem(slug))
@@ -52,7 +53,7 @@ const scores: Record<string, { flavour: number; heat: number; crunch: number }> 
             aria-pressed={index === 0 ? 'true' : 'false'}
           >
             {item.hasPhoto && item.image && (
-              <img src={item.image} alt="" width="160" height="160" loading="lazy" decoding="async" />
+              <img src={productVariant(item.image, 160)} alt="" width="160" height="160" loading="lazy" decoding="async" />
             )}
             <span>
               <strong>{item.title}</strong>
@@ -79,7 +80,7 @@ const scores: Record<string, { flavour: number; heat: number; crunch: number }> 
             aria-pressed={index === 0 ? 'true' : 'false'}
           >
             {item.hasPhoto && item.image && (
-              <img src={item.image} alt="" width="160" height="160" loading="lazy" decoding="async" />
+              <img src={productVariant(item.image, 160)} alt="" width="160" height="160" loading="lazy" decoding="async" />
             )}
             <span>
               <strong>{item.title}</strong>
@@ -106,7 +107,7 @@ const scores: Record<string, { flavour: number; heat: number; crunch: number }> 
             aria-pressed={index === 0 ? 'true' : 'false'}
           >
             {item.hasPhoto && item.image && (
-              <img src={item.image} alt="" width="160" height="160" loading="lazy" decoding="async" />
+              <img src={productVariant(item.image, 160)} alt="" width="160" height="160" loading="lazy" decoding="async" />
             )}
             <span>
               <strong>{item.title}</strong>
@@ -121,21 +122,21 @@ const scores: Record<string, { flavour: number; heat: number; crunch: number }> 
   <div class="meter-stack" aria-live="polite">
     <div class="meter">
       <span>Flavour</span>
-      <div class="progress"><span data-meter-flavour></span></div>
+      <div class="progress"><span data-meter-flavour style="width:57%"></span></div>
     </div>
     <div class="meter">
       <span>Heat</span>
-      <div class="progress"><span data-meter-heat></span></div>
+      <div class="progress"><span data-meter-heat style="width:15%"></span></div>
     </div>
     <div class="meter">
       <span>Crunch</span>
-      <div class="progress"><span data-meter-crunch></span></div>
+      <div class="progress"><span data-meter-crunch style="width:49%"></span></div>
     </div>
   </div>
 
   <div class="formula-total">
     <p class="lab-pill">Live AUD total</p>
-    <p class="price" data-formula-total>A$0.00</p>
+    <p class="price" data-formula-total>A$31.50</p>
     <p class="note" data-formula-copy>B01 Original, Potato Fries and Coke.</p>
     <button class="btn btn-primary" type="button" data-formula-add>Add Full Formula to Tray</button>
   </div>

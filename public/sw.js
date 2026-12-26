@@ -1,5 +1,5 @@
-const CACHE = 'breaking-bun-v1';
-const PRECACHE = ['/', '/menu', '/checkout', '/loyalty', '/manifest.webmanifest', '/images/logo/breaking-bun-logo-navy.webp'];
+const CACHE = 'breaking-bun-v2';
+const PRECACHE = ['/', '/menu', '/checkout', '/loyalty', '/manifest.webmanifest', '/images/logo/breaking-bun-logo-navy-96.webp'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(PRECACHE)).then(() => self.skipWaiting()));
