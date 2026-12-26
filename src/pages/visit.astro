@@ -8,7 +8,7 @@ import { site } from '../data/site';
 
 <Base
   title="Find the lab | Breaking Bun Kelmscott"
-  description="Visit Breaking Bun at 2853 Albany Hwy, Kelmscott WA 6111. Pickup hours, map, phone 0423 347 459, and directions from Armadale, Gosnells and the Perth Hills."
+  description="Visit Breaking Bun at 2853 Albany Hwy, Kelmscott WA 6111. Pickup hours, map, phone and directions from Armadale, Gosnells and the Perth Hills."
   path="/visit"
   includeFaq={true}
   crumbs={[
@@ -26,7 +26,7 @@ import { site } from '../data/site';
   <section class="section">
     <div class="wrap grid-2">
       <div>
-        <LabStatus />
+        <LabStatus compact={true} />
         <div class="panel" style="margin-top:16px;">
           <h2 style="font-size:1.4rem;">Address and contact</h2>
           <p>{site.address.full}</p>

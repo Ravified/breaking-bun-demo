@@ -41,6 +41,7 @@ const svgs = await Promise.all(
   title="Owner QR kit | Breaking Bun"
   description="Printable Breaking Bun A6 table talkers with QR codes for the menu, Square ordering, Lab Pass loyalty, and Google reviews."
   path="/qr-kit"
+  noindex={true}
   crumbs={[
     { name: 'Home', url: site.url },
     { name: 'QR kit', url: `${site.url}/qr-kit` },
@@ -48,9 +49,9 @@ const svgs = await Promise.all(
 >
   <section class="page-hero no-print">
     <div class="wrap">
-      <p class="kicker">Pitch kit</p>
+      <p class="kicker">Counter kit</p>
       <h1>Printable QR table cards</h1>
-      <p>Inline SVG codes, no third-party QR API. Print A6 talkers for the counter and tables.</p>
+      <p>Print A6 table cards for the counter, with codes for the menu, Square ordering, Lab Pass and Google reviews.</p>
       <button class="btn btn-gold" type="button" data-print-kit>Print Table Cards</button>
     </div>
   </section>

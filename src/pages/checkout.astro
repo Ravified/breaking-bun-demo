@@ -5,8 +5,9 @@ import { site } from '../data/site';
 
 <Base
   title="Checkout | Breaking Bun"
-  description="Pay for a Breaking Bun pickup with Square or Stripe, or continue on Square Online. Demo mode works before live keys are added."
+  description="Build a Breaking Bun pickup tray, choose a pickup time, and pay with Square or Stripe for collection in Kelmscott."
   path="/checkout"
+  noindex={true}
   crumbs={[
     { name: 'Home', url: site.url },
     { name: 'Checkout', url: `${site.url}/checkout` },
@@ -16,7 +17,7 @@ import { site } from '../data/site';
     <div class="wrap">
       <p class="kicker">Lab Tray checkout</p>
       <h1>Pay and pick a slot</h1>
-      <p>Choose Square or Stripe. If live keys are not configured, checkout runs in labelled demo mode.</p>
+      <p>Build your pickup tray below and choose your preferred pickup time. Online card payment connects straight to Square or Stripe when live, or preview the full ticket flow right here.</p>
     </div>
   </section>
   <section class="section">
@@ -45,7 +46,7 @@ import { site } from '../data/site';
           <label class="choice"><input type="radio" name="provider" value="stripe" /> Pay with Stripe (Card / Apple Pay / Google Pay)</label>
         </fieldset>
         <div data-demo-card class="panel" hidden>
-          <p class="note">Demo card only. No real charge is made.</p>
+          <p class="note">Preview card only. No real charge is made.</p>
           <label>Card number <input name="demoCard" inputmode="numeric" placeholder="4242 4242 4242 4242" /></label>
         </div>
         <button class="btn btn-primary" type="submit">Complete checkout</button>

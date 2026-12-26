@@ -20,7 +20,7 @@ const classified = menuCategories.find((category) => category.slug === 'classifi
     <div class="wrap">
       <p class="kicker">VIP access</p>
       <h1>Classified Vault</h1>
-      <p>Limited-run drops are announced to the VIP list first. This vault does not invent unpublished dishes.</p>
+      <p>Limited-run drops are announced to the VIP list first. The vault only shows formulas already on the public menu.</p>
     </div>
   </section>
   <section class="section">
@@ -31,7 +31,7 @@ const classified = menuCategories.find((category) => category.slug === 'classifi
         <label>Passcode <input name="code" autocomplete="off" /></label>
         <div class="cluster">
           <button class="btn btn-navy" type="submit">Unlock vault</button>
-          <button class="btn btn-gold" type="button" data-vault-demo>Preview Vault (Demo)</button>
+          <button class="btn btn-gold" type="button" data-vault-demo>Preview the vault</button>
         </div>
         <p class="success" data-vault-status></p>
       </form>

@@ -15,6 +15,13 @@ interface Props {
   path?: string;
   crumbs?: { name: string; url: string }[];
   includeFaq?: boolean;
+  includeFullMenu?: boolean;
+  noindex?: boolean;
+  ogImage?: string;
+  preloadImage?: string;
+  preloadSrcset?: string;
+  preloadSizes?: string;
+  extraJsonLd?: Record<string, unknown> | Record<string, unknown>[];
 }
 
 const {
@@ -23,13 +30,23 @@ const {
   path = '/',
   crumbs = [{ name: 'Home', url: site.url }],
   includeFaq = false,
+  includeFullMenu = false,
+  noindex = false,
+  ogImage = '/images/products/beef-lab-production--b01-orginal.webp',
+  preloadImage,
+  preloadSrcset,
+  preloadSizes,
+  extraJsonLd,
 } = Astro.props;
 
 const canonical = new URL(path === '/' ? '/' : path, site.url).href;
-const graph = restaurantGraph(canonical, crumbs);
+const graph = restaurantGraph(canonical, crumbs, includeFullMenu);
 if (!includeFaq) {
   graph['@graph'] = graph['@graph'].filter((node) => node['@type'] !== 'FAQPage');
 }
+
+const ogImageUrl = ogImage.startsWith('http') ? ogImage : `${site.url}${ogImage}`;
+const extraNodes = extraJsonLd ? (Array.isArray(extraJsonLd) ? extraJsonLd : [extraJsonLd]) : [];
 
 const menuPayload = menuItems.map((item) => ({
   slug: item.slug,
@@ -43,7 +60,10 @@ const menuPayload = menuItems.map((item) => ({
   category: item.category,
   element: item.element,
   specimen: item.specimen,
-  modifiers: item.modifiers,
+  modifiers: item.modifiers.map((group) => ({
+    name: group.name,
+    choices: group.choices.map((choice) => ({ name: choice.name, price_aud: choice.price_aud })),
+  })),
 }));
 ---
 
@@ -54,30 +74,50 @@ const menuPayload = menuItems.map((item) => ({
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
     <link rel="canonical" href={canonical} />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={`${site.url}/images/logo/breaking-bun-logo-navy.png`} />
+    <meta property="og:image" content={ogImageUrl} />
     <meta property="og:locale" content="en_AU" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={`${site.url}/images/logo/breaking-bun-logo-navy.png`} />
+    <meta name="twitter:image" content={ogImageUrl} />
     <meta name="theme-color" content="#092143" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-title" content="Breaking Bun" />
-    <link rel="icon" href="/images/logo/breaking-bun-logo-navy.png" />
+    <link rel="icon" href="/icons/icon-192.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    {preloadImage && (
+      <link
+        rel="preload"
+        as="image"
+        href={preloadImage}
+        imagesrcset={preloadSrcset}
+        imagesizes={preloadSizes}
+        fetchpriority="high"
+      />
+    )}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      rel="preload"
+      as="style"
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Outfit:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
-      rel="stylesheet"
+      onload="this.onload=null;this.rel='stylesheet'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Outfit:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      />
+    </noscript>
     <script type="application/ld+json" set:html={JSON.stringify(graph)} />
+    {extraNodes.map((node) => <script type="application/ld+json" set:html={JSON.stringify(node)} />)}
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>

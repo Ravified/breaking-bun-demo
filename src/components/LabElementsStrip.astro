@@ -1,0 +1,40 @@
+---
+import { menuCategories } from '../data/menu';
+
+const tiles = [
+  { symbol: 'Bb', num: '01', name: 'Beef', copy: 'Smash Beef Lab', slug: 'beef-lab-production' },
+  { symbol: 'Ch', num: '02', name: 'Chicken', copy: 'Crispy Chicken Lab', slug: 'chicken-lab-production' },
+  { symbol: 'Vg', num: '03', name: 'Vegan', copy: 'Plant-Based Formulas', slug: 'vegan-lab-production' },
+  { symbol: 'Fr', num: '04', name: 'Fries', copy: 'Loaded Reactors', slug: 'classified-reaction' },
+  { symbol: 'Sh', num: '05', name: 'Shakes', copy: 'Thickshakes and Drinks', slug: 'neutralisers' },
+  { symbol: 'Rx', num: '06', name: 'Reactions', copy: 'Sauces and Add-Ons', slug: 'catalysts' },
+];
+---
+
+<section class="section lab-elements">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="kicker" style="color:var(--red);">Periodic table</p>
+        <h2>Pick a lab bench</h2>
+        <p class="sub">Jump straight into smash beef, crispy chicken, vegan formulas, loaded fries, shakes and sauces.</p>
+      </div>
+    </div>
+    <div class="element-strip">
+      {
+        tiles.map((tile) => {
+          const category = menuCategories.find((entry) => entry.slug === tile.slug);
+          return (
+            <a class="element-tile" href={`/menu#${tile.slug}`}>
+              <span class="element-num">{tile.num}</span>
+              <span class="element-symbol">{tile.symbol}</span>
+              <span class="element-name">{tile.name}</span>
+              <span class="element-copy">{tile.copy}</span>
+              <span class="element-count">{category?.itemCount ?? 0} items</span>
+            </a>
+          );
+        })
+      }
+    </div>
+  </div>
+</section>

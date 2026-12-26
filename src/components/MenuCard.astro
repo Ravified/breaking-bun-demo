@@ -5,9 +5,10 @@ import type { MenuItem } from '../data/menu';
 interface Props {
   item: MenuItem;
   interactive?: boolean;
+  priority?: boolean;
 }
 
-const { item, interactive = true } = Astro.props;
+const { item, interactive = true, priority = false } = Astro.props;
 ---
 
 <article
@@ -19,10 +20,29 @@ const { item, interactive = true } = Astro.props;
   data-title={item.title.toLowerCase()}
   data-description={item.description.toLowerCase()}
 >
-  <a href={`/menu/${item.slug}`} class="media" tabindex={interactive ? 0 : undefined}>
+  <a
+    href={`/menu/${item.slug}`}
+    class="media"
+    tabindex={interactive ? 0 : undefined}
+    aria-label={item.hasPhoto && item.image ? `View ${item.title}` : undefined}
+  >
     {
       item.hasPhoto && item.image ? (
-        <img src={item.image} alt={item.title} width="640" height="640" loading="lazy" />
+        <img
+          src={item.image}
+          srcset={
+            priority && item.slug === 'c-12-carbon'
+              ? '/images/products/beef-lab-production--c-12-carbon-780.webp 780w, /images/products/beef-lab-production--c-12-carbon.webp 1000w'
+              : undefined
+          }
+          sizes={priority && item.slug === 'c-12-carbon' ? '(max-width: 759px) 92vw, 320px' : undefined}
+          alt=""
+          width="640"
+          height="640"
+          loading={priority ? 'eager' : 'lazy'}
+          fetchpriority={priority ? 'high' : undefined}
+          decoding="async"
+        />
       ) : (
         <PeriodicTile
           element={item.element}

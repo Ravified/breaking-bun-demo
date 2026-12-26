@@ -2,20 +2,46 @@
 
 > Perth's underground burger lab in Kelmscott, run by the Brookton Burger Co crew.
 
+## Key Pages
+
+- [Home](https://breakingbun.com.au/): Kelmscott burger lab homepage with pickup ordering, featured formulas and live hours.
+- [Lab menu](https://breakingbun.com.au/menu): Full public menu of 60 items with AUD prices for smash burgers, chicken, vegan formulas, loaded fries, shakes and sauces.
+- [Comeback story](https://breakingbun.com.au/story): How the Brookton Burger Co crew returned to Kelmscott as Breaking Bun.
+- [Find the lab](https://breakingbun.com.au/visit): Address, pickup hours, map and directions for 2853 Albany Hwy, Kelmscott WA 6111.
+- [Catering](https://breakingbun.com.au/catering): Group packs and private drop enquiries for the Kelmscott kitchen.
+- [Lab Pass](https://breakingbun.com.au/loyalty): Digital 10-stamp punch card saved on the guest phone.
+- [Gift vouchers](https://breakingbun.com.au/gifts): Digital Breaking Bun gift vouchers in AUD.
+- [Classified vault](https://breakingbun.com.au/vault): VIP drop alerts and the public classified reaction list.
+
+## Local Suburbs
+
+- [Kelmscott pickup](https://breakingbun.com.au/local/kelmscott): Local guide for collecting from 2853 Albany Hwy.
+- [Armadale pickup](https://breakingbun.com.au/local/armadale): Order ahead from Armadale and collect in Kelmscott.
+- [Gosnells pickup](https://breakingbun.com.au/local/gosnells): Gosnells guests collect from the Kelmscott lab.
+- [Roleystone pickup](https://breakingbun.com.au/local/roleystone): Hills guests order ahead and pick up in Kelmscott.
+- [Perth Hills pickup](https://breakingbun.com.au/local/perth-hills): Perth Hills pickup guide for Breaking Bun.
+
+## Ordering
+
+- [Square Online](https://breakingbun.square.site/): Order pickup from the live Square storefront.
+- [Lab menu](https://breakingbun.com.au/menu): Browse every public formula before you order.
+- [Find the lab](https://breakingbun.com.au/visit): Check live Australia/Perth hours before you travel.
+
 ## Business
+
 - Name: Breaking Bun
 - Previous name: Brookton Burger Co
 - Address: 2853 Albany Hwy, Kelmscott WA 6111, Australia
 - Phone: +61 423 347 459
 - Email: info@breakingbun.com.au
 - Website: https://breakingbun.com.au
-- Order online: https://breakingbun.square.site/
 - Instagram: https://www.instagram.com/breakingbun.co/
 - Facebook: https://www.facebook.com/Breakingbun
 - Google rating: 4.6 from 395 reviews
-- Service: pickup via Square, about 15 minutes prep. Delivery is disabled. Square lists dine-in and takeaway.
+- Service: pickup, about 15 minutes prep. Delivery is switched off. Dine-in and takeaway are listed.
 
 ## Pickup hours (Australia/Perth)
+
 - Monday: Closed
 - Tuesday: 5:00 pm to 7:45 pm
 - Wednesday: 5:00 pm to 7:45 pm
@@ -25,96 +51,89 @@
 - Sunday: 11:00 am to 2:15 pm, 5:00 pm to 7:45 pm
 
 ## Public menu (60 items, AUD)
+
 ### Beef lab production
-- C-12 Carbon: A$21.00. Beef patty, cheese, jalapeño, lettuce, tomato, caramelised onion, chipotle BBQ, aioli. (https://breakingbun.square.site/product/c-12-carbon/17)
-- B01 Original: A$18.00. Beef patty, cheese, pickles, onion, mustard, ketchup, aioli. (https://breakingbun.square.site/product/b01-orginal/33)
-- B3 Formula: A$24.00. Triple Oklahoma smash beef patties & cheese, grilled onion, with our BB sauce in a potato bun. (https://breakingbun.square.site/product/b3-formula/28)
-- M8: A$25.00. Beef patty, cheese, bacon, egg, beetroot, pineapple relish, lettuce, BBQ & chipotle mayo. (https://breakingbun.square.site/product/m8/24)
-- U (Uranium): A$24.00. Double beef patty & cheese, our Korean mayo, jalapeño, Kimchi and gochujang sauce in a potato bun. (https://breakingbun.square.site/product/u-uranium-/35)
-- B01 Prime: A$20.00. Beef patty, cheese, pickles, lettuce, onion, mustard, ketchup, aioli. (https://breakingbun.square.site/product/b01-prime/47)
+
+- [C-12 Carbon](https://breakingbun.com.au/menu/c-12-carbon): A$21.00. Beef patty, cheese, jalapeño, lettuce, tomato, caramelised onion, chipotle BBQ, aioli.
+- [B01 Original](https://breakingbun.com.au/menu/b01-original): A$18.00. Beef patty, cheese, pickles, onion, mustard, ketchup, aioli.
+- [B3 Formula](https://breakingbun.com.au/menu/b3-formula): A$24.00. Triple Oklahoma smash beef patties and cheese, grilled onion, with our BB sauce in a potato bun.
+- [M8](https://breakingbun.com.au/menu/m8): A$25.00. Beef patty, cheese, bacon, egg, beetroot, pineapple relish, lettuce, BBQ and chipotle mayo.
+- [U (Uranium)](https://breakingbun.com.au/menu/u-uranium): A$24.00. Double beef patty and cheese, our Korean mayo, jalapeño, Kimchi and gochujang sauce in a potato bun.
+- [B01 Prime](https://breakingbun.com.au/menu/b01-prime): A$20.00. Beef patty, cheese, pickles, lettuce, onion, mustard, ketchup, aioli.
 
 ### Chicken lab production
-- GA (GALLIUM) CHIX: A$22.00. Grilled chicken thigh, lettuce, beetroot relish, onion, tomato and chipotle mayo sauce in a potato bun. (https://breakingbun.square.site/product/ga-gallium-chix/18)
-- TI (TITANIUM) CHIX: A$22.00. Crispy fried chicken thigh, pickles, onion, tomato, lettuce and ranch dressing in a potato bun. (https://breakingbun.square.site/product/ti-titanium-chix/25)
-- ZN (ZINC) CHIX: A$22.00. Crispy fried chicken thigh, jalapeños, Asian slaw, onion, chipotle mayo. (https://breakingbun.square.site/product/zn-zinc-chix/31)
-- AL (FLAME) CHIX: A$22.00. Crispy chicken thighs, Asian slaw, Korean mayo, Gochujang sauce, jalapeño & kimchi in potato bun. (https://breakingbun.square.site/product/al-flame-chix/YA37TJQOO2V2G4GYMRXZZQAA)
+
+- [GA (GALLIUM) CHIX](https://breakingbun.com.au/menu/ga-gallium-chix): A$22.00. Grilled chicken thigh, lettuce, beetroot relish, onion, tomato and chipotle mayo sauce in a potato bun.
+- [TI (TITANIUM) CHIX](https://breakingbun.com.au/menu/ti-titanium-chix): A$22.00. Crispy fried chicken thigh, pickles, onion, tomato, lettuce and ranch dressing in a potato bun.
+- [ZN (ZINC) CHIX](https://breakingbun.com.au/menu/zn-zinc-chix): A$22.00. Crispy fried chicken thigh, jalapeños, Asian slaw, onion, chipotle mayo.
+- [AL (FLAME) CHIX](https://breakingbun.com.au/menu/al-flame-chix): A$22.00. Crispy chicken thighs, Asian slaw, Korean mayo, Gochujang sauce, jalapeño and kimchi in potato bun.
 
 ### Vegan lab production
-- F (FLUORINE): A$25.00. Plant-based patty, vegan cheddar, jalapeños, lettuce, & beetroot relish vegan chipotle in a brioche bun. (https://breakingbun.square.site/product/f-fluorine-/34)
-- O2 (OXYGEN): A$25.00. Plant-based patty, vegan cheddar, pickles, onion, lettuce, tomato mustard, ketchup, vegan aioli. (https://breakingbun.square.site/product/o2-oxygen-/42)
+
+- [F (FLUORINE)](https://breakingbun.com.au/menu/f-fluorine): A$25.00. Plant-based patty, vegan cheddar, jalapeños, lettuce, and beetroot relish vegan chipotle in a brioche bun.
+- [O2 (OXYGEN)](https://breakingbun.com.au/menu/o2-oxygen): A$25.00. Plant-based patty, vegan cheddar, pickles, onion, lettuce, tomato mustard, ketchup, vegan aioli.
 
 ### Classified reaction
-- Potato Fries: A$10.00. Salt or chilli salt. (https://breakingbun.square.site/product/potato-fries/21)
-- Sweet Potato Fries: A$14.00. Salt or chilli salt. (https://breakingbun.square.site/product/sweet-potato-fries/20)
-- LOADED REACTOR: A$16.00. potato fries, shredded cheese, Gravy sauce, spring onion & sour cream (https://breakingbun.square.site/product/loaded-reactor/29)
-- LOADED URANIUM: A$21.00. potato fries, smash patty, liquid cheese, Korean mayo & gochujang, spring mayo. (https://breakingbun.square.site/product/loaded-uranium/32)
-- LOADED VX: A$21.00. Potato fries, maple bacon, liquid cheese, chipotle BBQ & mayo, spring onion. (https://breakingbun.square.site/product/loaded-vx/37)
-- CHILLI REACTOR: A$20.00. chilli beef, shredded cheese, jalapeño , sour cream, spring onion. (https://breakingbun.square.site/product/chilli-reactor/39)
-- LAB Wings: A$20.00. Half KG chicken wings with our Korean gochujang sauce, spring onion & sesame seed. (https://breakingbun.square.site/product/lab-wings/41)
-- ATOMIC RINGS: A$13.00. Crispy onion rings (https://breakingbun.square.site/product/atomic-rings/43)
+
+- [Potato Fries](https://breakingbun.com.au/menu/potato-fries): A$10.00. Salt or chilli salt.
+- [Sweet Potato Fries](https://breakingbun.com.au/menu/sweet-potato-fries): A$14.00. Salt or chilli salt.
+- [LOADED REACTOR](https://breakingbun.com.au/menu/loaded-reactor): A$16.00. Potato fries, shredded cheese, gravy sauce, spring onion and sour cream.
+- [LOADED URANIUM](https://breakingbun.com.au/menu/loaded-uranium): A$21.00. Potato fries, smash patty, liquid cheese, Korean mayo and gochujang, spring mayo.
+- [LOADED VX](https://breakingbun.com.au/menu/loaded-vx): A$21.00. Potato fries, maple bacon, liquid cheese, chipotle BBQ and mayo, spring onion.
+- [CHILLI REACTOR](https://breakingbun.com.au/menu/chilli-reactor): A$20.00. Chilli beef, shredded cheese, jalapeño, sour cream, spring onion.
+- [LAB Wings](https://breakingbun.com.au/menu/lab-wings): A$20.00. Half KG chicken wings with our Korean gochujang sauce, spring onion and sesame seed.
+- [ATOMIC RINGS](https://breakingbun.com.au/menu/atomic-rings): A$13.00. Crispy onion rings.
 
 ### Catalysts
-- Chipotle BBQ: A$2.00 (https://breakingbun.square.site/product/chipotle-bbq/16)
-- Korean mayo: A$2.00 (https://breakingbun.square.site/product/koarean-mayo/22)
-- Ketchup: A$2.00 (https://breakingbun.square.site/product/ketchup/23)
-- Gochujang: A$2.00 (https://breakingbun.square.site/product/gochujang/30)
-- Aioli: A$2.00 (https://breakingbun.square.site/product/aioli/40)
-- Ranch: A$2.00 (https://breakingbun.square.site/product/ranch/44)
-- B&B sauce: A$2.00 (https://breakingbun.square.site/product/b-b-sauce/45)
-- Chipotle Mayo: A$2.00 (https://breakingbun.square.site/product/chipotle-mayo/46)
-- vegan aioli: A$2.50 (https://breakingbun.square.site/product/vegan-aioli/50)
+
+- [Chipotle BBQ](https://breakingbun.com.au/menu/chipotle-bbq): A$2.00.
+- [Korean mayo](https://breakingbun.com.au/menu/korean-mayo): A$2.00.
+- [Ketchup](https://breakingbun.com.au/menu/ketchup): A$2.00.
+- [Gochujang](https://breakingbun.com.au/menu/gochujang): A$2.00.
+- [Aioli](https://breakingbun.com.au/menu/aioli): A$2.00.
+- [Ranch](https://breakingbun.com.au/menu/ranch): A$2.00.
+- [B and B sauce](https://breakingbun.com.au/menu/b-and-b-sauce): A$2.00.
+- [Chipotle Mayo](https://breakingbun.com.au/menu/chipotle-mayo): A$2.00.
+- [vegan aioli](https://breakingbun.com.au/menu/vegan-aioli): A$2.50.
 
 ### Mini formula
-- Kid's Chicken Nuggets & Fries: A$12.50 (https://breakingbun.square.site/product/kid-s-chicken-nuggets-fries/19)
-- Kid's beef formula: A$12.50. Beef patty, cheddar, ketchup and chips (https://breakingbun.square.site/product/kid-s-beef-formula/36)
-- Kid's chicken formula: A$12.50. Crispy fried chicken thigh, ketchup and chips. (https://breakingbun.square.site/product/kid-s-chicken-formula/38)
+
+- [Kid's Chicken Nuggets and Fries](https://breakingbun.com.au/menu/kids-chicken-nuggets-and-fries): A$12.50.
+- [Kid's beef formula](https://breakingbun.com.au/menu/kids-beef-formula): A$12.50. Beef patty, cheddar, ketchup and chips.
+- [Kid's chicken formula](https://breakingbun.com.au/menu/kids-chicken-formula): A$12.50. Crispy fried chicken thigh, ketchup and chips.
 
 ### Neutralisers
-- Coke: A$3.50 (https://breakingbun.square.site/product/coke/2)
-- Coke Zero: A$3.50 (https://breakingbun.square.site/product/coke-zero/1)
-- Fanta: A$3.50 (https://breakingbun.square.site/product/fanta/3)
-- Sprite: A$3.50 (https://breakingbun.square.site/product/sprite/6)
-- Pepsi: A$3.50 (https://breakingbun.square.site/product/pepsi/4)
-- Pepsi Max: A$3.50 (https://breakingbun.square.site/product/pepsi-max/5)
-- Peach Iced Tea: A$4.50 (https://breakingbun.square.site/product/peach-iced-tea/7)
-- Lemon Iced Tea: A$4.50 (https://breakingbun.square.site/product/lemon-iced-tea/9)
-- Boylan: A$6.50 (https://breakingbun.square.site/product/boylan/13)
-- Bundaberg: A$5.00 (https://breakingbun.square.site/product/bundaberg/11)
-- Water: A$3.50 (https://breakingbun.square.site/product/water/12)
-- Sparkling Water: A$5.00 (https://breakingbun.square.site/product/sparkling-water/14)
-- Shake: A$7.00 (https://breakingbun.square.site/product/shake/15)
+
+- [Coke](https://breakingbun.com.au/menu/coke): A$3.50.
+- [Coke Zero](https://breakingbun.com.au/menu/coke-zero): A$3.50.
+- [Fanta](https://breakingbun.com.au/menu/fanta): A$3.50.
+- [Sprite](https://breakingbun.com.au/menu/sprite): A$3.50.
+- [Pepsi](https://breakingbun.com.au/menu/pepsi): A$3.50.
+- [Pepsi Max](https://breakingbun.com.au/menu/pepsi-max): A$3.50.
+- [Peach Iced Tea](https://breakingbun.com.au/menu/peach-iced-tea): A$4.50.
+- [Lemon Iced Tea](https://breakingbun.com.au/menu/lemon-iced-tea): A$4.50.
+- [Boylan](https://breakingbun.com.au/menu/boylan): A$6.50.
+- [Bundaberg](https://breakingbun.com.au/menu/bundaberg): A$5.00.
+- [Water](https://breakingbun.com.au/menu/water): A$3.50.
+- [Sparkling Water](https://breakingbun.com.au/menu/sparkling-water): A$5.00.
+- [Shake](https://breakingbun.com.au/menu/shake): A$7.00.
 
 ### Level up
-- Patty & cheese: A$6.50 (https://breakingbun.square.site/product/patty-cheese/60)
-- Crispy fried chicken: A$7.50 (https://breakingbun.square.site/product/crispy-fried-chicken/61)
-- Avocado: A$3.00 (https://breakingbun.square.site/product/avocado/63)
-- Egg: A$3.00 (https://breakingbun.square.site/product/egg/64)
-- jalapeno: A$2.00 (https://breakingbun.square.site/product/jalapeno/72)
-- Onion: A$1.00 (https://breakingbun.square.site/product/onion/74)
-- lettuce bun: A$2.50 (https://breakingbun.square.site/product/lettuce-bun/67)
-- beetroot relish: A$2.00 (https://breakingbun.square.site/product/beetroot-relish/WQNEKWVL7AKNTBYOW63XPDW2)
-- beetroot: A$2.00 (https://breakingbun.square.site/product/beetroot/66)
-- Bacon: A$4.00 (https://breakingbun.square.site/product/bacon/71)
-- cheese: A$2.00 (https://breakingbun.square.site/product/cheese/70)
-- kimchi: A$2.00 (https://breakingbun.square.site/product/kimchi/6U5YSS2ETYL2EKO3QZ4TQS27)
-- lettuce: A$1.00 (https://breakingbun.square.site/product/lettuce/SWWFE7NJC5JVMVE4Z2IKJK4H)
-- Caramelised onion: A$2.00 (https://breakingbun.square.site/product/caramelised-onion/3GMBAMPOQI54T2NSHXJ2REBV)
-- pineapple relish: A$2.00 (https://breakingbun.square.site/product/pineapple-relish/XVC2ZMM5LMAN7T5RQ2MXTYER)
 
-## Site pages
-- https://breakingbun.com.au/
-- https://breakingbun.com.au/menu
-- https://breakingbun.com.au/story
-- https://breakingbun.com.au/visit
-- https://breakingbun.com.au/catering
-- https://breakingbun.com.au/checkout
-- https://breakingbun.com.au/loyalty
-- https://breakingbun.com.au/gifts
-- https://breakingbun.com.au/vault
-- https://breakingbun.com.au/local/kelmscott
-- https://breakingbun.com.au/local/armadale
-- https://breakingbun.com.au/local/gosnells
-- https://breakingbun.com.au/local/roleystone
-- https://breakingbun.com.au/local/perth-hills
+- [Patty and cheese](https://breakingbun.com.au/menu/patty-and-cheese): A$6.50.
+- [Crispy fried chicken](https://breakingbun.com.au/menu/crispy-fried-chicken): A$7.50.
+- [Avocado](https://breakingbun.com.au/menu/avocado): A$3.00.
+- [Egg](https://breakingbun.com.au/menu/egg): A$3.00.
+- [jalapeno](https://breakingbun.com.au/menu/jalapeno): A$2.00.
+- [Onion](https://breakingbun.com.au/menu/onion): A$1.00.
+- [lettuce bun](https://breakingbun.com.au/menu/lettuce-bun): A$2.50.
+- [beetroot relish](https://breakingbun.com.au/menu/beetroot-relish): A$2.00.
+- [beetroot](https://breakingbun.com.au/menu/beetroot): A$2.00.
+- [Bacon](https://breakingbun.com.au/menu/bacon): A$4.00.
+- [cheese](https://breakingbun.com.au/menu/cheese): A$2.00.
+- [kimchi](https://breakingbun.com.au/menu/kimchi): A$2.00.
+- [lettuce](https://breakingbun.com.au/menu/lettuce): A$1.00.
+- [Caramelised onion](https://breakingbun.com.au/menu/caramelised-onion): A$2.00.
+- [pineapple relish](https://breakingbun.com.au/menu/pineapple-relish): A$2.00.
 
-Only the 60 public menu items are listed. Hidden Square catalog items are omitted.
+Only the 60 public menu items are listed. Hidden catalog items are omitted.
