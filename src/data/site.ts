@@ -4,7 +4,7 @@ export const site = {
   previousName: 'Brookton Burger Co',
   tagline: "Perth's underground burger lab",
   description:
-    'Breaking Bun is the Kelmscott burger lab from the Brookton Burger Co crew. Smash burgers, crispy chicken, vegan formulas, loaded fries and shakes at 2853 Albany Hwy.',
+    'Breaking Bun in Kelmscott serves smash beef burgers, crispy chicken, vegan formulas, loaded fries and shakes. 4.6★ (395 reviews). Order pickup online.',
   url: 'https://breakingbun.com.au',
   square: 'https://breakingbun.square.site/',
   squareOrder: 'https://breakingbun.square.site/s/order',

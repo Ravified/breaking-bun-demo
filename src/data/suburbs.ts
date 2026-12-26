@@ -3,7 +3,7 @@ export const suburbs = [
     slug: 'kelmscott',
     name: 'Kelmscott',
     title: 'Burger pickup in Kelmscott',
-    lede: 'Breaking Bun is the local Kelmscott burger lab at 2853 Albany Hwy. Order ahead and collect smash burgers, crispy chicken, vegan formulas and loaded fries.',
+    lede: 'Breaking Bun is the local Kelmscott burger lab at 2853 Albany Hwy. Order ahead for smash burgers, crispy chicken, vegan formulas and loaded fries.',
     guide:
       'If you live or work in Kelmscott, the lab is on Albany Highway. Order through Lab Tray checkout or Square Online, then collect from 2853 Albany Hwy. Delivery is switched off, so pickup is the way in.',
     faqs: [
@@ -21,7 +21,7 @@ export const suburbs = [
     slug: 'armadale',
     name: 'Armadale',
     title: 'Burger pickup for Armadale',
-    lede: 'Coming from Armadale? Order Breaking Bun ahead and pick up at 2853 Albany Hwy, Kelmscott WA 6111. Delivery is switched off, so collection is the way in.',
+    lede: 'Coming from Armadale? Order Breaking Bun ahead and pick up at 2853 Albany Hwy, Kelmscott WA 6111. Delivery is switched off, so collect in Kelmscott.',
     guide:
       'Armadale guests can build a Lab Tray, choose a 15-minute pickup slot, and collect in Kelmscott. Use Google Maps for the drive to 2853 Albany Hwy, or call 0423 347 459.',
     faqs: [
@@ -57,7 +57,7 @@ export const suburbs = [
     slug: 'roleystone',
     name: 'Roleystone',
     title: 'Burger pickup for Roleystone',
-    lede: 'Roleystone and nearby hills guests can order ahead and pick up Breaking Bun at 2853 Albany Hwy, Kelmscott. Call 0423 347 459 if you need help finding the lab.',
+    lede: 'Roleystone guests can order ahead and pick up Breaking Bun at 2853 Albany Hwy, Kelmscott. Call 0423 347 459 if you need help finding the lab.',
     guide:
       'Roleystone pickup is a collect-from-Kelmscott run. Choose a pickup slot that matches the Perth hours, then head down to Albany Highway.',
     faqs: [
@@ -75,7 +75,7 @@ export const suburbs = [
     slug: 'perth-hills',
     name: 'Perth Hills',
     title: 'Burger pickup for the Perth Hills',
-    lede: 'Perth Hills locals can order Breaking Bun for pickup in Kelmscott. The lab serves smash burgers, crispy chicken, vegan options, kids formulas and shakes.',
+    lede: 'Perth Hills locals can order Breaking Bun for pickup in Kelmscott. Smash burgers, crispy chicken, vegan options, kids formulas and shakes.',
     guide:
       'Perth Hills guests can order for a group, split the AUD total, and collect from Kelmscott. Check Saturday and Sunday lunch windows if you are coming down during the day.',
     faqs: [

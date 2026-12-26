@@ -7,6 +7,7 @@ import { site } from '../data/site';
   title="Kitchen ticket | Breaking Bun"
   description="Track a Breaking Bun pickup ticket from received through to ready at 2853 Albany Hwy, Kelmscott."
   path="/order-status"
+  noindex={true}
   crumbs={[
     { name: 'Home', url: site.url },
     { name: 'Order status', url: `${site.url}/order-status` },
@@ -21,7 +22,7 @@ import { site } from '../data/site';
   </section>
   <section class="section">
     <div class="wrap" data-order-status>
-      <p class="note">No ticket found yet. Place a demo or live order from checkout.</p>
+      <p class="note">No ticket found yet. Place an order from checkout, then follow it here.</p>
     </div>
   </section>
 </Base>

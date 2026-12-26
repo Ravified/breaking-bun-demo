@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import MenuCard from '../components/MenuCard.astro';
-import FormulaMatcher from '../components/FormulaMatcher.astro';
+import FormulaBuilder from '../components/FormulaBuilder.astro';
 import { filterOptions, menuCategories, menuItems } from '../data/menu';
 import { site } from '../data/site';
 ---
@@ -10,6 +10,10 @@ import { site } from '../data/site';
   title="Lab menu | Breaking Bun Kelmscott"
   description="Full Breaking Bun menu: 60 public items across beef, chicken, vegan, loaded fries, kids, drinks and extras. Prices in AUD."
   path="/menu"
+  includeFullMenu={true}
+  preloadImage="/images/products/beef-lab-production--c-12-carbon-780.webp"
+  preloadSrcset="/images/products/beef-lab-production--c-12-carbon-780.webp 780w, /images/products/beef-lab-production--c-12-carbon.webp 1000w"
+  preloadSizes="(max-width: 759px) 92vw, 320px"
   crumbs={[
     { name: 'Home', url: site.url },
     { name: 'Lab menu', url: `${site.url}/menu` },
@@ -19,28 +23,40 @@ import { site } from '../data/site';
     <div class="wrap">
       <p class="kicker">Online menu · {menuItems.length} formulas</p>
       <h1>Lab menu</h1>
-      <p>Every public Square item is listed here in static HTML, with AUD prices and direct order links.</p>
+      <p class="menu-intro">Every smash burger, crispy chicken formula, vegan burger, loaded reactor, shake and sauce made fresh in our Kelmscott kitchen. All prices in AUD for quick pickup.</p>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap" style="display:grid;gap:16px;">
-      <input class="search" data-menu-search type="search" placeholder="Search formulas, ingredients or codes" />
-      <div class="tabs" role="tablist" aria-label="Menu categories">
-        <button class="chip active" type="button" data-category-tab="all">All categories</button>
+  <section class="section menu-section">
+    <div class="wrap menu-toolbar">
+      <label class="sr-only" for="menu-search">Search formulas, ingredients or codes</label>
+      <input id="menu-search" class="search" data-menu-search type="search" placeholder="Search formulas, ingredients or codes" />
+      <label class="filter-select-wrap">
+        <span class="sr-only">Dietary and type filter</span>
+        <select class="filter-select" data-filter-select>
+          {filterOptions.map((filter) => <option value={filter.id}>{filter.label}</option>)}
+        </select>
+      </label>
+      <div class="filters" role="group" aria-label="Dietary and type filters">
         {
-          menuCategories.map((category) => (
-            <button class="chip" type="button" data-category-tab={category.slug}>
-              {category.name}
+          filterOptions.map((filter, index) => (
+            <button
+              class:list={['chip', index === 0 && 'active']}
+              type="button"
+              data-filter-chip={filter.id}
+              aria-pressed={index === 0 ? 'true' : 'false'}
+            >
+              {filter.label}
             </button>
           ))
         }
       </div>
-      <div class="filters" aria-label="Dietary and type filters">
+      <div class="tabs" role="group" aria-label="Menu categories">
+        <button class="chip active" type="button" data-category-tab="all" aria-pressed="true">All categories</button>
         {
-          filterOptions.map((filter, index) => (
-            <button class:list={['chip', index === 0 && 'active']} type="button" data-filter-chip={filter.id}>
-              {filter.label}
+          menuCategories.map((category) => (
+            <button class="chip" type="button" data-category-tab={category.slug} aria-pressed="false">
+              {category.name}
             </button>
           ))
         }
@@ -59,8 +75,8 @@ import { site } from '../data/site';
               </a>
             </div>
             <div class="menu-grid">
-              {category.items.map((item) => (
-                <MenuCard item={item} />
+              {category.items.map((item, itemIndex) => (
+                <MenuCard item={item} priority={category.order === 1 && itemIndex === 0} />
               ))}
             </div>
           </section>
@@ -71,7 +87,7 @@ import { site } from '../data/site';
 
   <section class="section" style="padding-top:0;">
     <div class="wrap">
-      <FormulaMatcher />
+      <FormulaBuilder />
     </div>
   </section>
 </Base>

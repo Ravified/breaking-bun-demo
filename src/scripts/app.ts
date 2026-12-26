@@ -1,5 +1,5 @@
 import { WEEKLY_WINDOWS, DAY_ORDER, formatClock, formatCountdown } from '../lib/hours';
-import { hydrateSharedTray, renderTrayExtras, setupCommerce } from './commerce';
+import { hydrateSharedTray, renderTrayExtras, setupBanner, setupCommerce } from './commerce';
 
 type MenuItem = {
   slug: string;
@@ -231,7 +231,7 @@ function openItem(slug: string) {
   body.innerHTML = `
     ${media}
     <p class="lab-pill">${item.element} · ${item.category}</p>
-    <p>${item.description || 'See Square for the latest formula notes.'}</p>
+    <p>${item.description || 'Ask the Kelmscott crew for the latest notes on this formula.'}</p>
     <p class="price">${item.priceFormatted}</p>
     ${modifiers || '<p class="note">No extra modifiers listed for this item.</p>'}
   `;
@@ -249,7 +249,11 @@ function applyMenuFilters() {
     .trim()
     .toLowerCase() || '';
   const category = document.querySelector('[data-category-tab].active')?.getAttribute('data-category-tab') || 'all';
-  const filter = document.querySelector('[data-filter-chip].active')?.getAttribute('data-filter-chip') || 'all';
+  const filterSelect = document.querySelector('[data-filter-select]') as HTMLSelectElement | null;
+  const filter =
+    filterSelect?.value ||
+    document.querySelector('[data-filter-chip].active')?.getAttribute('data-filter-chip') ||
+    'all';
   document.querySelectorAll<HTMLElement>('[data-item-card]').forEach((card) => {
     const matchesSearch =
       !search ||
@@ -266,106 +270,73 @@ function applyMenuFilters() {
   });
 }
 
-const MATCHES: Record<string, Record<string, string>> = {
-  beef: {
-    classic: 'b01-original',
-    bold: 'c-12-carbon',
-    spicy: 'c-12-carbon',
-    heavy: 'b3-formula',
-  },
-  chicken: {
-    classic: 'ti-titanium-chix',
-    bold: 'ga-gallium-chix',
-    spicy: 'al-flame-chix',
-    heavy: 'zn-zinc-chix',
-  },
-  vegan: {
-    classic: 'o2-oxygen',
-    bold: 'f-fluorine',
-    spicy: 'f-fluorine',
-    heavy: 'f-fluorine',
-  },
-  loaded: {
-    classic: 'loaded-reactor',
-    bold: 'loaded-vx',
-    spicy: 'chilli-reactor',
-    heavy: 'loaded-uranium',
-  },
-};
+function selectedFormula(root: Element, attr: string) {
+  return root.querySelector<HTMLElement>(`[${attr}].active`);
+}
 
-const MATCH_COPY: Record<string, string> = {
-  'b01-original': 'B01 Original is the classic smash: beef, cheese, pickles, onion, mustard, ketchup and aioli.',
-  'c-12-carbon': 'C-12 Carbon brings jalapeño, caramelised onion and chipotle BBQ for a bolder, spicier hit.',
-  'b3-formula': 'B3 Formula is the heavyweight: triple Oklahoma smash patties, cheese, grilled onion and BB sauce.',
-  'ti-titanium-chix': 'TI (TITANIUM) CHIX is the classic crispy chicken formula with ranch, pickles and potato bun.',
-  'ga-gallium-chix': 'GA (GALLIUM) CHIX is grilled chicken with beetroot relish and chipotle mayo.',
-  'al-flame-chix': 'AL (FLAME) CHIX stacks Korean mayo, gochujang, jalapeño and kimchi.',
-  'zn-zinc-chix': 'ZN (ZINC) CHIX is crispy chicken with jalapeños, Asian slaw and chipotle mayo.',
-  'o2-oxygen': 'O2 (OXYGEN) is the classic vegan formula with pickles, mustard, ketchup and vegan aioli.',
-  'f-fluorine': 'F (FLUORINE) is the spicy vegan formula with jalapeños, beetroot relish and vegan chipotle.',
-  'loaded-reactor': 'LOADED REACTOR is the classic loaded fries: cheese, gravy, spring onion and sour cream.',
-  'loaded-vx': 'LOADED VX is bold and saucy with maple bacon, liquid cheese and chipotle BBQ.',
-  'chilli-reactor': 'CHILLI REACTOR brings chilli beef, jalapeño and sour cream.',
-  'loaded-uranium': 'LOADED URANIUM is the heavyweight tray with smash patty, Korean mayo and gochujang.',
-};
+function meterValue(nodes: Array<HTMLElement | null>, key: 'flavour' | 'heat' | 'crunch') {
+  const values = nodes.map((node) => Number(node?.dataset[key] || 0));
+  if (!values.length) return 0;
+  return Math.round(values.reduce((sum, value) => sum + value, 0) / values.length);
+}
 
-function setupMatcher() {
-  const root = document.querySelector('[data-matcher]');
-  if (!root) return;
-  const state = { base: '', flavour: '', sides: '' };
-  const showStep = (step: string) => {
-    root.querySelectorAll('[data-step]').forEach((node) => {
-      node.classList.toggle('active', node.getAttribute('data-step') === step);
-    });
-  };
-  root.addEventListener('click', (event) => {
-    const target = event.target as HTMLElement;
-    const base = target.closest('[data-base]') as HTMLElement | null;
-    const flavour = target.closest('[data-flavour]') as HTMLElement | null;
-    const sides = target.closest('[data-sides]') as HTMLElement | null;
-    if (base) {
-      state.base = base.dataset.base || '';
-      showStep('2');
-    }
-    if (flavour) {
-      state.flavour = flavour.dataset.flavour || '';
-      showStep('3');
-    }
-    if (sides) {
-      state.sides = sides.dataset.sides || '';
-      const slug = MATCHES[state.base]?.[state.flavour];
-      const main = slug ? bySlug.get(slug) : undefined;
-      if (!main) return;
-      const combo = [main];
-      if (state.sides === 'yes') {
-        const fries = bySlug.get('potato-fries');
-        const drink = bySlug.get('coke');
-        if (fries) combo.push(fries);
-        if (drink) combo.push(drink);
+function updateFormulaLab(root: Element) {
+  const base = selectedFormula(root, 'data-formula-base');
+  const side = selectedFormula(root, 'data-formula-side');
+  const drink = selectedFormula(root, 'data-formula-drink');
+  const picks = [base, side, drink];
+  const slugs = picks.map((node) => node?.dataset.formulaBase || node?.dataset.formulaSide || node?.dataset.formulaDrink || '');
+  const items = slugs.map((slug) => bySlug.get(slug)).filter(Boolean);
+  const total = items.reduce((sum, item) => sum + (item?.price || 0), 0);
+  const flavour = root.querySelector('[data-meter-flavour]') as HTMLElement | null;
+  const heat = root.querySelector('[data-meter-heat]') as HTMLElement | null;
+  const crunch = root.querySelector('[data-meter-crunch]') as HTMLElement | null;
+  if (flavour) flavour.style.width = `${meterValue(picks, 'flavour')}%`;
+  if (heat) heat.style.width = `${meterValue(picks, 'heat')}%`;
+  if (crunch) crunch.style.width = `${meterValue(picks, 'crunch')}%`;
+  const totalNode = root.querySelector('[data-formula-total]');
+  const copyNode = root.querySelector('[data-formula-copy]');
+  if (totalNode) totalNode.textContent = aud(total);
+  if (copyNode) copyNode.textContent = items.map((item) => item?.title).join(', ');
+}
+
+function setupFormulaLab() {
+  document.querySelectorAll('[data-formula-lab]').forEach((root) => {
+    updateFormulaLab(root);
+    root.addEventListener('click', (event) => {
+      const target = event.target as HTMLElement;
+      const choice = target.closest('[data-formula-base], [data-formula-side], [data-formula-drink]') as HTMLElement | null;
+      if (choice) {
+        const group = choice.hasAttribute('data-formula-base')
+          ? '[data-formula-base]'
+          : choice.hasAttribute('data-formula-side')
+            ? '[data-formula-side]'
+            : '[data-formula-drink]';
+        root.querySelectorAll(group).forEach((node) => {
+          node.classList.remove('active');
+          node.setAttribute('aria-pressed', 'false');
+        });
+        choice.classList.add('active');
+        choice.setAttribute('aria-pressed', 'true');
+        updateFormulaLab(root);
       }
-      const total = combo.reduce((sum, item) => sum + item.price, 0);
-      root.querySelectorAll('[data-step]').forEach((node) => node.classList.remove('active'));
-      const result = root.querySelector('[data-match-result]');
-      result?.classList.add('show');
-      (root.querySelector('[data-match-title]') as HTMLElement).textContent = combo
-        .map((item) => item.title)
-        .join(' + ');
-      (root.querySelector('[data-match-copy]') as HTMLElement).textContent =
-        MATCH_COPY[main.slug] || main.description;
-      (root.querySelector('[data-match-total]') as HTMLElement).textContent = `Combo total ${aud(total)}`;
-      (root.querySelector('[data-match-square]') as HTMLAnchorElement).href = main.squareUrl;
-      (root.querySelector('[data-match-add]') as HTMLButtonElement).onclick = () => {
-        combo.forEach((item) => addToTray(item.slug));
+      if (target.closest('[data-formula-add]')) {
+        const slugs = [
+          selectedFormula(root, 'data-formula-base')?.dataset.formulaBase,
+          selectedFormula(root, 'data-formula-side')?.dataset.formulaSide,
+          selectedFormula(root, 'data-formula-drink')?.dataset.formulaDrink,
+        ].filter(Boolean) as string[];
+        slugs.forEach((slug) => addToTray(slug));
         openTray();
-      };
-    }
-    if (target.closest('[data-match-reset]')) {
-      state.base = '';
-      state.flavour = '';
-      state.sides = '';
-      root.querySelector('[data-match-result]')?.classList.remove('show');
-      showStep('1');
-    }
+      }
+    });
+  });
+}
+
+function setPressed(selector: string, active: Element) {
+  document.querySelectorAll(selector).forEach((node) => {
+    node.classList.toggle('active', node === active);
+    node.setAttribute('aria-pressed', String(node === active));
   });
 }
 
@@ -485,14 +456,14 @@ function bindUi() {
     }
     const cat = target.closest('[data-category-tab]') as HTMLElement | null;
     if (cat) {
-      document.querySelectorAll('[data-category-tab]').forEach((node) => node.classList.remove('active'));
-      cat.classList.add('active');
+      setPressed('[data-category-tab]', cat);
       applyMenuFilters();
     }
     const chip = target.closest('[data-filter-chip]') as HTMLElement | null;
     if (chip) {
-      document.querySelectorAll('[data-filter-chip]').forEach((node) => node.classList.remove('active'));
-      chip.classList.add('active');
+      setPressed('[data-filter-chip]', chip);
+      const select = document.querySelector('[data-filter-select]') as HTMLSelectElement | null;
+      if (select && chip.dataset.filterChip) select.value = chip.dataset.filterChip;
       applyMenuFilters();
     }
   });
@@ -509,16 +480,40 @@ function bindUi() {
   });
 
   document.querySelector('[data-menu-search]')?.addEventListener('input', applyMenuFilters);
+  document.querySelector('[data-filter-select]')?.addEventListener('change', (event) => {
+    const select = event.currentTarget as HTMLSelectElement;
+    const chip = document.querySelector(`[data-filter-chip="${select.value}"]`);
+    if (chip) setPressed('[data-filter-chip]', chip);
+    applyMenuFilters();
+  });
   document.querySelector('[data-print-kit]')?.addEventListener('click', () => window.print());
 }
 
+window.addEventListener('load', () => {
+  document.documentElement.classList.add('is-ready');
+});
 hydrateSharedTray();
+setupBanner();
 updateStatus();
 setInterval(updateStatus, 1000);
 renderTray();
-setupMatcher();
-setupForms();
-setupEstimator();
+setupFormulaLab();
 bindUi();
 applyMenuFilters();
-setupCommerce();
+if (new URLSearchParams(window.location.search).get('tray')) openTray();
+
+const startIdleWork = () => {
+  setupForms();
+  setupEstimator();
+  setupCommerce();
+};
+
+const needsCommerceNow = document.querySelector(
+  '[data-checkout-form], [data-loyalty], [data-gift-form], [data-order-status], [data-owner-pay-status], [data-vault-form], [data-catering-form]',
+);
+
+if (needsCommerceNow) {
+  startIdleWork();
+} else {
+  window.setTimeout(startIdleWork, 900);
+}

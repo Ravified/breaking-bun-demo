@@ -1,8 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PeriodicTile from '../../components/PeriodicTile.astro';
-import { menuItems } from '../../data/menu';
+import { menuItems, productMetaDescription } from '../../data/menu';
 import { site } from '../../data/site';
+import { menuItemNode } from '../../lib/schema';
 
 export function getStaticPaths() {
   return menuItems.map((item) => ({
@@ -12,12 +13,18 @@ export function getStaticPaths() {
 }
 
 const { item } = Astro.props;
+const description = productMetaDescription(item);
 ---
 
 <Base
   title={`${item.title} | Breaking Bun lab menu`}
-  description={item.description || `${item.title} from Breaking Bun in Kelmscott. ${item.priceFormatted}.`}
+  description={description}
   path={`/menu/${item.slug}`}
+  ogImage={item.hasPhoto && item.image ? item.image : undefined}
+  extraJsonLd={{
+    '@context': 'https://schema.org',
+    ...menuItemNode(item),
+  }}
   crumbs={[
     { name: 'Home', url: site.url },
     { name: 'Lab menu', url: `${site.url}/menu` },
@@ -28,7 +35,7 @@ const { item } = Astro.props;
     <div class="wrap">
       <p class="kicker">{item.category} · SPEC {item.specimen}</p>
       <h1>{item.title}</h1>
-      <p>{item.priceFormatted} · Order this formula on Square</p>
+      <p>{item.priceFormatted} · Pickup from the Kelmscott lab</p>
     </div>
   </section>
   <section class="section">
@@ -36,7 +43,7 @@ const { item } = Astro.props;
       <div class="media" style="border-radius:20px;">
         {
           item.hasPhoto && item.image ? (
-            <img src={item.image} alt={item.title} width="900" height="900" />
+            <img src={item.image} alt={item.title} width="900" height="900" loading="eager" decoding="async" />
           ) : (
             <PeriodicTile
               element={item.element}
@@ -50,7 +57,7 @@ const { item } = Astro.props;
       </div>
       <div class="panel">
         <span class="lab-pill">{item.element}</span>
-        <p>{item.description || 'No extra description is listed on Square for this item.'}</p>
+        <p>{item.description || 'Ask the Kelmscott crew for the latest notes on this formula.'}</p>
         <p class="price">{item.priceFormatted}</p>
         {
           item.modifiers.length > 0 && (

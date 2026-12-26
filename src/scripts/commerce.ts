@@ -286,7 +286,7 @@ async function setupCheckoutPage() {
   const demoCard = document.querySelector('[data-demo-card]') as HTMLElement | null;
   if (mode) {
     mode.textContent = status.demo
-      ? 'Demo mode: Square and Stripe keys are not configured yet'
+      ? 'Preview checkout: you can walk through the full ticket flow here'
       : 'Live checkout available';
   }
   if (demoCard) demoCard.hidden = !status.demo;
@@ -375,7 +375,7 @@ function setupOrderStatus() {
 
   root.innerHTML = `
     <div class="panel">
-      ${order.demo ? '<p class="lab-pill">Demo mode payment. No real charge was made.</p>' : ''}
+      ${order.demo ? '<p class="lab-pill">Preview ticket. No real charge was made.</p>' : ''}
       ${order.pending ? '<p class="lab-pill">Live checkout started. Show this ticket after payment.</p>' : ''}
       <h2>Order ${order.id}</h2>
       <p>${order.provider.toUpperCase()} · ${isGift ? 'Digital gift voucher' : `Pickup ${order.pickupSlot || 'See ticket'}`}</p>
@@ -506,7 +506,7 @@ function setupVault() {
     status?.classList.add('show');
     if (status) {
       status.textContent = demo
-        ? 'Demo preview unlocked. Join VIP for the next limited drop alert.'
+        ? 'Vault preview unlocked. Join VIP for the next limited drop alert.'
         : 'Vault unlocked. Join VIP for the next limited drop alert.';
     }
   };
@@ -519,7 +519,7 @@ function setupVault() {
     else {
       const status = document.querySelector('[data-vault-status]');
       status?.classList.add('show');
-      if (status) status.textContent = 'Code not recognised. Try the classic smash formula code, or use Preview Vault (Demo).';
+      if (status) status.textContent = 'Code not recognised. Try the classic smash formula code, or preview the vault.';
     }
   });
   document.querySelector('[data-vault-demo]')?.addEventListener('click', () => unlock(true));
@@ -534,7 +534,7 @@ async function setupOwnerHub() {
     : `Square ${status.square ? 'ready' : 'missing'} · Stripe ${status.stripe ? 'ready' : 'missing'}`;
 }
 
-function setupBanner() {
+export function setupBanner() {
   const banner = document.querySelector('[data-site-banner]');
   if (!banner || siteStatus.soldOutTonight) return;
   const countdown = banner.querySelector('[data-opening-countdown]');
@@ -575,7 +575,6 @@ export function setupCommerce() {
   void setupGifts();
   setupVault();
   void setupOwnerHub();
-  setupBanner();
   if ('serviceWorker' in navigator) {
     void navigator.serviceWorker.register('/sw.js');
   }

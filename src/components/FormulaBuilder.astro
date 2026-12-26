@@ -1,0 +1,142 @@
+---
+import { getItem } from '../data/menu';
+
+const bases = ['b01-original', 'b01-prime', 'c-12-carbon', 'ti-titanium-chix', 'o2-oxygen']
+  .map((slug) => getItem(slug))
+  .filter(Boolean);
+const sides = ['potato-fries', 'sweet-potato-fries', 'loaded-reactor', 'chilli-reactor', 'atomic-rings']
+  .map((slug) => getItem(slug))
+  .filter(Boolean);
+const drinks = ['coke', 'bundaberg', 'shake', 'peach-iced-tea', 'water']
+  .map((slug) => getItem(slug))
+  .filter(Boolean);
+
+const scores: Record<string, { flavour: number; heat: number; crunch: number }> = {
+  'b01-original': { flavour: 72, heat: 18, crunch: 54 },
+  'b01-prime': { flavour: 76, heat: 18, crunch: 68 },
+  'c-12-carbon': { flavour: 86, heat: 74, crunch: 52 },
+  'ti-titanium-chix': { flavour: 82, heat: 28, crunch: 92 },
+  'o2-oxygen': { flavour: 74, heat: 16, crunch: 64 },
+  'potato-fries': { flavour: 58, heat: 22, crunch: 84 },
+  'sweet-potato-fries': { flavour: 64, heat: 16, crunch: 78 },
+  'loaded-reactor': { flavour: 84, heat: 24, crunch: 72 },
+  'chilli-reactor': { flavour: 88, heat: 86, crunch: 76 },
+  'atomic-rings': { flavour: 70, heat: 18, crunch: 96 },
+  coke: { flavour: 40, heat: 4, crunch: 8 },
+  bundaberg: { flavour: 62, heat: 6, crunch: 10 },
+  shake: { flavour: 78, heat: 4, crunch: 6 },
+  'peach-iced-tea': { flavour: 58, heat: 4, crunch: 6 },
+  water: { flavour: 20, heat: 2, crunch: 4 },
+};
+---
+
+<section class="formula-lab matcher" id="formula-lab" data-formula-lab>
+  <div>
+    <p class="kicker" style="color: var(--red);">Build your formula</p>
+    <h2 class="display" style="font-size: clamp(1.8rem, 4vw, 2.6rem);">Three picks, one live lab total</h2>
+    <p class="sub">Choose a base, a classified reaction and a neutraliser. Prices stay locked to the public Kelmscott menu.</p>
+  </div>
+
+  <div class="formula-step">
+    <strong>1. Base formula</strong>
+    <div class="formula-grid">
+      {
+        bases.map((item, index) => item && (
+          <button
+            class:list={['formula-choice', index === 0 && 'active']}
+            type="button"
+            data-formula-base={item.slug}
+            data-flavour={scores[item.slug]?.flavour}
+            data-heat={scores[item.slug]?.heat}
+            data-crunch={scores[item.slug]?.crunch}
+            aria-pressed={index === 0 ? 'true' : 'false'}
+          >
+            {item.hasPhoto && item.image && (
+              <img src={item.image} alt="" width="160" height="160" loading="lazy" decoding="async" />
+            )}
+            <span>
+              <strong>{item.title}</strong>
+              <em>{item.priceFormatted}</em>
+            </span>
+          </button>
+        ))
+      }
+    </div>
+  </div>
+
+  <div class="formula-step">
+    <strong>2. Classified reaction</strong>
+    <div class="formula-grid">
+      {
+        sides.map((item, index) => item && (
+          <button
+            class:list={['formula-choice', index === 0 && 'active']}
+            type="button"
+            data-formula-side={item.slug}
+            data-flavour={scores[item.slug]?.flavour}
+            data-heat={scores[item.slug]?.heat}
+            data-crunch={scores[item.slug]?.crunch}
+            aria-pressed={index === 0 ? 'true' : 'false'}
+          >
+            {item.hasPhoto && item.image && (
+              <img src={item.image} alt="" width="160" height="160" loading="lazy" decoding="async" />
+            )}
+            <span>
+              <strong>{item.title}</strong>
+              <em>{item.priceFormatted}</em>
+            </span>
+          </button>
+        ))
+      }
+    </div>
+  </div>
+
+  <div class="formula-step">
+    <strong>3. Neutraliser drink</strong>
+    <div class="formula-grid drinks">
+      {
+        drinks.map((item, index) => item && (
+          <button
+            class:list={['formula-choice', index === 0 && 'active']}
+            type="button"
+            data-formula-drink={item.slug}
+            data-flavour={scores[item.slug]?.flavour}
+            data-heat={scores[item.slug]?.heat}
+            data-crunch={scores[item.slug]?.crunch}
+            aria-pressed={index === 0 ? 'true' : 'false'}
+          >
+            {item.hasPhoto && item.image && (
+              <img src={item.image} alt="" width="160" height="160" loading="lazy" decoding="async" />
+            )}
+            <span>
+              <strong>{item.title}</strong>
+              <em>{item.priceFormatted}</em>
+            </span>
+          </button>
+        ))
+      }
+    </div>
+  </div>
+
+  <div class="meter-stack" aria-live="polite">
+    <div class="meter">
+      <span>Flavour</span>
+      <div class="progress"><span data-meter-flavour></span></div>
+    </div>
+    <div class="meter">
+      <span>Heat</span>
+      <div class="progress"><span data-meter-heat></span></div>
+    </div>
+    <div class="meter">
+      <span>Crunch</span>
+      <div class="progress"><span data-meter-crunch></span></div>
+    </div>
+  </div>
+
+  <div class="formula-total">
+    <p class="lab-pill">Live AUD total</p>
+    <p class="price" data-formula-total>A$0.00</p>
+    <p class="note" data-formula-copy>B01 Original, Potato Fries and Coke.</p>
+    <button class="btn btn-primary" type="button" data-formula-add>Add Full Formula to Tray</button>
+  </div>
+</section>

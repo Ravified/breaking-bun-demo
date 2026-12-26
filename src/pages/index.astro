@@ -1,98 +1,167 @@
 ---
 import Base from '../layouts/Base.astro';
 import LabStatus from '../components/LabStatus.astro';
-import MenuCard from '../components/MenuCard.astro';
-import FormulaMatcher from '../components/FormulaMatcher.astro';
+import LabElementsStrip from '../components/LabElementsStrip.astro';
+import FormulaBuilder from '../components/FormulaBuilder.astro';
 import Faq from '../components/Faq.astro';
 import HoursTable from '../components/HoursTable.astro';
 import VipForm from '../components/VipForm.astro';
-import { featuredSlugs, getItem, menuItems } from '../data/menu';
+import { bentoLayout, featuredSlugs, getItem } from '../data/menu';
 import { site } from '../data/site';
 
 const featured = featuredSlugs.map((slug) => getItem(slug)).filter(Boolean);
+const description =
+  'Breaking Bun in Kelmscott serves smash beef burgers, crispy chicken, vegan formulas, loaded fries and shakes. 4.6★ (395 reviews). Order pickup online.';
 ---
 
 <Base
   title="Breaking Bun | Kelmscott burger lab"
-  description={site.description}
+  description={description}
   path="/"
   includeFaq={true}
+  includeFullMenu={true}
+  preloadImage="/images/products/beef-lab-production--b01-orginal-640.webp"
+  preloadSrcset="/images/products/beef-lab-production--b01-orginal-640.webp 640w, /images/products/beef-lab-production--b01-orginal-780.webp 780w, /images/products/beef-lab-production--b01-orginal.webp 1000w"
+  preloadSizes="(max-width: 759px) 92vw, 48vw"
 >
-  <section class="hero">
+  <section class="hero hero-food">
     <div class="wrap hero-grid">
-      <div>
+      <div class="hero-copy">
         <p class="kicker">Kelmscott · 2853 Albany Hwy</p>
         <h1>Perth's underground <em>burger lab</em></h1>
         <p class="lede">
           Same crew as Brookton Burger Co, back in Kelmscott as Breaking Bun. Smash burgers, crispy chicken,
-          vegan formulas and classified reactions. Order pickup on Square.
+          vegan formulas and classified reactions, ready for pickup.
         </p>
+        <LabStatus compact={true} />
         <div class="hero-actions">
-          <a class="btn btn-primary" href="/checkout">Checkout tray</a>
-          <a class="btn btn-ghost" href="/menu">Open the lab menu</a>
-          <a class="btn btn-ghost" href={site.square}>Order on Square Online</a>
+          <a class="btn btn-primary" href="/menu">Explore Lab Menu</a>
+          <a class="btn btn-ghost" href="#formula-lab">Build Your Formula</a>
+          <a class="btn btn-ghost" href="/checkout">Checkout Tray</a>
         </div>
       </div>
-      <div>
-        <img
-          class="hero-logo"
-          src="/images/logo/breaking-bun-logo-navy.webp"
-          alt="Breaking Bun logo"
-          width="280"
-          height="280"
-        />
-        <div style="margin-top:16px;">
-          <LabStatus />
-        </div>
+      <div class="hero-showcase">
+        <figure class="hero-plate">
+          <img
+            src="/images/products/beef-lab-production--b01-orginal.webp"
+            srcset="/images/products/beef-lab-production--b01-orginal-640.webp 640w, /images/products/beef-lab-production--b01-orginal-780.webp 780w, /images/products/beef-lab-production--b01-orginal.webp 1000w"
+            sizes="(max-width: 759px) 92vw, 48vw"
+            alt="B01 Original smash burger with cheddar, pickles, onion and sauces"
+            width="1000"
+            height="800"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+          />
+          <figcaption>B01 Original · A$18.00</figcaption>
+        </figure>
+        <a class="hero-float hero-float-chix" href="/menu/ti-titanium-chix">
+          <picture>
+            <source media="(min-width: 760px)" srcset="/images/products/chicken-lab-production--ti-titanium-chix.webp" />
+            <img
+              src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
+              alt="TI TITANIUM crispy chicken burger"
+              width="2880"
+              height="2304"
+              decoding="async"
+            />
+          </picture>
+          <span>TI CHIX</span>
+        </a>
+        <a class="hero-float hero-float-fries" href="/menu/chilli-reactor">
+          <picture>
+            <source media="(min-width: 760px)" srcset="/images/products/classified-reaction--chilli-reactor.webp" />
+            <img
+              src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
+              alt="CHILLI REACTOR loaded fries"
+              width="2880"
+              height="2304"
+              decoding="async"
+            />
+          </picture>
+          <span>CHILLI REACTOR</span>
+        </a>
       </div>
     </div>
   </section>
 
-  <section class="section">
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>KELMSCOTT LAB • 4.6★ (395 REVIEWS) • SMASH BURGERS • CRISPY CHICKEN • LOADED FRIES • BROOKTON CREW REBORN •</span>
+      <span>KELMSCOTT LAB • 4.6★ (395 REVIEWS) • SMASH BURGERS • CRISPY CHICKEN • LOADED FRIES • BROOKTON CREW REBORN •</span>
+    </div>
+  </div>
+  <p class="sr-only">Kelmscott lab, 4.6 star rating from 395 reviews. Smash burgers, crispy chicken, loaded fries. Brookton crew reborn.</p>
+
+  <LabElementsStrip />
+
+  <section class="section" style="padding-top:0;">
     <div class="wrap">
       <div class="section-head">
         <div>
           <p class="kicker" style="color:var(--red);">Featured formulas</p>
           <h2>From the current lab menu</h2>
-          <p class="sub">Real Square photos and prices. {menuItems.length} public items, nothing invented.</p>
+          <p class="sub">Real kitchen photos and AUD prices. {featured.length} showstoppers from the 60-item public menu.</p>
         </div>
         <a class="btn btn-outline" href="/menu">See all 60 formulas</a>
       </div>
-      <div class="menu-grid">
-        {featured.map((item) => item && <MenuCard item={item} />)}
+      <div class="bento-grid">
+        {
+          featured.map((item) => item && (
+            <article class:list={['bento-card', bentoLayout[item.slug] === 'hero' ? 'bento-hero' : 'bento-medium']}>
+              <a href={`/menu/${item.slug}`} class="bento-media" aria-label={`View ${item.title} formula`}>
+                {item.hasPhoto && item.image && (
+                  <img
+                    src={item.image}
+                    alt=""
+                    width={item.slug === 'shake' ? 1400 : 1200}
+                    height={item.slug === 'shake' ? 788 : 960}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                )}
+              </a>
+              <div class="bento-body">
+                <span class="lab-pill">{item.element} · {item.category}</span>
+                <h3><a href={`/menu/${item.slug}`}>{item.title}</a></h3>
+                <p class="price">{item.priceFormatted}</p>
+                <button class="btn btn-navy" type="button" data-add-item={item.slug}>+ Add</button>
+              </div>
+            </article>
+          ))
+        }
       </div>
     </div>
   </section>
 
   <section class="section" style="padding-top:0;">
     <div class="wrap">
-      <FormulaMatcher />
+      <FormulaBuilder />
     </div>
   </section>
 
-  <section class="section story-band">
-    <div class="wrap grid-2">
+  <section class="section story-band magazine-band">
+    <div class="wrap magazine-grid">
+      <div class="magazine-score">
+        <p class="kicker">Google reputation</p>
+        <strong>{site.reputation.rating}★</strong>
+        <p>{site.reputation.reviewCount} Google reviews</p>
+        <ul class="theme-callouts">
+          <li>Smash Beef Crust</li>
+          <li>Buttermilk Crispy Chicken</li>
+          <li>Kelmscott Local Crew</li>
+        </ul>
+      </div>
       <div>
         <p class="kicker">Comeback story</p>
-        <h2>Brookton Burger Co returns as Breaking Bun</h2>
+        <h2>Brookton Burger Co returns as Breaking Bun Kelmscott</h2>
         <p class="sub">
-          The same Kelmscott crew is back at 2853 Albany Hwy. Facebook still reads By Brookton burger Co.
-          The menu now runs as a lab: beef production, chicken production, vegan formulas, catalysts and neutralisers.
+          The same Kelmscott crew is back at 2853 Albany Hwy, Kelmscott WA 6111. Typical pickup prep is about 15 minutes.
+          Read the comeback, then find the lab.
         </p>
-        <a class="btn btn-gold" href="/story">Read the story</a>
-      </div>
-      <div class="stat-row">
-        <div class="stat">
-          <strong>{site.reputation.rating}★</strong>
-          Google rating across {site.reputation.reviewCount} reviews
-        </div>
-        <div class="stat">
-          <strong>60</strong>
-          public menu items across 8 lab categories
-        </div>
-        <div class="stat">
-          <strong>15 min</strong>
-          typical Square pickup prep time
+        <div class="cluster">
+          <a class="btn btn-gold" href="/story">Read the story</a>
+          <a class="btn btn-ghost" href="/visit">Find the lab</a>
         </div>
       </div>
     </div>
