@@ -1,0 +1,14 @@
+---
+import { faqs } from '../data/site';
+---
+
+<div class="faq-list">
+  {
+    faqs.map((item) => (
+      <details class="faq-item">
+        <summary>{item.q}</summary>
+        <p>{item.a}</p>
+      </details>
+    ))
+  }
+</div>

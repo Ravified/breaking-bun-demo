@@ -1,0 +1,17 @@
+---
+interface Props {
+  compact?: boolean;
+}
+const { compact = false } = Astro.props;
+---
+
+<div class:list={['status-card', compact && 'compact']} data-lab-status>
+  <div class="status-row">
+    <span class="pulse" data-status-pulse></span>
+    <strong class="status-label" data-status-label>Checking lab status in Perth time</strong>
+  </div>
+  <div class="countdown" data-status-countdown>--:--:--</div>
+  <p class="note" data-status-note style="color: inherit; opacity: 0.75; margin: 8px 0 0;">
+    Live Australia/Perth clock against current Square pickup hours.
+  </p>
+</div>

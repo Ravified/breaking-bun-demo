@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+---
+
+<Base
+  title="Gift vouchers | Breaking Bun"
+  description="Build a Breaking Bun digital gift voucher in AUD and check out with Square or Stripe, including demo mode."
+  path="/gifts"
+  crumbs={[
+    { name: 'Home', url: site.url },
+    { name: 'Gifts', url: `${site.url}/gifts` },
+  ]}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">Digital gift card</p>
+      <h1>Send a lab voucher</h1>
+      <p>Pick an AUD amount, preview the card, then pay with Square or Stripe.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap grid-2">
+      <form class="form-card" data-gift-form>
+        <div class="choice-grid">
+          <button class="choice active" type="button" data-gift-amount="25">A$25</button>
+          <button class="choice" type="button" data-gift-amount="50">A$50</button>
+          <button class="choice" type="button" data-gift-amount="75">A$75</button>
+          <button class="choice" type="button" data-gift-amount="100">A$100</button>
+        </div>
+        <label>Custom amount (AUD) <input name="custom" type="number" min="10" max="500" step="1" /></label>
+        <label>Recipient name <input name="recipient" required /></label>
+        <label>Recipient email <input name="email" type="email" required /></label>
+        <label>Message <textarea name="message" maxlength="180" placeholder="Enjoy a formula from the lab."></textarea></label>
+        <fieldset class="pay-choices">
+          <legend>Payment method</legend>
+          <label class="choice"><input type="radio" name="provider" value="square" checked /> Pay with Square</label>
+          <label class="choice"><input type="radio" name="provider" value="stripe" /> Pay with Stripe</label>
+        </fieldset>
+        <button class="btn btn-primary" type="submit">Checkout gift voucher</button>
+      </form>
+      <div class="gift-preview" data-gift-preview>
+        <img src="/images/logo/breaking-bun-logo-navy.webp" alt="Breaking Bun" width="88" height="88" />
+        <p class="kicker">Breaking Bun gift voucher</p>
+        <strong data-gift-preview-amount>A$25.00</strong>
+        <p data-gift-preview-to>For a friend</p>
+        <p data-gift-preview-message>Enjoy a formula from the lab.</p>
+      </div>
+    </div>
+  </section>
+</Base>

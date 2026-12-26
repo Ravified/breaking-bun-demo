@@ -1,0 +1,25 @@
+---
+interface Props {
+  element: string;
+  specimen: string;
+  category: string;
+  title: string;
+  description: string;
+}
+
+const { element, specimen, category, title, description } = Astro.props;
+const snippet = description
+  ? description.split(',').slice(0, 3).join(', ')
+  : title;
+---
+
+<div class="periodic" aria-hidden="true">
+  <div>
+    <div class="meta">SPEC {specimen}</div>
+    <div class="code">{element}</div>
+  </div>
+  <div>
+    <div class="meta">{category}</div>
+    <div class="ings">{snippet}</div>
+  </div>
+</div>

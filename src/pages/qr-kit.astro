@@ -1,0 +1,79 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+import QRCode from 'qrcode';
+
+const cards = [
+  {
+    title: 'Order online',
+    copy: 'Scan to open Square pickup.',
+    url: site.square,
+  },
+  {
+    title: 'Live menu',
+    copy: 'Scan for the full lab menu.',
+    url: `${site.url}/menu`,
+  },
+  {
+    title: 'Lab Pass loyalty',
+    copy: 'Scan to open the digital punch card.',
+    url: `${site.url}/loyalty`,
+  },
+  {
+    title: 'Leave a Google review',
+    copy: 'Scan to find Breaking Bun on Google Maps.',
+    url: site.maps.review,
+  },
+];
+
+const svgs = await Promise.all(
+  cards.map((card) =>
+    QRCode.toString(card.url, {
+      type: 'svg',
+      margin: 1,
+      color: { dark: '#092143', light: '#FAFBFC' },
+    }),
+  ),
+);
+---
+
+<Base
+  title="Owner QR kit | Breaking Bun"
+  description="Printable Breaking Bun A6 table talkers with QR codes for the menu, Square ordering, Lab Pass loyalty, and Google reviews."
+  path="/qr-kit"
+  crumbs={[
+    { name: 'Home', url: site.url },
+    { name: 'QR kit', url: `${site.url}/qr-kit` },
+  ]}
+>
+  <section class="page-hero no-print">
+    <div class="wrap">
+      <p class="kicker">Pitch kit</p>
+      <h1>Printable QR table cards</h1>
+      <p>Inline SVG codes, no third-party QR API. Print A6 talkers for the counter and tables.</p>
+      <button class="btn btn-gold" type="button" data-print-kit>Print Table Cards</button>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap qr-grid">
+      {
+        cards.map((card, index) => (
+          <article class="talker">
+            <img
+              src="/images/logo/breaking-bun-logo-navy.webp"
+              alt="Breaking Bun"
+              width="88"
+              height="88"
+              style="margin:0 auto;border-radius:16px;"
+            />
+            <h2 style="font-size:1.4rem;">{card.title}</h2>
+            <p>{card.copy}</p>
+            <div set:html={svgs[index]} />
+            <p class="note">{card.url}</p>
+            <p class="lab-pill">2853 Albany Hwy, Kelmscott</p>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+</Base>

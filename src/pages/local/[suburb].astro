@@ -1,0 +1,66 @@
+---
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import HoursTable from '../../components/HoursTable.astro';
+import { suburbs } from '../../data/suburbs';
+import { site } from '../../data/site';
+
+export function getStaticPaths() {
+  return suburbs.map((suburb) => ({
+    params: { suburb: suburb.slug },
+    props: { suburb },
+  }));
+}
+
+const { suburb } = Astro.props;
+---
+
+<Base
+  title={`${suburb.title} | Breaking Bun`}
+  description={suburb.lede}
+  path={`/local/${suburb.slug}`}
+  includeFaq={true}
+  crumbs={[
+    { name: 'Home', url: site.url },
+    { name: suburb.name, url: `${site.url}/local/${suburb.slug}` },
+  ]}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">{suburb.name} pickup guide</p>
+      <h1>{suburb.title}</h1>
+      <p>{suburb.lede}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap grid-2">
+      <div>
+        <h2>Collect from Kelmscott</h2>
+        <p>{suburb.guide}</p>
+        <p>{site.address.full}</p>
+        <p>Order on Square Online or through the Lab Tray checkout, then pick up at the lab. Delivery is switched off.</p>
+        <div class="cluster">
+          <a class="btn btn-navy" href="/menu">Open the lab menu</a>
+          <a class="btn btn-outline" href={site.maps.google}>Directions</a>
+          <a class="btn btn-primary" href={site.square}>Order on Square Online</a>
+        </div>
+      </div>
+      <HoursTable />
+    </div>
+  </section>
+  <section class="section" style="padding-top:0;">
+    <div class="wrap">
+      <h2>{suburb.name} FAQ</h2>
+      <div class="faq-list">
+        {suburb.faqs.map((item) => (
+          <details class="faq-item">
+            <summary>{item.q}</summary>
+            <p>{item.a}</p>
+          </details>
+        ))}
+      </div>
+      <h2 style="margin-top:28px;">Pickup questions</h2>
+      <Faq />
+    </div>
+  </section>
+</Base>

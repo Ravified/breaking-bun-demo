@@ -1,0 +1,40 @@
+---
+import { site } from '../data/site';
+---
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <strong>Breaking Bun</strong>
+      <p>Perth's underground burger lab by the Brookton Burger Co crew. Pickup from {site.address.full}.</p>
+      <p>
+        <a href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a><br />
+        <a href={`mailto:${site.email}`}>{site.email}</a>
+      </p>
+    </div>
+    <div>
+      <strong>Visit</strong>
+      <p><a href="/menu">Lab menu</a></p>
+      <p><a href="/story">Comeback story</a></p>
+      <p><a href="/visit">Find the lab</a></p>
+      <p><a href="/catering">Catering</a></p>
+      <p><a href="/loyalty">Lab Pass</a></p>
+      <p><a href="/gifts">Gift vouchers</a></p>
+      <p><a href="/vault">Classified vault</a></p>
+      <p><a href="/local/kelmscott">Kelmscott</a></p>
+      <p><a href="/local/armadale">Armadale</a></p>
+      <p><a href="/local/gosnells">Gosnells</a></p>
+      <p><a href="/local/roleystone">Roleystone</a></p>
+      <p><a href="/local/perth-hills">Perth Hills</a></p>
+      <p><a href="/qr-kit">Owner QR kit</a></p>
+      <p><a href="/owner-hub">Owner hub</a></p>
+    </div>
+    <div>
+      <strong>Order and follow</strong>
+      <p><a href={site.square}>Order on Square</a></p>
+      <p><a href={site.social.instagram}>Instagram {site.social.instagramHandle}</a></p>
+      <p><a href={site.social.facebook}>Facebook</a></p>
+      <p class="note">Google rating {site.reputation.rating} from {site.reputation.reviewCount} reviews.</p>
+    </div>
+  </div>
+</footer>

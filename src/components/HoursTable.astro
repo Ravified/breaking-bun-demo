@@ -1,0 +1,22 @@
+---
+import { weeklyHours } from '../data/site';
+---
+
+<table class="hours-table" data-hours-table>
+  <thead>
+    <tr>
+      <th>Day</th>
+      <th>Pickup hours (AWST)</th>
+    </tr>
+  </thead>
+  <tbody>
+    {
+      weeklyHours.map((row) => (
+        <tr data-day={row.day}>
+          <td>{row.day}</td>
+          <td>{row.label}</td>
+        </tr>
+      ))
+    }
+  </tbody>
+</table>

@@ -1,0 +1,79 @@
+---
+import Base from '../../layouts/Base.astro';
+import PeriodicTile from '../../components/PeriodicTile.astro';
+import { menuItems } from '../../data/menu';
+import { site } from '../../data/site';
+
+export function getStaticPaths() {
+  return menuItems.map((item) => ({
+    params: { slug: item.slug },
+    props: { item },
+  }));
+}
+
+const { item } = Astro.props;
+---
+
+<Base
+  title={`${item.title} | Breaking Bun lab menu`}
+  description={item.description || `${item.title} from Breaking Bun in Kelmscott. ${item.priceFormatted}.`}
+  path={`/menu/${item.slug}`}
+  crumbs={[
+    { name: 'Home', url: site.url },
+    { name: 'Lab menu', url: `${site.url}/menu` },
+    { name: item.title, url: `${site.url}/menu/${item.slug}` },
+  ]}
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="kicker">{item.category} · SPEC {item.specimen}</p>
+      <h1>{item.title}</h1>
+      <p>{item.priceFormatted} · Order this formula on Square</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap item-hero">
+      <div class="media" style="border-radius:20px;">
+        {
+          item.hasPhoto && item.image ? (
+            <img src={item.image} alt={item.title} width="900" height="900" />
+          ) : (
+            <PeriodicTile
+              element={item.element}
+              specimen={item.specimen}
+              category={item.category}
+              title={item.title}
+              description={item.description}
+            />
+          )
+        }
+      </div>
+      <div class="panel">
+        <span class="lab-pill">{item.element}</span>
+        <p>{item.description || 'No extra description is listed on Square for this item.'}</p>
+        <p class="price">{item.priceFormatted}</p>
+        {
+          item.modifiers.length > 0 && (
+            <div>
+              <h2 style="font-size:1.2rem;">Modifiers and extras</h2>
+              {item.modifiers.map((group) => (
+                <p>
+                  <strong>{group.name}:</strong>{' '}
+                  {group.choices
+                    .map((choice) =>
+                      choice.price_aud ? `${choice.name} (+A$${choice.price_aud.toFixed(2)})` : choice.name,
+                    )
+                    .join(', ')}
+                </p>
+              ))}
+            </div>
+          )
+        }
+        <div class="cluster">
+          <button class="btn btn-navy" type="button" data-add-item={item.slug}>Add to Group Order Tray</button>
+          <a class="btn btn-primary" href={item.squareUrl}>Order This Item on Square</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
