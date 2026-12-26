@@ -218,7 +218,7 @@ function openItem(slug: string) {
   square.href = item.squareUrl;
   add.dataset.modalAdd = item.slug;
   const media = item.hasPhoto && item.image
-    ? `<img src="${item.image}" alt="${item.title}" width="720" height="720" />`
+    ? `<img src="${item.image.replace(/\.webp$/i, '-780.webp')}" alt="${item.title}" width="720" height="720" />`
     : `<div class="periodic" style="min-height:220px;border-radius:16px;"><div><div class="meta">SPEC ${item.specimen}</div><div class="code">${item.element}</div></div><div class="ings">${item.description || item.category}</div></div>`;
   const modifiers = item.modifiers
     .map((group) => {
@@ -497,12 +497,12 @@ setupBanner();
 updateStatus();
 setInterval(updateStatus, 1000);
 renderTray();
-setupFormulaLab();
 bindUi();
-applyMenuFilters();
 if (new URLSearchParams(window.location.search).get('tray')) openTray();
 
 const startIdleWork = () => {
+  setupFormulaLab();
+  applyMenuFilters();
   setupForms();
   setupEstimator();
   setupCommerce();
@@ -514,6 +514,8 @@ const needsCommerceNow = document.querySelector(
 
 if (needsCommerceNow) {
   startIdleWork();
+} else if ('requestIdleCallback' in window) {
+  window.requestIdleCallback(startIdleWork, { timeout: 1200 });
 } else {
   window.setTimeout(startIdleWork, 900);
 }

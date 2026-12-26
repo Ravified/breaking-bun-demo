@@ -1,6 +1,7 @@
 ---
 import PeriodicTile from './PeriodicTile.astro';
 import type { MenuItem } from '../data/menu';
+import { productSrcset, productVariant } from '../lib/images';
 
 interface Props {
   item: MenuItem;
@@ -29,13 +30,9 @@ const { item, interactive = true, priority = false } = Astro.props;
     {
       item.hasPhoto && item.image ? (
         <img
-          src={item.image}
-          srcset={
-            priority && item.slug === 'c-12-carbon'
-              ? '/images/products/beef-lab-production--c-12-carbon-780.webp 780w, /images/products/beef-lab-production--c-12-carbon.webp 1000w'
-              : undefined
-          }
-          sizes={priority && item.slug === 'c-12-carbon' ? '(max-width: 759px) 92vw, 320px' : undefined}
+          src={productVariant(item.image, priority ? 780 : 480)}
+          srcset={productSrcset(item.image)}
+          sizes="(max-width: 759px) 92vw, 320px"
           alt=""
           width="640"
           height="640"

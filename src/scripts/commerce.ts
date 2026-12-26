@@ -1,6 +1,5 @@
 import { WEEKLY_WINDOWS, DAY_ORDER, formatClock } from '../lib/hours';
 import { siteStatus } from '../data/site-status';
-import QRCode from 'qrcode';
 
 type MenuItem = {
   slug: string;
@@ -420,6 +419,7 @@ async function setupLoyalty() {
     if (copy) copy.textContent = `${state.stamps} of 10 stamps`;
     const qrHost = document.querySelector('[data-loyalty-qr]');
     if (qrHost) {
+      const QRCode = (await import('qrcode')).default;
       qrHost.innerHTML = await QRCode.toString(`https://breakingbun.com.au/loyalty?member=${state.id}`, {
         type: 'svg',
         margin: 1,

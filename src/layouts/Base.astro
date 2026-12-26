@@ -16,6 +16,7 @@ interface Props {
   crumbs?: { name: string; url: string }[];
   includeFaq?: boolean;
   includeFullMenu?: boolean;
+  includeModifiers?: boolean;
   noindex?: boolean;
   ogImage?: string;
   preloadImage?: string;
@@ -31,6 +32,7 @@ const {
   crumbs = [{ name: 'Home', url: site.url }],
   includeFaq = false,
   includeFullMenu = false,
+  includeModifiers = true,
   noindex = false,
   ogImage = '/images/products/beef-lab-production--b01-orginal.webp',
   preloadImage,
@@ -60,10 +62,12 @@ const menuPayload = menuItems.map((item) => ({
   category: item.category,
   element: item.element,
   specimen: item.specimen,
-  modifiers: item.modifiers.map((group) => ({
-    name: group.name,
-    choices: group.choices.map((choice) => ({ name: choice.name, price_aud: choice.price_aud })),
-  })),
+  modifiers: includeModifiers
+    ? item.modifiers.map((group) => ({
+        name: group.name,
+        choices: group.choices.map((choice) => ({ name: choice.name, price_aud: choice.price_aud })),
+      }))
+    : [],
 }));
 ---
 
@@ -102,20 +106,10 @@ const menuPayload = menuItems.map((item) => ({
         fetchpriority="high"
       />
     )}
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Outfit:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
-      onload="this.onload=null;this.rel='stylesheet'"
-    />
-    <noscript>
-      <link
-        rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Outfit:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
-      />
-    </noscript>
+    <link rel="preload" href="/fonts/syne-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/ibm-plex-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/ibm-plex-mono-600-latin.woff2" as="font" type="font/woff2" crossorigin />
     <script type="application/ld+json" set:html={JSON.stringify(graph)} />
     {extraNodes.map((node) => <script type="application/ld+json" set:html={JSON.stringify(node)} />)}
   </head>
