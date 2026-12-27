@@ -1,40 +1,115 @@
 ---
-import { site } from '../data/site';
+import { site, weeklyHours } from '../data/site';
+import { suburbs } from '../data/suburbs';
+
+const labLinks = [
+  { href: '/menu', label: 'Lab menu' },
+  { href: '/story', label: 'Comeback story' },
+  { href: '/visit', label: 'Find the lab' },
+  { href: '/catering', label: 'Catering' },
+  { href: '/loyalty', label: 'Lab Pass' },
+  { href: '/gifts', label: 'Gift vouchers' },
+  { href: '/vault', label: 'Classified vault' },
+] as const;
 ---
 
 <footer class="site-footer">
   <div class="wrap footer-grid">
-    <div>
-      <strong>Breaking Bun</strong>
-      <p>Perth's underground burger lab by the Brookton Burger Co crew. Pickup from {site.address.full}.</p>
-      <p>
-        <a href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a><br />
+    <div class="footer-brand">
+      <a class="footer-lockup" href="/">
+        <img
+          src="/images/logo/breaking-bun-logo-navy.webp"
+          alt=""
+          width="48"
+          height="48"
+        />
+        <span class="footer-element" aria-hidden="true">
+          <span class="footer-element-num">01</span>
+          <span class="footer-element-symbol">Bb</span>
+        </span>
+        <span class="brand-copy">
+          <strong>Breaking Bun</strong>
+          <span>Kelmscott lab</span>
+        </span>
+      </a>
+      <p class="footer-lede">Perth's underground burger lab by the Brookton Burger Co crew.</p>
+      <p class="footer-address">
+        <a href={site.maps.google}>{site.address.full}</a>
+      </p>
+      <p class="footer-contact">
+        <a href={`tel:${site.phoneTel}`}>{site.phoneDisplay}</a>
         <a href={`mailto:${site.email}`}>{site.email}</a>
       </p>
+      <a class="footer-rating" href={site.maps.review}>
+        Google {site.reputation.rating}★ ({site.reputation.reviewCount} reviews)
+      </a>
+      <a class="btn btn-primary footer-order" href={site.square}>Order on Square</a>
     </div>
-    <div>
-      <strong>Visit</strong>
-      <p><a href="/menu">Lab menu</a></p>
-      <p><a href="/story">Comeback story</a></p>
-      <p><a href="/visit">Find the lab</a></p>
-      <p><a href="/catering">Catering</a></p>
-      <p><a href="/loyalty">Lab Pass</a></p>
-      <p><a href="/gifts">Gift vouchers</a></p>
-      <p><a href="/vault">Classified vault</a></p>
-      <p><a href="/local/kelmscott">Kelmscott</a></p>
-      <p><a href="/local/armadale">Armadale</a></p>
-      <p><a href="/local/gosnells">Gosnells</a></p>
-      <p><a href="/local/roleystone">Roleystone</a></p>
-      <p><a href="/local/perth-hills">Perth Hills</a></p>
-      <p><a href="/qr-kit">Owner QR kit</a></p>
-      <p><a href="/owner-hub">Owner hub</a></p>
-    </div>
-    <div>
-      <strong>Order and follow</strong>
-      <p><a href={site.square}>Order on Square</a></p>
-      <p><a href={site.social.instagram}>Instagram {site.social.instagramHandle}</a></p>
-      <p><a href={site.social.facebook}>Facebook</a></p>
-      <p class="note">Google rating {site.reputation.rating} from {site.reputation.reviewCount} reviews.</p>
+
+    <nav class="footer-col" aria-labelledby="footer-lab-heading">
+      <h2 class="footer-heading" id="footer-lab-heading">The Lab</h2>
+      <ul class="footer-nav">
+        {labLinks.map((item) => (
+          <li>
+            <a href={item.href}>{item.label}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <nav class="footer-col" aria-labelledby="footer-suburbs-heading">
+      <h2 class="footer-heading" id="footer-suburbs-heading">Nearby Suburbs</h2>
+      <ul class="footer-suburbs">
+        {suburbs.map((suburb) => (
+          <li>
+            <a href={`/local/${suburb.slug}`}>{suburb.name}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <div class="footer-col">
+      <h2 class="footer-heading" id="footer-hours-heading">Hours and Follow</h2>
+      <ul class="footer-hours" aria-labelledby="footer-hours-heading">
+        {weeklyHours.map((row) => (
+          <li class={row.closed ? 'is-closed' : undefined}>
+            <span class="footer-hours-day">{row.day}</span>
+            <span class="footer-hours-label">{row.label}</span>
+          </li>
+        ))}
+      </ul>
+      <div class="footer-social">
+        <a href={site.social.instagram}>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+            <rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"></rect>
+            <circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.7"></circle>
+            <circle cx="17.2" cy="6.8" r="1" fill="currentColor"></circle>
+          </svg>
+          Instagram {site.social.instagramHandle}
+        </a>
+        <a href={site.social.facebook}>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+            <path
+              fill="currentColor"
+              d="M14.2 8.4V6.9c0-.7.5-1.1 1.2-1.1H17V3.2h-2.3C12.2 3.2 11 4.7 11 7v1.4H9v2.8h2V21h3.2v-9.8h2.3l.4-2.8h-2.7z"
+            ></path>
+          </svg>
+          Facebook
+        </a>
+      </div>
+      <p class="note footer-lab-note">Pickup from the Kelmscott lab. Delivery is switched off.</p>
     </div>
   </div>
+
+  <div class="footer-utility">
+    <div class="wrap footer-utility-inner">
+      <p>© Breaking Bun</p>
+      <p class="footer-owner">
+        <a href="/qr-kit">Owner QR kit</a>
+        <a href="/owner-hub">Owner hub</a>
+      </p>
+    </div>
+  </div>
+
+  <p class="footer-wordmark" aria-hidden="true">BREAKING BUN</p>
 </footer>
